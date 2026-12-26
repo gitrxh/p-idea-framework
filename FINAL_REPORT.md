@@ -29,6 +29,8 @@ P-Idea 只评估大模型研究 idea 的创新性和前置研究准备度。`p_a
 
 高创新性不会自动升级状态。缺少硬门槛时，分数只表示当前证据的筛选信号，不能替代实验结果。
 
+说明：`examples/current_examples.json` 是早期两卡示例，contamination 卡保留了未完成的 scope/gate 证据，因此输出 `HIGH_SCORE_BLOCKED`。14 项队列使用 `examples/current_queue_cards.json` 的更新卡片，补录了当前门槛判断，因此同一方向在队列报告中显示为 `RESEARCH_READY`。两者的 Innovation Index、IdeaScore 和 provisional 证据基准相同，差异来自输入卡的门槛记录。
+
 ## 验证命令
 
 在 `p-idea` 目录执行：
