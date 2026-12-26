@@ -1,0 +1,28 @@
+{
+  "protocol": "P-Idea lightweight ledger refresh v0.2",
+  "checked_at_utc": "2026-12-26T18:11:07.005832+00:00",
+  "source_lines": 898,
+  "source_sha256": "90970f3e7609e69e6ae382d7b7feb322a77ad840c95784e756a90683244b27f8",
+  "n_cards": 654,
+  "unique_ids": 654,
+  "duplicate_id_count": 0,
+  "evidence_level_counts": {
+    "cross_model": 0,
+    "missing": 499,
+    "mock_only": 15,
+    "real_task": 0,
+    "single_model": 0,
+    "unclassified": 140
+  },
+  "previous_evidence_level_counts": {
+    "cross_model": 0,
+    "missing": 499,
+    "mock_only": 15,
+    "real_task": 0,
+    "single_model": 0,
+    "unclassified": 140
+  },
+  "mock_iteration_notes_change_evidence_levels": true,
+  "scores_recomputed": false,
+  "policy": "Refresh only. Mock and iteration notes do not upgrade evidence levels or scores."
+}
