@@ -26,6 +26,13 @@ class PIdeaTests(unittest.TestCase):
         self.assertEqual(result["raw_score"], 0.0)
         self.assertEqual(result["conservative_score"], 0.0)
 
+    def test_invalid_rated_value_does_not_inflate_coverage(self):
+        value = card()
+        value["dimensions"]["mechanism"] = {"status": "rated", "score": 9, "evidence": ["out of range"]}
+        result = p_idea.score_card(value)
+        self.assertEqual(result["dimensions"]["mechanism"]["status"], "invalid")
+        self.assertAlmostEqual(result["coverage"], 0.25)
+
     def test_alias_causal_intervention_keeps_old_cards_usable(self):
         value = card(gates={"causal_intervention": "pass"})
         result = p_idea.score_card(value)

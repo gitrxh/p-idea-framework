@@ -6,7 +6,7 @@
 - `schema.json`：idea 输入卡片的 JSON Schema。
 - `README.md`：协议说明、命令、状态和使用约束。
 - `RESEARCH_NOTES.md`：ScholarEval、InnoEval、research-hound、RISE、Meet-Reviewer-2 的公开来源、可复用机制和限制。
-- `tests/test_p_idea.py`：7 个离线单元与 CLI smoke tests。
+- `tests/test_p_idea.py`：8 个离线单元与 CLI smoke tests。
 - `examples/current_examples.json`：两个当前方向的输入样例。
 - `examples/current_results.json`：对应的当前证据下 provisional 结果。
 
@@ -39,7 +39,7 @@ P-Idea 只评估大模型研究 idea 的创新性和前置研究准备度。`p_a
 & 'D:\Anaconda\python.exe' .\p_idea.py compare --input .\examples\current_examples.json --output .\pairwise_results.json
 ```
 
-当前测试结果为 7/7 通过。CLI 不联网、不启动 NPU、不连接 910C2，也不提交 NPU 工单。
+当前测试结果为 8/8 通过。CLI 不联网、不启动 NPU、不连接 910C2，也不提交 NPU 工单。
 
 ## 已知限制
 
@@ -56,3 +56,4 @@ P-Idea 只评估大模型研究 idea 的创新性和前置研究准备度。`p_a
 3. 用人工双评与实际 pilot 成败做外部校准，估计权重敏感性、阈值稳定性和误阻断率。
 4. 对 matched-gain controls 和 internal mechanism identifiability 追加独立维度、强基线、因果干预与伪影控制，再重新运行同一版本 CLI。
 5. 只有在上述证据闭环后，才考虑把状态升级为 `ORAL_BP_CANDIDATE`。该状态仍然不是论文 `P(Accept)`。
+

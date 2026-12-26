@@ -122,7 +122,10 @@ def _weighted_score(card: dict[str, Any], weights: dict[str, float]) -> tuple[fl
         valid, score, status = _valid_dimension(dimensions.get(name, {}))
         cell = dimensions.get(name, {}) if isinstance(dimensions.get(name, {}), dict) else {}
         details[name] = {
-            "status": status, "score": score if valid else None,
+            # A malformed rated cell must not inflate coverage. Keep it
+            # visible as invalid so the reviewer can repair the card.
+            "status": status if valid or status != "rated" else "invalid",
+            "score": score if valid else None,
             "max": MAX_DIMENSION_SCORE, "weight": effective_weight,
             "evidence_count": len(cell.get("evidence", []) or []),
         }
@@ -182,6 +185,7 @@ def _reviewer_disagreement(card: dict[str, Any]) -> dict[str, Any]:
 def _classify_status(conservative: float, novelty: int, gates: dict[str, str], scope: dict[str, Any]) -> tuple[str, dict[str, Any]]:
     flags = _scope_flags(scope)
     critical_fail = any(gates[g] == "fail" for g in CRITICAL_GATES)
+    critical_unknown = any(gates[g] == "unknown" for g in CRITICAL_GATES)
     all_pass = all(gates[g] == "pass" for g in GATES)
     broad_scope = all(flags[k] for k in ("two_model_families", "two_task_families", "third_independent_dimension"))
     oral_requirements = novelty >= 7 and conservative >= 85 and all_pass and broad_scope and all(flags[k] for k in ("independent_holdout", "causal_intervention", "strong_baseline"))
@@ -189,7 +193,7 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
         status = "STOP_OR_MERGE"
     elif conservative < 55:
         status = "STOP_OR_MERGE"
-    elif critical_fail:
+    elif critical_fail or critical_unknown:
         status = "HIGH_SCORE_BLOCKED" if conservative >= 70 else "OBSERVE"
     elif conservative < 70:
         status = "OBSERVE"
@@ -203,7 +207,7 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
         "score_band": "low" if conservative < 55 else "moderate" if conservative < 70 else "high" if conservative < 85 else "very_high",
         "evidence_band": "sparse" if not flags["independent_holdout"] else "complete" if all_pass else "developing",
         "gate_band": "failed" if critical_fail else "complete" if all_pass else "partial",
-        "critical_fail": critical_fail, "all_gates_pass": all_pass,
+        "critical_fail": critical_fail, "critical_unknown": critical_unknown, "all_gates_pass": all_pass,
         "broad_scope": broad_scope, "oral_bp_requirements_met": oral_requirements,
         "scope_flags": flags,
     }

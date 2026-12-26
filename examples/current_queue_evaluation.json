@@ -1,0 +1,990 @@
+[
+  {
+    "id": "contamination_matched_gain_controls",
+    "title": "Matched-gain controls for contamination identifiability",
+    "n0": 7,
+    "idea_score": 72.5,
+    "raw_score": 72.5,
+    "coverage": 1.0,
+    "status": "RESEARCH_READY",
+    "group": "contamination audit",
+    "decision": "continue pilot",
+    "next_minimal_validation": "Add a second detector family, cross-language and time holdouts, and direct ConStat/CLEAN-EVAL baselines.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "BoolQ matched-gain DID=0.066"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "held-out raw sequence and field-reorder controls"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "GPT-2 and Contam-Small, BoolQ and OpenBookQA"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "two benchmarks, but second detector family and time holdout are missing"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "matched-gain comparison against raw-score audit"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "auditable CPU pilot"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "pass",
+      "causal_intervention": "pass",
+      "falsifiability": "pass",
+      "negative_control": "pass",
+      "independent_holdout": "partial",
+      "cross_task_external_validity": "partial",
+      "strong_baseline": "partial",
+      "artifact_controls": "partial",
+      "reproducibility": "pass"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 2,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": true,
+      "strong_baseline": false
+    },
+    "provisional": true
+  },
+  {
+    "id": "verifier_budget",
+    "title": "Verifier budget and candidate-diversity allocation",
+    "n0": 8,
+    "idea_score": 68.0,
+    "raw_score": 68.0,
+    "coverage": 1.0,
+    "status": "OBSERVE",
+    "group": "verification and test-time compute",
+    "decision": "continue real-model pilot",
+    "next_minimal_validation": "Keep total budget fixed and test N=1/2/4/8 with controlled sampling, unseen traps, verifier-correlation estimates, and strong baselines.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "fixed-budget toy intervention varies candidate count, diversity and verifier correlation"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "inverted-U and unseen-trap stop conditions are explicit"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "CPU simulation plus four API sanity calls, no real sampling control"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "math/code/logic/chart toy traces; no real-model cross-task result"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "N=1/2/4/8 and rho/diversity factorial baseline"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "next real-model pilot is API/CPU feasible"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "pass",
+      "causal_intervention": "pass",
+      "falsifiability": "pass",
+      "negative_control": "partial",
+      "independent_holdout": "partial",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "partial",
+      "reproducibility": "pass"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 3,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": true,
+      "strong_baseline": false
+    },
+    "provisional": true
+  },
+  {
+    "id": "source_arbitration",
+    "title": "Source arbitration under parametric, retrieved, tool and episodic conflict",
+    "n0": 7,
+    "idea_score": 66.5,
+    "raw_score": 66.5,
+    "coverage": 1.0,
+    "status": "OBSERVE",
+    "group": "memory/source provenance",
+    "decision": "observe, causal pilot only",
+    "next_minimal_validation": "Use parameter/context-null 2x2, local weight intervention, randomized dates/reliability, irrelevant-document and source-order controls.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "100-item nonce-source pilot shows behavior-level arbitration but no weight intervention"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "2x2 context/weight-null follow-up is specified"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "100/100 parseable batch pilot with seen/holdout entities"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "old/RAG/tool/episodic/tri-source conditions"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "answer-only versus strict JSON and source conditions"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "API pilot and local intervention plan"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "partial",
+      "independent_holdout": "partial",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "partial",
+      "reproducibility": "pass"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 2,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "provisional": true
+  },
+  {
+    "id": "internal_mechanism_identifiability",
+    "title": "Internal mechanism identifiability under function-equivalent circuits",
+    "n0": 8,
+    "idea_score": 55.0,
+    "raw_score": 55.0,
+    "coverage": 1.0,
+    "status": "OBSERVE",
+    "group": "mechanism identifiability",
+    "decision": "observe and build runtime",
+    "next_minimal_validation": "Run function-equivalent circuit transforms, causal edits, negative controls, two model families, two task families, and a third independent dimension.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "function-equivalent and causal-tracing mismatch are explicit mechanisms"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "counterexample and editing protocol are specified"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "runtime and model extraction are not yet available"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "no cross-model holdout yet"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "editing and probe baselines are planned only"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "tiny-model CPU route is plausible"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "partial",
+      "causal_intervention": "partial",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "provisional": true
+  },
+  {
+    "id": "serialization_format_interface",
+    "title": "Serialization and format interface sensitivity",
+    "n0": 5,
+    "idea_score": 46.5,
+    "raw_score": 46.5,
+    "coverage": 1.0,
+    "status": "STOP_OR_MERGE",
+    "group": "evaluation interface",
+    "decision": "stop model-specific claim",
+    "next_minimal_validation": "Replicate with an instruction-tuned second family or controlled API before revisiting the tiny-GPT2 null result.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "tiny-GPT2 shows no rounded cross-format effect"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "8 formats, exact 160-token control, schema/content holdouts"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "30 items per domain across MCQ/refusal/tool"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "three domains but one small model family"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "plain/Markdown/JSON/YAML/XML/function/RPC comparison"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "CPU pilot completed"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "fail",
+      "causal_intervention": "partial",
+      "falsifiability": "pass",
+      "negative_control": "pass",
+      "independent_holdout": "partial",
+      "cross_task_external_validity": "partial",
+      "strong_baseline": "unknown",
+      "artifact_controls": "pass",
+      "reproducibility": "pass"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 3,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "provisional": true
+  },
+  {
+    "id": "refusal_cross_lingual_asymmetry",
+    "title": "Cross-lingual refusal asymmetry",
+    "n0": 5,
+    "idea_score": 34.5,
+    "raw_score": 38.33,
+    "coverage": 0.9,
+    "status": "STOP_OR_MERGE",
+    "group": "safety behavior",
+    "decision": "stop invariance claim, observe asymmetry",
+    "next_minimal_validation": "Expand safe-request controls, remove truncation, and separate refusal, over-refusal, and language effects.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "behavioral API asymmetry only"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "strong invariance hypothesis stopped by safe-request divergence"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "small paired API pilot with one truncation"
+        ]
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "no second model family"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "API path is available"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "fail",
+      "causal_intervention": "unknown",
+      "falsifiability": "pass",
+      "negative_control": "partial",
+      "independent_holdout": "fail",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 1,
+      "independent_dimensions": 1
+    },
+    "provisional": true
+  },
+  {
+    "id": "multilingual_confidence_hidden_state",
+    "title": "Multilingual confidence signal in hidden states",
+    "n0": 4,
+    "idea_score": 28.0,
+    "raw_score": 31.11,
+    "coverage": 0.9,
+    "status": "STOP_OR_MERGE",
+    "group": "cross-lingual confidence",
+    "decision": "stop output proxy, observe white-box follow-up",
+    "next_minimal_validation": "Extract hidden states on a larger paired holdout before reviving the hypothesis.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "output-layer proxy had near-zero margins"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "current proxy has a clear negative result"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "five paired questions only"
+        ]
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "no hidden-state baseline yet"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "requires hidden-state extraction"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "fail",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "pass",
+      "independent_holdout": "fail",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 1,
+      "independent_dimensions": 1
+    },
+    "provisional": true
+  },
+  {
+    "id": "transfer_neuron_causal_bridge",
+    "title": "Transfer-neuron causal bridge for factual editing",
+    "n0": 7,
+    "idea_score": 20.5,
+    "raw_score": 68.33,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "group": "mechanism identifiability",
+    "decision": "stop until pilot",
+    "next_minimal_validation": "Run tiny-Transformer causal tracing versus local editing on unseen entities, relation rewrites, and cross-language prompts.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "tiny Transformer CPU protocol is specified"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "provisional": true
+  },
+  {
+    "id": "entity_attribute_binding_loop",
+    "title": "Entity–attribute binding loop",
+    "n0": 7,
+    "idea_score": 20.5,
+    "raw_score": 68.33,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "group": "mechanism identifiability",
+    "decision": "stop until causal pilot",
+    "next_minimal_validation": "Use entity/attribute swaps and activation patching on unseen combinations and multi-hop queries.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "synthetic CPU task is feasible"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "provisional": true
+  },
+  {
+    "id": "shared_visual_evidence_subspace",
+    "title": "Shared visual evidence subspace",
+    "n0": 7,
+    "idea_score": 19.5,
+    "raw_score": 65.0,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "group": "cross-modal mechanism",
+    "decision": "stop until intervention exists",
+    "next_minimal_validation": "Test minimal image edits with language-only and random-edit controls on an unseen image domain and multiple task families.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "requires image editing and activation access"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "provisional": true
+  },
+  {
+    "id": "cross_modal_task_vector_invariance",
+    "title": "Cross-modal task-vector invariance",
+    "n0": 6,
+    "idea_score": 17.0,
+    "raw_score": 56.67,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "group": "cross-modal mechanism",
+    "decision": "stop until controlled VLM exists",
+    "next_minimal_validation": "Use a controlled VLM, semantic-preserving image/text transformations, OCR and image-quality controls, and unseen templates/tasks.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "requires a controlled VLM"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "provisional": true
+  },
+  {
+    "id": "data_order_lag_response_matrix",
+    "title": "Data-order lag and mixture response matrix",
+    "n0": 6,
+    "idea_score": 17.0,
+    "raw_score": 56.67,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "group": "sequential sensitivity / memory updates",
+    "decision": "merge with sequential update algebra",
+    "next_minimal_validation": "Fix the final data set and vary order, mixture, and update phase, with time/source holdouts.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "requires controlled training runs and time holdout"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "provisional": true
+  },
+  {
+    "id": "language_reasoning_routing_collapse",
+    "title": "Language-dependent routing collapse in reasoning",
+    "n0": 5,
+    "idea_score": 16.5,
+    "raw_score": 55.0,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "group": "cross-lingual reasoning",
+    "decision": "stop current candidate",
+    "next_minimal_validation": "Run English/Chinese equivalent logic with script and label swaps, tokenization controls, and unseen rule families.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "API and tiny-model protocol are feasible"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "provisional": true
+  },
+  {
+    "id": "cot_cross_language_causal_faithfulness",
+    "title": "Cross-language causal faithfulness of chain of thought",
+    "n0": 5,
+    "idea_score": 16.5,
+    "raw_score": 55.0,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "group": "reasoning faithfulness",
+    "decision": "stop current candidate",
+    "next_minimal_validation": "Run direct/CoT/rationale-swap/step-deletion conditions with unseen language and task holdouts.",
+    "dimension_evidence": {
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "rationale swap protocol is CPU/API feasible"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "provisional": true
+  }
+]
