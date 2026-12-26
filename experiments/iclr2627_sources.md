@@ -98,7 +98,9 @@ notes.kind == "decision"
   Conditional Accept          19
 ```
 
-The 32,951 decision notes match the 32,951 non-withdrawn/non-desk-rejected
+All 32,951 decision notes in this snapshot have `created_at` and
+`modified_at` on **2026-12-17**, immediately after the official Dec 16 final
+decision date. They match the 32,951 non-withdrawn/non-desk-rejected
 submission rows. This is evidence that decision notes are present, while the
 submission status field is a stale workflow status rather than a final label.
 
@@ -157,6 +159,24 @@ review scores and decision notes only as held-out reference outcomes.
 5. Extract a large-model subset by first selecting `primary_area` containing `foundation`, `frontier`, `LLM`, `language`, `NLP` or `agent`, then auditing title/abstract matches for terms such as `large language model`, `LLM`, `language model`, `instruction tuning`, `reasoning`, `tool use`, `RAG`, `RLHF`, `DPO` and `agent`. Report the matching rule and manual exclusions.
 6. Keep `Conditional Accept` separate from `Accept` in the primary analysis. It is a real public decision value in the snapshot and should not be silently collapsed.
 
+For a reproducible strict subset, use the exact ICLR subject area
+`foundation or frontier models, including LLMs`. The checked snapshot contains
+6,700 such submissions, with 5,420 `Submission`, 879 `Withdrawn_Submission` and
+401 `Desk_Rejected_Submission` rows. The helper script in this workspace joins
+the public reviews and decision notes while keeping them out of the idea-stage
+input:
+
+```powershell
+python experiments/extract_iclr2027_llm_sample.py --revision 9327bcf --output work/iclr2627/iclr2027_llm_sample.jsonl
+
+# Optional broader candidate pool, followed by a manual audit.
+python experiments/extract_iclr2027_llm_sample.py --revision 9327bcf --include-text-matches --output work/iclr2627/iclr2027_llm_text_candidates.jsonl
+```
+
+Each emitted row has title/abstract/keywords for P-Idea input, plus
+`decision`, `review_count` and source metadata for held-out evaluation. The
+script does not pass review text or score fields into the scorer.
+
 ## Caveats and anti-leakage rules
 
 - ICLR 2026 qhjqhj data is a May 8 snapshot taken before final decisions. It is not a current final-label release.
@@ -166,4 +186,5 @@ review scores and decision notes only as held-out reference outcomes.
 - Missing review fields are different from a numeric zero. Preserve null/empty values when converting to the P-Idea JSON schema.
 - OpenReview forum pages may render only a loading shell to unauthenticated crawlers. The public mirrors above are the reproducible inputs used in this audit. Do not bypass access controls or infer private notes.
 - These sources are public peer-review records under the stated licenses and OpenReview terms. Cite the forum URL when publishing paper-level examples.
+
 
