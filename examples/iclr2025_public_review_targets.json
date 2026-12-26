@@ -1,0 +1,116 @@
+[
+  {
+    "id": "A6Y7AqlzLW",
+    "title": "Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning",
+    "openreview_url": "https://openreview.net/forum?id=A6Y7AqlzLW",
+    "review_average": 7.142857142857143,
+    "reviewer_scores": [
+      6,
+      6,
+      8,
+      8,
+      6,
+      8,
+      8
+    ],
+    "decision": "accept (spotlight)",
+    "source_dataset": "https://huggingface.co/datasets/demfier/reviewertoo-iclr2025"
+  },
+  {
+    "id": "4ub9gpx9xw",
+    "title": "Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations",
+    "openreview_url": "https://openreview.net/forum?id=4ub9gpx9xw",
+    "review_average": 7.5,
+    "reviewer_scores": [
+      6,
+      8,
+      8,
+      8
+    ],
+    "decision": "accept (spotlight)",
+    "source_dataset": "https://huggingface.co/datasets/demfier/reviewertoo-iclr2025"
+  },
+  {
+    "id": "0yvZm2AjUr",
+    "title": "Monitoring Latent World States in Language Models with Propositional Probes",
+    "openreview_url": "https://openreview.net/forum?id=0yvZm2AjUr",
+    "review_average": 7.5,
+    "reviewer_scores": [
+      8,
+      8,
+      8,
+      6
+    ],
+    "decision": "accept (spotlight)",
+    "source_dataset": "https://huggingface.co/datasets/demfier/reviewertoo-iclr2025"
+  },
+  {
+    "id": "sKYHBTAxVa",
+    "title": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+    "openreview_url": "https://openreview.net/forum?id=sKYHBTAxVa",
+    "review_average": 7.333333333333333,
+    "reviewer_scores": [
+      8,
+      8,
+      6
+    ],
+    "decision": "accept (spotlight)",
+    "source_dataset": "https://huggingface.co/datasets/demfier/reviewertoo-iclr2025"
+  },
+  {
+    "id": "NzEIjnIIzv",
+    "title": "Bitune: Leveraging Bidirectional Attention to Improve Decoder-Only LLMs",
+    "openreview_url": "https://openreview.net/forum?id=NzEIjnIIzv",
+    "review_average": 7.25,
+    "reviewer_scores": [
+      6,
+      10,
+      5,
+      8
+    ],
+    "decision": "reject",
+    "source_dataset": "https://huggingface.co/datasets/demfier/reviewertoo-iclr2025"
+  },
+  {
+    "id": "ouRX6A8RQJ",
+    "title": "Understanding Chain-of-Thought in LLMs Through Information Theory",
+    "openreview_url": "https://openreview.net/forum?id=ouRX6A8RQJ",
+    "review_average": 6.4,
+    "reviewer_scores": [
+      6,
+      5,
+      8,
+      5,
+      8
+    ],
+    "decision": "reject",
+    "source_dataset": "https://huggingface.co/datasets/demfier/reviewertoo-iclr2025"
+  },
+  {
+    "id": "8LZ1D1yqeg",
+    "title": "Task Calibration: Calibrating Large Language Models on Inference Tasks",
+    "openreview_url": "https://openreview.net/forum?id=8LZ1D1yqeg",
+    "review_average": 7,
+    "reviewer_scores": [
+      6,
+      10,
+      5
+    ],
+    "decision": "reject",
+    "source_dataset": "https://huggingface.co/datasets/demfier/reviewertoo-iclr2025"
+  },
+  {
+    "id": "HSGCCUwH7r",
+    "title": "Model Swarms: Collaborative Search to Adapt LLM Experts via Swarm Intelligence",
+    "openreview_url": "https://openreview.net/forum?id=HSGCCUwH7r",
+    "review_average": 6.75,
+    "reviewer_scores": [
+      5,
+      6,
+      8,
+      8
+    ],
+    "decision": "reject",
+    "source_dataset": "https://huggingface.co/datasets/demfier/reviewertoo-iclr2025"
+  }
+]

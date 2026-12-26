@@ -1,0 +1,915 @@
+{
+  "protocol": "P-Idea v0.2 abstract-only external validation",
+  "scoring_rules": {
+    "novelty": "strict axes from title/abstract only",
+    "dimensions": "0-5 from title/abstract only",
+    "gates": "unknown when evidence is not observable in abstract",
+    "review_blindness": "review_scores, reviews_raw, metareview_raw and decision were excluded from scoring input"
+  },
+  "cards": [
+    {
+      "id": "A6Y7AqlzLW",
+      "title": "Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning",
+      "domain": "LLM research",
+      "claim": "Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2025 OpenReview public review record",
+        "openreview_url": "https://openreview.net/forum?id=A6Y7AqlzLW",
+        "paper_id": "A6Y7AqlzLW",
+        "annotation": "abstract-only independent card; reviewer_scores, reviews_raw, metareview_raw and decision were intentionally excluded from scoring input"
+      },
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 2,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 2,
+          "new_algorithm": 2,
+          "field_impact": 3
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: Progress-based process rewards have an explicit mechanism, theory and empirical comparison, but abstract leaves cross-domain validation and strongest PRM baselines unresolved."
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Progress-based process rewards have an explicit mechanism, theory and empirical comparison, but abstract leaves cross-domain validation and strongest PRM baselines unresolved."
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Progress-based process rewards have an explicit mechanism, theory and empirical comparison, but abstract leaves cross-domain validation and strongest PRM baselines unresolved."
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Progress-based process rewards have an explicit mechanism, theory and empirical comparison, but abstract leaves cross-domain validation and strongest PRM baselines unresolved."
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Progress-based process rewards have an explicit mechanism, theory and empirical comparison, but abstract leaves cross-domain validation and strongest PRM baselines unresolved."
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Progress-based process rewards have an explicit mechanism, theory and empirical comparison, but abstract leaves cross-domain validation and strongest PRM baselines unresolved."
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "Progress-based process rewards have an explicit mechanism, theory and empirical comparison, but abstract leaves cross-domain validation and strongest PRM baselines unresolved."
+    },
+    {
+      "id": "4ub9gpx9xw",
+      "title": "Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations",
+      "domain": "LLM research",
+      "claim": "Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2025 OpenReview public review record",
+        "openreview_url": "https://openreview.net/forum?id=4ub9gpx9xw",
+        "paper_id": "4ub9gpx9xw",
+        "annotation": "abstract-only independent card; reviewer_scores, reviews_raw, metareview_raw and decision were intentionally excluded from scoring input"
+      },
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 2,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 2,
+          "new_algorithm": 2,
+          "field_impact": 3
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Causal concept faithfulness is explicit and two tasks are named, but auxiliary-LLM counterfactual validity and independent controls are not visible in the abstract."
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Causal concept faithfulness is explicit and two tasks are named, but auxiliary-LLM counterfactual validity and independent controls are not visible in the abstract."
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Causal concept faithfulness is explicit and two tasks are named, but auxiliary-LLM counterfactual validity and independent controls are not visible in the abstract."
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Causal concept faithfulness is explicit and two tasks are named, but auxiliary-LLM counterfactual validity and independent controls are not visible in the abstract."
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 2,
+          "evidence": [
+            "abstract-only: Causal concept faithfulness is explicit and two tasks are named, but auxiliary-LLM counterfactual validity and independent controls are not visible in the abstract."
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Causal concept faithfulness is explicit and two tasks are named, but auxiliary-LLM counterfactual validity and independent controls are not visible in the abstract."
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 3,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "Causal concept faithfulness is explicit and two tasks are named, but auxiliary-LLM counterfactual validity and independent controls are not visible in the abstract."
+    },
+    {
+      "id": "0yvZm2AjUr",
+      "title": "Monitoring Latent World States in Language Models with Propositional Probes",
+      "domain": "LLM research",
+      "claim": "Monitoring Latent World States in Language Models with Propositional Probes",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2025 OpenReview public review record",
+        "openreview_url": "https://openreview.net/forum?id=0yvZm2AjUr",
+        "paper_id": "0yvZm2AjUr",
+        "annotation": "abstract-only independent card; reviewer_scores, reviews_raw, metareview_raw and decision were intentionally excluded from scoring input"
+      },
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 2,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 2,
+          "new_algorithm": 2,
+          "field_impact": 3
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Compositional probes and a binding subspace are mechanistic claims with Spanish and three failure settings, but intervention and baseline evidence are incomplete."
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Compositional probes and a binding subspace are mechanistic claims with Spanish and three failure settings, but intervention and baseline evidence are incomplete."
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Compositional probes and a binding subspace are mechanistic claims with Spanish and three failure settings, but intervention and baseline evidence are incomplete."
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Compositional probes and a binding subspace are mechanistic claims with Spanish and three failure settings, but intervention and baseline evidence are incomplete."
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 2,
+          "evidence": [
+            "abstract-only: Compositional probes and a binding subspace are mechanistic claims with Spanish and three failure settings, but intervention and baseline evidence are incomplete."
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Compositional probes and a binding subspace are mechanistic claims with Spanish and three failure settings, but intervention and baseline evidence are incomplete."
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 3,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "Compositional probes and a binding subspace are mechanistic claims with Spanish and three failure settings, but intervention and baseline evidence are incomplete."
+    },
+    {
+      "id": "sKYHBTAxVa",
+      "title": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+      "domain": "LLM research",
+      "claim": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2025 OpenReview public review record",
+        "openreview_url": "https://openreview.net/forum?id=sKYHBTAxVa",
+        "paper_id": "sKYHBTAxVa",
+        "annotation": "abstract-only independent card; reviewer_scores, reviews_raw, metareview_raw and decision were intentionally excluded from scoring input"
+      },
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 2,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 2,
+          "new_algorithm": 2,
+          "field_impact": 4
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Benchmark design explicitly targets contamination and judge artifacts, with automatic ground truth, diverse tasks and public artifacts."
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Benchmark design explicitly targets contamination and judge artifacts, with automatic ground truth, diverse tasks and public artifacts."
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: Benchmark design explicitly targets contamination and judge artifacts, with automatic ground truth, diverse tasks and public artifacts."
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: Benchmark design explicitly targets contamination and judge artifacts, with automatic ground truth, diverse tasks and public artifacts."
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Benchmark design explicitly targets contamination and judge artifacts, with automatic ground truth, diverse tasks and public artifacts."
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Benchmark design explicitly targets contamination and judge artifacts, with automatic ground truth, diverse tasks and public artifacts."
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 3,
+        "task_families": 6,
+        "independent_dimensions": 4,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "Benchmark design explicitly targets contamination and judge artifacts, with automatic ground truth, diverse tasks and public artifacts."
+    },
+    {
+      "id": "NzEIjnIIzv",
+      "title": "Bitune: Leveraging Bidirectional Attention to Improve Decoder-Only LLMs",
+      "domain": "LLM research",
+      "claim": "Bitune: Leveraging Bidirectional Attention to Improve Decoder-Only LLMs",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2025 OpenReview public review record",
+        "openreview_url": "https://openreview.net/forum?id=NzEIjnIIzv",
+        "paper_id": "NzEIjnIIzv",
+        "annotation": "abstract-only independent card; reviewer_scores, reviews_raw, metareview_raw and decision were intentionally excluded from scoring input"
+      },
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 2,
+          "new_paradigm": 1,
+          "insight": 1,
+          "new_scenario": 2,
+          "new_algorithm": 2,
+          "field_impact": 2
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Bidirectional prompt attention has ablations and multiple task classes, but the causal role of each component and external holdout are abstract-level unknowns."
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Bidirectional prompt attention has ablations and multiple task classes, but the causal role of each component and external holdout are abstract-level unknowns."
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Bidirectional prompt attention has ablations and multiple task classes, but the causal role of each component and external holdout are abstract-level unknowns."
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Bidirectional prompt attention has ablations and multiple task classes, but the causal role of each component and external holdout are abstract-level unknowns."
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Bidirectional prompt attention has ablations and multiple task classes, but the causal role of each component and external holdout are abstract-level unknowns."
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Bidirectional prompt attention has ablations and multiple task classes, but the causal role of each component and external holdout are abstract-level unknowns."
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 3,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "Bidirectional prompt attention has ablations and multiple task classes, but the causal role of each component and external holdout are abstract-level unknowns."
+    },
+    {
+      "id": "ouRX6A8RQJ",
+      "title": "Understanding Chain-of-Thought in LLMs Through Information Theory",
+      "domain": "LLM research",
+      "claim": "Understanding Chain-of-Thought in LLMs Through Information Theory",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2025 OpenReview public review record",
+        "openreview_url": "https://openreview.net/forum?id=ouRX6A8RQJ",
+        "paper_id": "ouRX6A8RQJ",
+        "annotation": "abstract-only independent card; reviewer_scores, reviews_raw, metareview_raw and decision were intentionally excluded from scoring input"
+      },
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 2,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 2,
+          "new_algorithm": 2,
+          "field_impact": 3
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Information gain provides a formal mechanism and explicit toy/GSM-8K tests, but breadth beyond two settings is limited in the abstract."
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Information gain provides a formal mechanism and explicit toy/GSM-8K tests, but breadth beyond two settings is limited in the abstract."
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Information gain provides a formal mechanism and explicit toy/GSM-8K tests, but breadth beyond two settings is limited in the abstract."
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 2,
+          "evidence": [
+            "abstract-only: Information gain provides a formal mechanism and explicit toy/GSM-8K tests, but breadth beyond two settings is limited in the abstract."
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Information gain provides a formal mechanism and explicit toy/GSM-8K tests, but breadth beyond two settings is limited in the abstract."
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Information gain provides a formal mechanism and explicit toy/GSM-8K tests, but breadth beyond two settings is limited in the abstract."
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "Information gain provides a formal mechanism and explicit toy/GSM-8K tests, but breadth beyond two settings is limited in the abstract."
+    },
+    {
+      "id": "8LZ1D1yqeg",
+      "title": "Task Calibration: Calibrating Large Language Models on Inference Tasks",
+      "domain": "LLM research",
+      "claim": "Task Calibration: Calibrating Large Language Models on Inference Tasks",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2025 OpenReview public review record",
+        "openreview_url": "https://openreview.net/forum?id=8LZ1D1yqeg",
+        "paper_id": "8LZ1D1yqeg",
+        "annotation": "abstract-only independent card; reviewer_scores, reviews_raw, metareview_raw and decision were intentionally excluded from scoring input"
+      },
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 2,
+          "new_paradigm": 1,
+          "insight": 2,
+          "new_scenario": 2,
+          "new_algorithm": 1,
+          "field_impact": 2
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Task reformulation and mutual-information motivation are clear, with 13 inference tasks and few-shot checks, while independent holdout is unspecified."
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Task reformulation and mutual-information motivation are clear, with 13 inference tasks and few-shot checks, while independent holdout is unspecified."
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Task reformulation and mutual-information motivation are clear, with 13 inference tasks and few-shot checks, while independent holdout is unspecified."
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Task reformulation and mutual-information motivation are clear, with 13 inference tasks and few-shot checks, while independent holdout is unspecified."
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Task reformulation and mutual-information motivation are clear, with 13 inference tasks and few-shot checks, while independent holdout is unspecified."
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: Task reformulation and mutual-information motivation are clear, with 13 inference tasks and few-shot checks, while independent holdout is unspecified."
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 4,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "Task reformulation and mutual-information motivation are clear, with 13 inference tasks and few-shot checks, while independent holdout is unspecified."
+    },
+    {
+      "id": "HSGCCUwH7r",
+      "title": "Model Swarms: Collaborative Search to Adapt LLM Experts via Swarm Intelligence",
+      "domain": "LLM research",
+      "claim": "Model Swarms: Collaborative Search to Adapt LLM Experts via Swarm Intelligence",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2025 OpenReview public review record",
+        "openreview_url": "https://openreview.net/forum?id=HSGCCUwH7r",
+        "paper_id": "HSGCCUwH7r",
+        "annotation": "abstract-only independent card; reviewer_scores, reviews_raw, metareview_raw and decision were intentionally excluded from scoring input"
+      },
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 2,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 2,
+          "new_algorithm": 2,
+          "field_impact": 3
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Swarm search has a clear optimization mechanism, low-data claim and 12 baselines across task and preference contexts, but causal attribution of gains is unverified from the abstract."
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Swarm search has a clear optimization mechanism, low-data claim and 12 baselines across task and preference contexts, but causal attribution of gains is unverified from the abstract."
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: Swarm search has a clear optimization mechanism, low-data claim and 12 baselines across task and preference contexts, but causal attribution of gains is unverified from the abstract."
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: Swarm search has a clear optimization mechanism, low-data claim and 12 baselines across task and preference contexts, but causal attribution of gains is unverified from the abstract."
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: Swarm search has a clear optimization mechanism, low-data claim and 12 baselines across task and preference contexts, but causal attribution of gains is unverified from the abstract."
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: Swarm search has a clear optimization mechanism, low-data claim and 12 baselines across task and preference contexts, but causal attribution of gains is unverified from the abstract."
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 3,
+        "task_families": 4,
+        "independent_dimensions": 4,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "Swarm search has a clear optimization mechanism, low-data claim and 12 baselines across task and preference contexts, but causal attribution of gains is unverified from the abstract."
+    }
+  ]
+}

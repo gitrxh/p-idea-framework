@@ -1,0 +1,1338 @@
+[
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "A6Y7AqlzLW",
+    "title": "Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 10,
+      "route": "strict_novelty_ruler",
+      "base": 10.0,
+      "penalty": 0.0
+    },
+    "idea_score": 84.0,
+    "raw_score": 84.0,
+    "conservative_score": 84.0,
+    "coverage": 1.0,
+    "status": "HIGH_SCORE_BLOCKED",
+    "status_layers": {
+      "score_band": "high",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "critical_unknown": true,
+      "all_gates_pass": false,
+      "broad_scope": true,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": true,
+        "two_task_families": true,
+        "third_independent_dimension": true,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 10,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 5.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 2,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 84.0,
+          "conservative_score": 84.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 89.0,
+          "conservative_score": 84.76
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 79.0,
+          "conservative_score": 83.16
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 88.0,
+          "conservative_score": 84.62
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 80.0,
+          "conservative_score": 83.33
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 86.4,
+          "conservative_score": 83.88
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 81.6,
+          "conservative_score": 84.12
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 86.4,
+          "conservative_score": 83.88
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 81.6,
+          "conservative_score": 84.12
+        }
+      ],
+      "conservative_range": [
+        83.16,
+        84.76
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "4ub9gpx9xw",
+    "title": "Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 10,
+      "route": "strict_novelty_ruler",
+      "base": 10.0,
+      "penalty": 0.0
+    },
+    "idea_score": 78.0,
+    "raw_score": 78.0,
+    "conservative_score": 78.0,
+    "coverage": 1.0,
+    "status": "HIGH_SCORE_BLOCKED",
+    "status_layers": {
+      "score_band": "high",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "critical_unknown": true,
+      "all_gates_pass": false,
+      "broad_scope": true,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": true,
+        "two_task_families": true,
+        "third_independent_dimension": true,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 10,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 3,
+      "task_families": 2,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 78.0,
+          "conservative_score": 78.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 83.0,
+          "conservative_score": 79.05
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 73.0,
+          "conservative_score": 76.84
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 81.2,
+          "conservative_score": 78.08
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 74.8,
+          "conservative_score": 77.92
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 80.4,
+          "conservative_score": 78.06
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 75.6,
+          "conservative_score": 77.94
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 80.4,
+          "conservative_score": 78.06
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 75.6,
+          "conservative_score": 77.94
+        }
+      ],
+      "conservative_range": [
+        76.84,
+        79.05
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "0yvZm2AjUr",
+    "title": "Monitoring Latent World States in Language Models with Propositional Probes",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 10,
+      "route": "strict_novelty_ruler",
+      "base": 10.0,
+      "penalty": 0.0
+    },
+    "idea_score": 78.0,
+    "raw_score": 78.0,
+    "conservative_score": 78.0,
+    "coverage": 1.0,
+    "status": "HIGH_SCORE_BLOCKED",
+    "status_layers": {
+      "score_band": "high",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "critical_unknown": true,
+      "all_gates_pass": false,
+      "broad_scope": true,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": true,
+        "two_task_families": true,
+        "third_independent_dimension": true,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 10,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 78.0,
+          "conservative_score": 78.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 83.0,
+          "conservative_score": 79.05
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 73.0,
+          "conservative_score": 76.84
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 81.2,
+          "conservative_score": 78.08
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 74.8,
+          "conservative_score": 77.92
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 80.4,
+          "conservative_score": 78.06
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 75.6,
+          "conservative_score": 77.94
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 80.4,
+          "conservative_score": 78.06
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 75.6,
+          "conservative_score": 77.94
+        }
+      ],
+      "conservative_range": [
+        76.84,
+        79.05
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "sKYHBTAxVa",
+    "title": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 10,
+      "route": "strict_novelty_ruler",
+      "base": 10.0,
+      "penalty": 0.0
+    },
+    "idea_score": 86.0,
+    "raw_score": 86.0,
+    "conservative_score": 86.0,
+    "coverage": 1.0,
+    "status": "HIGH_SCORE_BLOCKED",
+    "status_layers": {
+      "score_band": "very_high",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "critical_unknown": true,
+      "all_gates_pass": false,
+      "broad_scope": true,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": true,
+        "two_task_families": true,
+        "third_independent_dimension": true,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 10,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 5.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 5.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 3,
+      "task_families": 6,
+      "independent_dimensions": 4,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 86.0,
+          "conservative_score": 86.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 91.0,
+          "conservative_score": 86.67
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 81.0,
+          "conservative_score": 85.26
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 88.4,
+          "conservative_score": 85.0
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 83.6,
+          "conservative_score": 87.08
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 88.4,
+          "conservative_score": 85.83
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 83.6,
+          "conservative_score": 86.19
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 89.0,
+          "conservative_score": 86.41
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 83.0,
+          "conservative_score": 85.57
+        }
+      ],
+      "conservative_range": [
+        85.0,
+        87.08
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "NzEIjnIIzv",
+    "title": "Bitune: Leveraging Bidirectional Attention to Improve Decoder-Only LLMs",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 8,
+      "route": "strict_novelty_ruler",
+      "base": 8.0,
+      "penalty": 0.0
+    },
+    "idea_score": 76.0,
+    "raw_score": 76.0,
+    "conservative_score": 76.0,
+    "coverage": 1.0,
+    "status": "HIGH_SCORE_BLOCKED",
+    "status_layers": {
+      "score_band": "high",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "critical_unknown": true,
+      "all_gates_pass": false,
+      "broad_scope": true,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": true,
+        "two_task_families": true,
+        "third_independent_dimension": true,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 8,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 76.0,
+          "conservative_score": 76.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 80.0,
+          "conservative_score": 76.19
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 72.0,
+          "conservative_score": 75.79
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 78.4,
+          "conservative_score": 75.38
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 73.6,
+          "conservative_score": 76.67
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 78.4,
+          "conservative_score": 76.12
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 73.6,
+          "conservative_score": 75.88
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 78.4,
+          "conservative_score": 76.12
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 73.6,
+          "conservative_score": 75.88
+        }
+      ],
+      "conservative_range": [
+        75.38,
+        76.67
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "ouRX6A8RQJ",
+    "title": "Understanding Chain-of-Thought in LLMs Through Information Theory",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 10,
+      "route": "strict_novelty_ruler",
+      "base": 10.0,
+      "penalty": 0.0
+    },
+    "idea_score": 81.0,
+    "raw_score": 81.0,
+    "conservative_score": 81.0,
+    "coverage": 1.0,
+    "status": "HIGH_SCORE_BLOCKED",
+    "status_layers": {
+      "score_band": "high",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "critical_unknown": true,
+      "all_gates_pass": false,
+      "broad_scope": true,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": true,
+        "two_task_families": true,
+        "third_independent_dimension": true,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 10,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 2,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 81.0,
+          "conservative_score": 81.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 86.0,
+          "conservative_score": 81.9
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 76.0,
+          "conservative_score": 80.0
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 84.2,
+          "conservative_score": 80.96
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 77.8,
+          "conservative_score": 81.04
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 83.4,
+          "conservative_score": 80.97
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 78.6,
+          "conservative_score": 81.03
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 83.4,
+          "conservative_score": 80.97
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 78.6,
+          "conservative_score": 81.03
+        }
+      ],
+      "conservative_range": [
+        80.0,
+        81.9
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "8LZ1D1yqeg",
+    "title": "Task Calibration: Calibrating Large Language Models on Inference Tasks",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 8,
+      "route": "strict_novelty_ruler",
+      "base": 8.0,
+      "penalty": 0.0
+    },
+    "idea_score": 77.0,
+    "raw_score": 77.0,
+    "conservative_score": 77.0,
+    "coverage": 1.0,
+    "status": "HIGH_SCORE_BLOCKED",
+    "status_layers": {
+      "score_band": "high",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "critical_unknown": true,
+      "all_gates_pass": false,
+      "broad_scope": true,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": true,
+        "two_task_families": true,
+        "third_independent_dimension": true,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 8,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 5.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 4,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 77.0,
+          "conservative_score": 77.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 81.0,
+          "conservative_score": 77.14
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 73.0,
+          "conservative_score": 76.84
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 79.4,
+          "conservative_score": 76.35
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 74.6,
+          "conservative_score": 77.71
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 79.4,
+          "conservative_score": 77.09
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 74.6,
+          "conservative_score": 76.91
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 79.4,
+          "conservative_score": 77.09
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 74.6,
+          "conservative_score": 76.91
+        }
+      ],
+      "conservative_range": [
+        76.35,
+        77.71
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "HSGCCUwH7r",
+    "title": "Model Swarms: Collaborative Search to Adapt LLM Experts via Swarm Intelligence",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 10,
+      "route": "strict_novelty_ruler",
+      "base": 10.0,
+      "penalty": 0.0
+    },
+    "idea_score": 86.0,
+    "raw_score": 86.0,
+    "conservative_score": 86.0,
+    "coverage": 1.0,
+    "status": "HIGH_SCORE_BLOCKED",
+    "status_layers": {
+      "score_band": "very_high",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "critical_unknown": true,
+      "all_gates_pass": false,
+      "broad_scope": true,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": true,
+        "two_task_families": true,
+        "third_independent_dimension": true,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 10,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 5.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 5.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 3,
+      "task_families": 4,
+      "independent_dimensions": 4,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 86.0,
+          "conservative_score": 86.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 91.0,
+          "conservative_score": 86.67
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 81.0,
+          "conservative_score": 85.26
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 89.2,
+          "conservative_score": 85.77
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 82.8,
+          "conservative_score": 86.25
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 87.8,
+          "conservative_score": 85.24
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 84.2,
+          "conservative_score": 86.8
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 89.0,
+          "conservative_score": 86.41
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 83.0,
+          "conservative_score": 85.57
+        }
+      ],
+      "conservative_range": [
+        85.24,
+        86.8
+      ]
+    }
+  }
+]

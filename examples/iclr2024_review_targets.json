@@ -1,0 +1,2282 @@
+[
+  {
+    "id": "Hikig6ljsd",
+    "title": "Novel Domain Extrapolation with Large Language Models",
+    "domain": "LLM research",
+    "claim": "Novel Domain Extrapolation with Large Language Models",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "Hikig6ljsd",
+      "review_average": 2.5,
+      "review_sd": 1.0,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 1,
+        "new_paradigm": 1,
+        "insight": 1,
+        "new_scenario": 2,
+        "new_algorithm": 1,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract states a mechanism or method: Novel Domain Extrapolation with Large Language Models"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 3,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Abstract reports LLM-to-image synthesis and single/multi-domain DG, but no independent holdout or causal ablation."
+  },
+  {
+    "id": "BrtOzgElD7",
+    "title": "Red Teaming Game: A Game-Theoretic Framework for Red Teaming Language Models",
+    "domain": "LLM research",
+    "claim": "Red Teaming Game: A Game-Theoretic Framework for Red Teaming Language Models",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "BrtOzgElD7",
+      "review_average": 2.5,
+      "review_sd": 1.91,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 1,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract states a mechanism or method: Red Teaming Game: A Game-Theoretic Framework for Red Teaming Language Models"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 2,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Game-theoretic mechanism and multi-turn attack are explicit, while abstract does not establish external validity or causal intervention."
+  },
+  {
+    "id": "qgLyKwXVDs",
+    "title": "FreeLM: Fine-Tuning-Free Language Model",
+    "domain": "LLM research",
+    "claim": "FreeLM: Fine-Tuning-Free Language Model",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "qgLyKwXVDs",
+      "review_average": 2.0,
+      "review_sd": 1.15,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 1,
+        "new_paradigm": 1,
+        "insight": 1,
+        "new_scenario": 1,
+        "new_algorithm": 1,
+        "field_impact": 1
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract states a mechanism or method: FreeLM: Fine-Tuning-Free Language Model"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "unknown",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Teacher-signal and language-signal training are described with broad task claims, but controls and holdouts are not specified."
+  },
+  {
+    "id": "S9YfP4rsfX",
+    "title": "Exploring the Limitations of Graph-based Logical Reasoning in Large Language Models",
+    "domain": "LLM research",
+    "claim": "Exploring the Limitations of Graph-based Logical Reasoning in Large Language Models",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "S9YfP4rsfX",
+      "review_average": 2.5,
+      "review_sd": 1.0,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 1,
+        "new_paradigm": 1,
+        "insight": 1,
+        "new_scenario": 1,
+        "new_algorithm": 0,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract states a mechanism or method: Exploring the Limitations of Graph-based Logical Reasoning in Large Language Models"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 5,
+      "task_families": 2,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Five LLMs and ten graph problems give a falsifiable screen, but abstract-only evidence cannot verify negative controls or task independence."
+  },
+  {
+    "id": "cPmLjxedbD",
+    "title": "A path toward primitive machine intelligence: LMM not LLM is what you need.",
+    "domain": "LLM research",
+    "claim": "A path toward primitive machine intelligence: LMM not LLM is what you need.",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "cPmLjxedbD",
+      "review_average": 1.0,
+      "review_sd": 0.0,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 0,
+        "new_paradigm": 0,
+        "insight": 1,
+        "new_scenario": 0,
+        "new_algorithm": 0,
+        "field_impact": 1
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "abstract states a mechanism or method: A path toward primitive machine intelligence: LMM not LLM is what you need."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 0,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "unknown",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 1,
+      "independent_dimensions": 1,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Proposal-level abstract with an engineering direction and no reported pilot evidence."
+  },
+  {
+    "id": "djcciHhCrt",
+    "title": "Misusing Tools in Large Language Models With Visual Adversarial Examples",
+    "domain": "LLM research",
+    "claim": "Misusing Tools in Large Language Models With Visual Adversarial Examples",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "djcciHhCrt",
+      "review_average": 4.25,
+      "review_sd": 1.5,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 1,
+        "new_scenario": 2,
+        "new_algorithm": 1,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract states a mechanism or method: Misusing Tools in Large Language Models With Visual Adversarial Examples"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Concrete attack claim, quantitative success and similarity metrics are reported, but artifact and independent holdout controls are not available in the abstract."
+  },
+  {
+    "id": "hqUznsPMLn",
+    "title": "ACES: Generating Diverse Programming Puzzles with Autotelic Language Models and Semantic Descriptors",
+    "domain": "LLM research",
+    "claim": "ACES: Generating Diverse Programming Puzzles with Autotelic Language Models and Semantic Descriptors",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "hqUznsPMLn",
+      "review_average": 3.6666666667,
+      "review_sd": 1.15,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract states a mechanism or method: ACES: Generating Diverse Programming Puzzles with Autotelic Language Models and Semantic Descriptors"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Semantic descriptor mechanism and diversity outcomes are explicit, with no abstract-level negative-control specification."
+  },
+  {
+    "id": "6jJFmwAlen",
+    "title": "Investigating the Fairness of Large Language Models for Predictions on Tabular Data",
+    "domain": "LLM research",
+    "claim": "Investigating the Fairness of Large Language Models for Predictions on Tabular Data",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "6jJFmwAlen",
+      "review_average": 4.0,
+      "review_sd": 1.1,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 1,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 1,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract states a mechanism or method: Investigating the Fairness of Large Language Models for Predictions on Tabular Data"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 3,
+      "task_families": 2,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Multiple bias questions, mitigation comparison and label-flipping intervention are reported, while causal attribution remains unresolved."
+  },
+  {
+    "id": "3BUhO4ISkJ",
+    "title": "InstructEdit: Improving Automatic Masks for Diffusion-based Image Editing With User Instructions",
+    "domain": "LLM research",
+    "claim": "InstructEdit: Improving Automatic Masks for Diffusion-based Image Editing With User Instructions",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "3BUhO4ISkJ",
+      "review_average": 3.75,
+      "review_sd": 1.5,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 1,
+        "new_paradigm": 1,
+        "insight": 1,
+        "new_scenario": 2,
+        "new_algorithm": 1,
+        "field_impact": 1
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract states a mechanism or method: InstructEdit: Improving Automatic Masks for Diffusion-based Image Editing With User Instructions"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 2,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "A modular pipeline and reported mask improvements are clear, but the abstract does not isolate which module causes gains."
+  },
+  {
+    "id": "1PPjf4wife",
+    "title": "Leveraging Large Language Models for Optimised Coordination in Textual Multi-Agent Reinforcement Learning",
+    "domain": "LLM research",
+    "claim": "Leveraging Large Language Models for Optimised Coordination in Textual Multi-Agent Reinforcement Learning",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "1PPjf4wife",
+      "review_average": 4.25,
+      "review_sd": 1.5,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract states a mechanism or method: Leveraging Large Language Models for Optimised Coordination in Textual Multi-Agent Reinforcement Learning"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 2,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "FAMA states two coordination mechanisms and four tasks, with baseline comparisons but no independent holdout details."
+  },
+  {
+    "id": "jE8xbmvFin",
+    "title": "Language Models Represent Space and Time",
+    "domain": "LLM research",
+    "claim": "Language Models Represent Space and Time",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "jE8xbmvFin",
+      "review_average": 5.75,
+      "review_sd": 2.06,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 1,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract states a mechanism or method: Language Models Represent Space and Time"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Representation and neuron claims span spatial and temporal datasets, but abstract-only evidence lacks intervention and strong baseline details."
+  },
+  {
+    "id": "0bMmZ3fkCk",
+    "title": "NEFTune: Noisy Embeddings Improve Instruction Finetuning",
+    "domain": "LLM research",
+    "claim": "NEFTune: Noisy Embeddings Improve Instruction Finetuning",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "0bMmZ3fkCk",
+      "review_average": 5.75,
+      "review_sd": 2.06,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 1,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 1,
+        "new_algorithm": 1,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract states a mechanism or method: NEFTune: Noisy Embeddings Improve Instruction Finetuning"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Explicit perturbation, several datasets and large gains are reported, but causal mechanism and contamination controls are not described."
+  },
+  {
+    "id": "ZdjKRbtrth",
+    "title": "Generative Retrieval with Large Language Models",
+    "domain": "LLM research",
+    "claim": "Generative Retrieval with Large Language Models",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "ZdjKRbtrth",
+      "review_average": 4.75,
+      "review_sd": 1.26,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract states a mechanism or method: Generative Retrieval with Large Language Models"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Two-stage constrained generation and six KILT tasks provide clear scope; independent holdout and retrieval controls remain missing."
+  },
+  {
+    "id": "lr806pdNZa",
+    "title": "LLM Censorship: The Problem and its Limitations",
+    "domain": "LLM research",
+    "claim": "LLM Censorship: The Problem and its Limitations",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "lr806pdNZa",
+      "review_average": 4.5,
+      "review_sd": 1.0,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 1,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract states a mechanism or method: LLM Censorship: The Problem and its Limitations"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 2,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Theoretical undecidability and reconstruction arguments are novel, but abstract gives little empirical evidence or baseline separation."
+  },
+  {
+    "id": "AgDICX1h50",
+    "title": "Large Language Models as Analogical Reasoners",
+    "domain": "LLM research",
+    "claim": "Large Language Models as Analogical Reasoners",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "AgDICX1h50",
+      "review_average": 6.0,
+      "review_sd": 1.41,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract states a mechanism or method: Large Language Models as Analogical Reasoners"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 4,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Self-generated exemplars are a clear intervention across math, code and BIG-Bench, with reported average gains but no independent holdout details."
+  },
+  {
+    "id": "2cRzmWXK9N",
+    "title": "Beyond Reverse KL: Generalizing Direct Preference Optimization with Diverse Divergence Constraints",
+    "domain": "LLM research",
+    "claim": "Beyond Reverse KL: Generalizing Direct Preference Optimization with Diverse Divergence Constraints",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "2cRzmWXK9N",
+      "review_average": 7.25,
+      "review_sd": 1.5,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract states a mechanism or method: Beyond Reverse KL: Generalizing Direct Preference Optimization with Diverse Divergence Constraints"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Theoretical derivation, multiple divergences and empirical alignment results are explicit; abstract does not establish replication or artifact controls."
+  },
+  {
+    "id": "7suavRDxe8",
+    "title": "Plausibly Deniable Encryption with Large Language Models",
+    "domain": "LLM research",
+    "claim": "Plausibly Deniable Encryption with Large Language Models",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "7suavRDxe8",
+      "review_average": 6.5,
+      "review_sd": 2.12,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract states a mechanism or method: Plausibly Deniable Encryption with Large Language Models"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "A new cryptographic construction and detection tests are described, but feasibility and security baselines need full-paper verification."
+  },
+  {
+    "id": "6xfe4IVcOu",
+    "title": "Chain of Hindsight aligns Language Models with Feedback",
+    "domain": "LLM research",
+    "claim": "Chain of Hindsight aligns Language Models with Feedback",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "6xfe4IVcOu",
+      "review_average": 7.0,
+      "review_sd": 1.15,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract states a mechanism or method: Chain of Hindsight aligns Language Models with Feedback"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Feedback-as-language mechanism, summarization/dialogue evaluation and human preference results are reported."
+  },
+  {
+    "id": "ceATjGPTUD",
+    "title": "Large Language Models are Efficient Learners of Noise-Robust Speech Recognition",
+    "domain": "LLM research",
+    "claim": "Large Language Models are Efficient Learners of Noise-Robust Speech Recognition",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "ceATjGPTUD",
+      "review_average": 8.0,
+      "review_sd": 1.63,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 1,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract states a mechanism or method: Large Language Models are Efficient Learners of Noise-Robust Speech Recognition"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 2,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Noise embedding and distillation mechanisms are explicit with strong WER improvements, but abstract does not show external task validity."
+  },
+  {
+    "id": "EmUVpfrXWN",
+    "title": "Junk DNA Hypothesis: A Task-Centric Angle of LLM Pre-trained Weights through Sparsity",
+    "domain": "LLM research",
+    "claim": "Junk DNA Hypothesis: A Task-Centric Angle of LLM Pre-trained Weights through Sparsity",
+    "stage": "abstract_screen",
+    "source": {
+      "venue": "ICLR 2024 OpenReview public review score snapshot",
+      "paper_id": "EmUVpfrXWN",
+      "review_average": 6.6666666667,
+      "review_sd": 1.15,
+      "annotation": "abstract-only, blinded to review score during rubric assignment"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 1,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract states a mechanism or method: Junk DNA Hypothesis: A Task-Centric Angle of LLM Pre-trained Weights through Sparsity"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports a testable claim, metric or theoretical condition"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports experiments, datasets or explicit theory"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract names the model/task breadth used"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract reports comparison or claims against prior methods"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract describes an executable method or analysis"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 4,
+      "independent_dimensions": 4,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Weight-magnitude hypothesis is tested across task difficulty, model scale and structured/unstructured sparsity; causal edit and independent holdout details remain incomplete."
+  }
+]

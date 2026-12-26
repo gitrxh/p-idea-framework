@@ -14,6 +14,11 @@ P-Idea is an independent implementation. It does not copy source code from the p
 5. [RISE project evaluation rubric](https://github.com/bhanneke/RISE/blob/main/projects/EVALUATION.md). Used for bounded integer ratings, one-line justifications, positioning, distinctive contribution, and limitations fields.
 6. [Meet-Reviewer-2 reviewing rubric](https://github.com/xf686/Meet-Reviewer-2/blob/main/skills/paper-redteam/references/reviewing-rubric.md). Used for novelty delta, claim–evidence alignment, confound controls, strong baselines, reproducibility checks, and a fairness firewall against invalid criticisms.
 
+## Public external validation sources
+
+7. [ICLR 2024 OpenReview parsed snapshot](https://github.com/astenuz/iclr2024-openreview). The validation experiment uses its public reviewer-score snapshot for a small abstract-only diagnostic sample.
+8. [ICLR 2025 reviewer dataset mirror](https://huggingface.co/datasets/demfier/reviewertoo-iclr2025). The validation experiment uses its public paper metadata and reviewer-score fields, with the original OpenReview forum URLs retained per paper.
+
 ## What P-Idea does not claim
 
 - The external projects do not validate P-Idea's weights.

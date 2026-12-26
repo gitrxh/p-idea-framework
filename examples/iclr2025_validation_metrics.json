@@ -1,0 +1,128 @@
+{
+  "n": 8,
+  "target": "public OpenReview reviewer-average score",
+  "IdeaScore": {
+    "spearman_rho": -0.23030726004361676,
+    "kendall_tau": -0.15097027121927944,
+    "pearson_r": -0.2909173106458423
+  },
+  "InnovationIndex": {
+    "spearman_rho": 0.12674485010489558,
+    "kendall_tau": 0.1111111111111111,
+    "pearson_r": -0.025016704968097703
+  },
+  "top_k_overlap": {
+    "k5": 0.6,
+    "k10": 1.0
+  },
+  "low_quartile_mean": {
+    "review_average": 6.575,
+    "idea_score": 83.5
+  },
+  "high_quartile_mean": {
+    "review_average": 7.5,
+    "idea_score": 78.0
+  },
+  "status_counts": {
+    "HIGH_SCORE_BLOCKED": 8
+  },
+  "rows": [
+    {
+      "id": "A6Y7AqlzLW",
+      "title": "Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning",
+      "review_average": 7.142857142857143,
+      "review_sd": null,
+      "decision": "accept (spotlight)",
+      "idea_score": 84.0,
+      "innovation_index": 10,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "4ub9gpx9xw",
+      "title": "Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations",
+      "review_average": 7.5,
+      "review_sd": null,
+      "decision": "accept (spotlight)",
+      "idea_score": 78.0,
+      "innovation_index": 10,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "0yvZm2AjUr",
+      "title": "Monitoring Latent World States in Language Models with Propositional Probes",
+      "review_average": 7.5,
+      "review_sd": null,
+      "decision": "accept (spotlight)",
+      "idea_score": 78.0,
+      "innovation_index": 10,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "sKYHBTAxVa",
+      "title": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+      "review_average": 7.333333333333333,
+      "review_sd": null,
+      "decision": "accept (spotlight)",
+      "idea_score": 86.0,
+      "innovation_index": 10,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "NzEIjnIIzv",
+      "title": "Bitune: Leveraging Bidirectional Attention to Improve Decoder-Only LLMs",
+      "review_average": 7.25,
+      "review_sd": null,
+      "decision": "reject",
+      "idea_score": 76.0,
+      "innovation_index": 8,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "ouRX6A8RQJ",
+      "title": "Understanding Chain-of-Thought in LLMs Through Information Theory",
+      "review_average": 6.4,
+      "review_sd": null,
+      "decision": "reject",
+      "idea_score": 81.0,
+      "innovation_index": 10,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "8LZ1D1yqeg",
+      "title": "Task Calibration: Calibrating Large Language Models on Inference Tasks",
+      "review_average": 7.0,
+      "review_sd": null,
+      "decision": "reject",
+      "idea_score": 77.0,
+      "innovation_index": 8,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "HSGCCUwH7r",
+      "title": "Model Swarms: Collaborative Search to Adapt LLM Experts via Swarm Intelligence",
+      "review_average": 6.75,
+      "review_sd": null,
+      "decision": "reject",
+      "idea_score": 86.0,
+      "innovation_index": 10,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    }
+  ],
+  "protocol": "P-Idea v0.2",
+  "review_scores_used_after_scoring": true,
+  "decision_is_evaluation_only": true,
+  "limitations": [
+    "abstract-only cards",
+    "manual annotation",
+    "purposive or stratified sample",
+    "review-score snapshot is not a paper acceptance model"
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "n": 20,
+  "target": "public OpenReview reviewer-average score",
+  "IdeaScore": {
+    "spearman_rho": 0.70199969506815,
+    "kendall_tau": 0.5591478661103411,
+    "pearson_r": 0.7284696376186739
+  },
+  "InnovationIndex": {
+    "spearman_rho": 0.6498623091215663,
+    "kendall_tau": 0.5420801581664316,
+    "pearson_r": 0.6920284075702063
+  },
+  "top_k_overlap": {
+    "k5": 0.4,
+    "k10": 0.7
+  },
+  "low_quartile_mean": {
+    "review_average": 2.1,
+    "idea_score": 50.5
+  },
+  "high_quartile_mean": {
+    "review_average": 7.08333333334,
+    "idea_score": 77.0
+  },
+  "status_counts": {
+    "HIGH_SCORE_BLOCKED": 12,
+    "OBSERVE": 5,
+    "STOP_OR_MERGE": 3
+  },
+  "rows": [
+    {
+      "id": "Hikig6ljsd",
+      "title": "Novel Domain Extrapolation with Large Language Models",
+      "review_average": 2.5,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 54.0,
+      "innovation_index": 6,
+      "status": "STOP_OR_MERGE",
+      "coverage": 1.0
+    },
+    {
+      "id": "BrtOzgElD7",
+      "title": "Red Teaming Game: A Game-Theoretic Framework for Red Teaming Language Models",
+      "review_average": 2.5,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 69.5,
+      "innovation_index": 9,
+      "status": "OBSERVE",
+      "coverage": 1.0
+    },
+    {
+      "id": "qgLyKwXVDs",
+      "title": "FreeLM: Fine-Tuning-Free Language Model",
+      "review_average": 2.0,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 51.5,
+      "innovation_index": 5,
+      "status": "STOP_OR_MERGE",
+      "coverage": 1.0
+    },
+    {
+      "id": "S9YfP4rsfX",
+      "title": "Exploring the Limitations of Graph-based Logical Reasoning in Large Language Models",
+      "review_average": 2.5,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 61.0,
+      "innovation_index": 4,
+      "status": "OBSERVE",
+      "coverage": 1.0
+    },
+    {
+      "id": "cPmLjxedbD",
+      "title": "A path toward primitive machine intelligence: LMM not LLM is what you need.",
+      "review_average": 1.0,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 16.5,
+      "innovation_index": 1,
+      "status": "STOP_OR_MERGE",
+      "coverage": 1.0
+    },
+    {
+      "id": "djcciHhCrt",
+      "title": "Misusing Tools in Large Language Models With Visual Adversarial Examples",
+      "review_average": 4.25,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 69.5,
+      "innovation_index": 7,
+      "status": "OBSERVE",
+      "coverage": 1.0
+    },
+    {
+      "id": "hqUznsPMLn",
+      "title": "ACES: Generating Diverse Programming Puzzles with Autotelic Language Models and Semantic Descriptors",
+      "review_average": 3.6666666667,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 74.5,
+      "innovation_index": 9,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "6jJFmwAlen",
+      "title": "Investigating the Fairness of Large Language Models for Predictions on Tabular Data",
+      "review_average": 4.0,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 71.5,
+      "innovation_index": 7,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "3BUhO4ISkJ",
+      "title": "InstructEdit: Improving Automatic Masks for Diffusion-based Image Editing With User Instructions",
+      "review_average": 3.75,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 56.0,
+      "innovation_index": 6,
+      "status": "OBSERVE",
+      "coverage": 1.0
+    },
+    {
+      "id": "1PPjf4wife",
+      "title": "Leveraging Large Language Models for Optimised Coordination in Textual Multi-Agent Reinforcement Learning",
+      "review_average": 4.25,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 72.5,
+      "innovation_index": 9,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "jE8xbmvFin",
+      "title": "Language Models Represent Space and Time",
+      "review_average": 5.75,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 75.5,
+      "innovation_index": 9,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "0bMmZ3fkCk",
+      "title": "NEFTune: Noisy Embeddings Improve Instruction Finetuning",
+      "review_average": 5.75,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 71.0,
+      "innovation_index": 6,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "ZdjKRbtrth",
+      "title": "Generative Retrieval with Large Language Models",
+      "review_average": 4.75,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 75.5,
+      "innovation_index": 9,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "lr806pdNZa",
+      "title": "LLM Censorship: The Problem and its Limitations",
+      "review_average": 4.5,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 60.5,
+      "innovation_index": 9,
+      "status": "OBSERVE",
+      "coverage": 1.0
+    },
+    {
+      "id": "AgDICX1h50",
+      "title": "Large Language Models as Analogical Reasoners",
+      "review_average": 6.0,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 76.5,
+      "innovation_index": 9,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "2cRzmWXK9N",
+      "title": "Beyond Reverse KL: Generalizing Direct Preference Optimization with Diverse Divergence Constraints",
+      "review_average": 7.25,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 89.0,
+      "innovation_index": 10,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "7suavRDxe8",
+      "title": "Plausibly Deniable Encryption with Large Language Models",
+      "review_average": 6.5,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 71.0,
+      "innovation_index": 10,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "6xfe4IVcOu",
+      "title": "Chain of Hindsight aligns Language Models with Feedback",
+      "review_average": 7.0,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 73.5,
+      "innovation_index": 9,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "ceATjGPTUD",
+      "title": "Large Language Models are Efficient Learners of Noise-Robust Speech Recognition",
+      "review_average": 8.0,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 70.0,
+      "innovation_index": 8,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    },
+    {
+      "id": "EmUVpfrXWN",
+      "title": "Junk DNA Hypothesis: A Task-Centric Angle of LLM Pre-trained Weights through Sparsity",
+      "review_average": 6.6666666667,
+      "review_sd": null,
+      "decision": null,
+      "idea_score": 81.5,
+      "innovation_index": 9,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0
+    }
+  ],
+  "protocol": "P-Idea v0.2",
+  "review_scores_used_after_scoring": true,
+  "decision_is_evaluation_only": true,
+  "limitations": [
+    "abstract-only cards",
+    "manual annotation",
+    "purposive or stratified sample",
+    "review-score snapshot is not a paper acceptance model"
+  ]
+}
