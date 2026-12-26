@@ -64,7 +64,7 @@ def innovation_index(novelty: dict[str, Any] | None) -> tuple[int, dict[str, Any
         }
     base = sum(_number(core.get(k)) for k in (
         "new_problem", "new_paradigm", "insight", "new_scenario", "new_algorithm",
-    )) + _number(core.get("field_impact")) + pioneer
+    )) + pioneer
     return int(max(0.0, min(10.0, base - penalty))), {"route": route, "base": base, "penalty": penalty}
 
 
@@ -103,7 +103,8 @@ def _scope_flags(scope: dict[str, Any]) -> dict[str, bool]:
 
 def _weighted_score(card: dict[str, Any], weights: dict[str, float]) -> tuple[float, float, dict[str, Any]]:
     novelty, _ = innovation_index(card.get("novelty", {}))
-    novelty_present = isinstance(card.get("novelty"), dict)
+    novelty_obj = card.get("novelty")
+    novelty_present = isinstance(novelty_obj, dict) and novelty_obj.get("status", "rated") != "missing" and bool(novelty_obj.get("core") or novelty_obj.get("benchmark_axes"))
     dimensions = card.get("dimensions", {}) or {}
     weighted = 0.0
     rated_weight = 0.0

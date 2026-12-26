@@ -24,14 +24,14 @@ P-Idea 只评估大模型研究 idea 的创新性和前置研究准备度。`p_a
 
 | idea | Innovation Index | conservative_score | coverage | 状态 | 主要阻断项 |
 | --- | ---: | ---: | ---: | --- | --- |
-| contamination matched-gain controls | 7/10 | 72.5 | 1.00 | `RESEARCH_READY` | 仅 1 个模型家族，独立维度不足，部分门槛仍为 `partial/unknown` |
+| contamination matched-gain controls | 7/10 | 72.5 | 1.00 | `HIGH_SCORE_BLOCKED` | 仅 1 个模型家族，独立维度不足，部分门槛仍为 `partial/unknown` |
 | internal mechanism identifiability | 8/10 | 55.0 | 1.00 | `OBSERVE` | 运行时和跨模型/跨任务证据未完成，负对照、独立留出、强基线等未证实 |
 
 高创新性不会自动升级状态。缺少硬门槛时，分数只表示当前证据的筛选信号，不能替代实验结果。
 
 ## 验证命令
 
-在 `p-idea-repo` 目录执行：
+在 `p-idea` 目录执行：
 
 ```powershell
 & 'D:\Anaconda\python.exe' -m unittest discover -s tests -v
@@ -39,7 +39,7 @@ P-Idea 只评估大模型研究 idea 的创新性和前置研究准备度。`p_a
 & 'D:\Anaconda\python.exe' .\p_idea.py compare --input .\examples\current_examples.json --output .\pairwise_results.json
 ```
 
-当前测试结果为 8/8 通过。CLI 不联网、不启动 NPU、不连接 910C2，也不提交 NPU 工单。
+当前测试结果为 8/8 通过，主包和 repo 镜像均已运行。样例卡片通过 JSON Schema 校验。CLI 不联网、不启动 NPU、不连接 910C2，也不提交 NPU 工单。
 
 ## 已知限制
 
@@ -56,4 +56,23 @@ P-Idea 只评估大模型研究 idea 的创新性和前置研究准备度。`p_a
 3. 用人工双评与实际 pilot 成败做外部校准，估计权重敏感性、阈值稳定性和误阻断率。
 4. 对 matched-gain controls 和 internal mechanism identifiability 追加独立维度、强基线、因果干预与伪影控制，再重新运行同一版本 CLI。
 5. 只有在上述证据闭环后，才考虑把状态升级为 `ORAL_BP_CANDIDATE`。该状态仍然不是论文 `P(Accept)`。
+
+
+## Gemini / Antigravity audit
+
+The local Antigravity CLI was found at `E:\Antigravity\CLI\agy.exe`, version 1.6.4, but it required interactive Google authentication and produced no model output. Separately, the local `adrs-gemini.cmd` gateway completed three role-separated Gemini reviews with reported model `gemini-4-carbon` for innovation, mechanism/causal, and experiment design. The strongest-opposition gateway round failed the wrapper model-version check. Those three memos were compared against the deterministic queue. They suggested future evidence-coverage and claim-class fields, but did not justify changing v0.2 weights, gates, statuses, or the 14-item results.
+
+## Queue artifacts
+
+- `CURRENT_QUEUE_EVALUATION.md` contains the 14-direction report with dimension evidence, gates, decisions, next minimum validation, and merge groups.
+- `examples/current_queue_cards.json` is the input card set.
+- `examples/current_queue_scores.json` is the deterministic batch output.
+- `examples/current_queue_pairwise.json` is the pairwise audit output.
+- `examples/current_queue_evaluation.json` is the structured report index.
+
+## Gemini / Antigravity audit
+
+GEMINI_AUDIT.md records CLI discovery, three completed Gemini role reviews, one authentication-only Antigravity check, one failed strongest-opposing gateway round, and the decision to keep v0.2 weights/statuses unchanged pending calibration. The completed reviews support a future v0.3 split between rubric coverage and evidence coverage, claim-class gates, stage-tiered gates, and an INSUFFICIENT_EVIDENCE distinction. They did not justify changing current results.
+
+
 

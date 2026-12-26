@@ -5,87 +5,284 @@
   "description": "Input card for the offline P-Idea triage protocol. It is not a paper acceptance model.",
   "type": "object",
   "additionalProperties": true,
-  "required": ["id", "title", "claim", "closest_prior", "novelty", "dimensions", "gates", "scope"],
+  "required": [
+    "id",
+    "title",
+    "claim",
+    "closest_prior",
+    "novelty",
+    "dimensions",
+    "gates",
+    "scope"
+  ],
   "properties": {
-    "id": {"type": "string", "minLength": 1},
-    "title": {"type": "string", "minLength": 1},
-    "domain": {"type": "string"},
-    "claim": {"type": "string", "minLength": 1},
-    "stage": {"enum": ["idea", "pilot", "draft"]},
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "domain": {
+      "type": "string"
+    },
+    "claim": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stage": {
+      "enum": [
+        "idea",
+        "pilot",
+        "draft"
+      ]
+    },
     "closest_prior": {
-      "type": "array", "minItems": 3,
-      "items": {"type": "object", "required": ["citation", "delta"], "properties": {"citation": {"type": "string"}, "delta": {"type": "string"}, "evidence": {"type": "string"}}}
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "citation",
+          "delta"
+        ],
+        "properties": {
+          "citation": {
+            "type": "string"
+          },
+          "delta": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          }
+        }
+      }
     },
     "novelty": {
-      "type": "object", "required": ["routing_mode", "core", "pioneer_bonus", "penalties"],
+      "type": "object",
+      "required": [
+        "routing_mode",
+        "core",
+        "pioneer_bonus",
+        "penalties"
+      ],
       "properties": {
-        "routing_mode": {"enum": ["strict_novelty_ruler", "analytical_diagnostic_route", "fallback_default"]},
-        "core": {"type": "object", "properties": {
-          "new_problem": {"type": "number", "minimum": 0, "maximum": 10},
-          "new_paradigm": {"type": "number", "minimum": 0, "maximum": 10},
-          "insight": {"type": "number", "minimum": 0, "maximum": 10},
-          "new_scenario": {"type": "number", "minimum": 0, "maximum": 10},
-          "new_algorithm": {"type": "number", "minimum": 0, "maximum": 10},
-          "field_impact": {"type": "number", "minimum": 0, "maximum": 10}
-        }},
-        "benchmark_axes": {"type": "object", "additionalProperties": {"type": "number"}},
-        "pioneer_bonus": {"type": "number", "minimum": 0, "maximum": 3},
-        "penalties": {"type": "object", "properties": {
-          "textbook_assembly_exercise": {"type": "number", "minimum": 0},
-          "artificial_closed_assumption_tautology": {"type": "number", "minimum": 0},
-          "zero_gain_overcomplexity": {"type": "number", "minimum": 0}
-        }}
+        "routing_mode": {
+          "enum": [
+            "strict_novelty_ruler",
+            "analytical_diagnostic_route",
+            "fallback_default"
+          ]
+        },
+        "core": {
+          "type": "object",
+          "properties": {
+            "new_problem": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "new_paradigm": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "insight": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "new_scenario": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "new_algorithm": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "field_impact": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 4
+            }
+          }
+        },
+        "benchmark_axes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number"
+          }
+        },
+        "pioneer_bonus": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "penalties": {
+          "type": "object",
+          "properties": {
+            "textbook_assembly_exercise": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "artificial_closed_assumption_tautology": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "zero_gain_overcomplexity": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          }
+        }
       }
     },
     "dimensions": {
       "type": "object",
       "properties": {
-        "mechanism": {"$ref": "#/$defs/dimension"},
-        "falsifiability": {"$ref": "#/$defs/dimension"},
-        "evidence_readiness": {"$ref": "#/$defs/dimension"},
-        "breadth": {"$ref": "#/$defs/dimension"},
-        "baseline_separation": {"$ref": "#/$defs/dimension"},
-        "feasibility": {"$ref": "#/$defs/dimension"}
+        "mechanism": {
+          "$ref": "#/$defs/dimension"
+        },
+        "falsifiability": {
+          "$ref": "#/$defs/dimension"
+        },
+        "evidence_readiness": {
+          "$ref": "#/$defs/dimension"
+        },
+        "breadth": {
+          "$ref": "#/$defs/dimension"
+        },
+        "baseline_separation": {
+          "$ref": "#/$defs/dimension"
+        },
+        "feasibility": {
+          "$ref": "#/$defs/dimension"
+        }
       }
     },
     "gates": {
       "type": "object",
       "properties": {
-        "duplicate_check": {"$ref": "#/$defs/gate"},
-        "nearest_prior_map": {"$ref": "#/$defs/gate"},
-        "mechanism_causality": {"$ref": "#/$defs/gate"},
-        "causal_intervention": {"$ref": "#/$defs/gate"},
-        "falsifiability": {"$ref": "#/$defs/gate"},
-        "negative_control": {"$ref": "#/$defs/gate"},
-        "independent_holdout": {"$ref": "#/$defs/gate"},
-        "cross_task_external_validity": {"$ref": "#/$defs/gate"},
-        "strong_baseline": {"$ref": "#/$defs/gate"},
-        "artifact_controls": {"$ref": "#/$defs/gate"},
-        "reproducibility": {"$ref": "#/$defs/gate"}
+        "duplicate_check": {
+          "$ref": "#/$defs/gate"
+        },
+        "nearest_prior_map": {
+          "$ref": "#/$defs/gate"
+        },
+        "mechanism_causality": {
+          "$ref": "#/$defs/gate"
+        },
+        "causal_intervention": {
+          "$ref": "#/$defs/gate"
+        },
+        "falsifiability": {
+          "$ref": "#/$defs/gate"
+        },
+        "negative_control": {
+          "$ref": "#/$defs/gate"
+        },
+        "independent_holdout": {
+          "$ref": "#/$defs/gate"
+        },
+        "cross_task_external_validity": {
+          "$ref": "#/$defs/gate"
+        },
+        "strong_baseline": {
+          "$ref": "#/$defs/gate"
+        },
+        "artifact_controls": {
+          "$ref": "#/$defs/gate"
+        },
+        "reproducibility": {
+          "$ref": "#/$defs/gate"
+        }
       }
     },
     "scope": {
-      "type": "object", "properties": {
-        "model_families": {"type": "integer", "minimum": 0},
-        "task_families": {"type": "integer", "minimum": 0},
-        "independent_dimensions": {"type": "integer", "minimum": 0},
-        "independent_holdout": {"type": "boolean"},
-        "causal_intervention": {"type": "boolean"},
-        "strong_baseline": {"type": "boolean"}
+      "type": "object",
+      "properties": {
+        "model_families": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "task_families": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "independent_dimensions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "independent_holdout": {
+          "type": "boolean"
+        },
+        "causal_intervention": {
+          "type": "boolean"
+        },
+        "strong_baseline": {
+          "type": "boolean"
+        },
+        "third_dimension_type": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     },
-    "reviewers": {"type": "array", "items": {"type": "object"}}
+    "reviewers": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
   },
   "$defs": {
     "dimension": {
-      "type": "object", "required": ["status"],
+      "type": "object",
+      "required": [
+        "status"
+      ],
       "properties": {
-        "status": {"enum": ["missing", "rated", "partial", "blocked"]},
-        "score": {"type": ["number", "null"], "minimum": 0, "maximum": 5},
-        "evidence": {"type": "array", "items": {"type": "string"}},
-        "note": {"type": "string"}
+        "status": {
+          "enum": [
+            "missing",
+            "rated",
+            "partial",
+            "blocked"
+          ]
+        },
+        "score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 5
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "note": {
+          "type": "string"
+        }
       }
     },
-    "gate": {"enum": ["pass", "partial", "fail", "unknown"]}
+    "gate": {
+      "enum": [
+        "pass",
+        "partial",
+        "fail",
+        "unknown"
+      ]
+    }
   }
 }
