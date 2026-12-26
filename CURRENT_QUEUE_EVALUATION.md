@@ -261,3 +261,8 @@ Continue the matched-gain extension, the verifier-budget real-model pilot, and t
 - Serialization pilot: `C:/Users/zrx/Documents/Codex/2026-12-26/agent-15-cpu-api-3-iclr/outputs/c1_serialization_pilot_report.md`
 - Verifier pilot: `C:/Users/zrx/Documents/Codex/2026-12-26/agent-15-cpu-api-3-iclr/outputs/c2_verifier_budget_pilot_report.md`
 - Source arbitration pilot: `C:/Users/zrx/Documents/Codex/2026-12-26/knowledge-updating-continual-learning-long-term/outputs/source-arbitration-behavior-pilot.md`
+
+### Interpretation note
+STOP_OR_MERGE on low-coverage cards is a conservative resource decision under v0.2. It does not claim that the unrun mechanism was empirically falsified. The Gemini audit recommends a future INSUFFICIENT_EVIDENCE label, but v0.2 results remain unchanged for reproducibility.
+
+
