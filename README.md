@@ -37,4 +37,4 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 & 'D:\Anaconda\python.exe' -m unittest discover -s .\tests -v
 ```
 
-当前协议是内部 provisional triage 量表。后续应使用人工双评、已完成 pilot 的结果和留出任务做权重校准，不把单次模型或单次评审当作真值。
+当前协议是内部 provisional triage 量表。当前 14 个方向的评测见 [`CURRENT_QUEUE_EVALUATION.md`](CURRENT_QUEUE_EVALUATION.md)。后续应使用人工双评、已完成 pilot 的结果和留出任务做权重校准，不把单次模型或单次评审当作真值。
