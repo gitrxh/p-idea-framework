@@ -120,6 +120,23 @@ class PIdeaTests(unittest.TestCase):
             self.assertTrue(payload["score_is_not_p_accept"])
             self.assertIn("weight_sensitivity", payload)
 
+    def test_load_cards_accepts_ledger_envelope(self):
+        value = {"protocol": "ledger adapter", "cards": [card(id="wrapped")], "ledger_diagnostics": {"n_cards": 1}}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "ledger.json"
+            path.write_text(json.dumps(value), encoding="utf-8")
+            cards = p_idea.load_cards(path)
+        self.assertEqual([item["id"] for item in cards], ["wrapped"])
+
+    def test_score_preserves_ledger_diagnostics(self):
+        value = card(id="ledger-row", ledger_diagnostics={
+            "missing": ["mechanism"], "coverage": None,
+            "blocking_gates": ["independent_holdout"],
+        })
+        result = p_idea.score_card(value)
+        self.assertEqual(result["ledger_diagnostics"]["missing"], ["mechanism"])
+        self.assertIn("independent_holdout", result["ledger_diagnostics"]["blocking_gates"])
+
 
 if __name__ == "__main__":
     unittest.main()

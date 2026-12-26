@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/p-idea/ledger-candidate.schema.json",
+  "title": "P-Idea ledger adapter output",
+  "description": "Batch card envelope for an overnight LLM/VLM idea ledger. Missing scores remain missing.",
+  "type": "object",
+  "required": ["protocol", "source", "cards", "ledger_diagnostics"],
+  "properties": {
+    "protocol": {"type": "string"},
+    "source": {"type": "string"},
+    "headers": {"type": "array", "items": {"type": "string"}},
+    "cards": {"type": "array", "items": {"$ref": "#/$defs/card"}},
+    "ledger_diagnostics": {
+      "type": "object",
+      "required": ["n_cards", "missing_ids", "coverage_missing_ids", "blocking_gates", "duplicate_candidates", "evidence_level_counts"],
+      "properties": {
+        "n_cards": {"type": "integer", "minimum": 0},
+        "missing_ids": {"type": "array", "items": {"type": "string"}},
+        "coverage_missing_ids": {"type": "array", "items": {"type": "string"}},
+        "blocking_gates": {"type": "object"},
+        "duplicate_candidates": {"type": "array"},
+        "duplicate_threshold": {"type": "number", "minimum": 0, "maximum": 1},
+        "evidence_level_counts": {"type": "object"}
+      }
+    }
+  },
+  "$defs": {
+    "card": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["id", "title", "claim", "closest_prior", "novelty", "dimensions", "gates", "scope"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "title": {"type": "string", "minLength": 1},
+        "claim": {"type": "string", "minLength": 1},
+        "closest_prior": {"type": "array"},
+        "novelty": {"type": "object"},
+        "dimensions": {"type": "object"},
+        "gates": {"type": "object"},
+        "scope": {"type": "object"}
+      }
+    }
+  }
+}

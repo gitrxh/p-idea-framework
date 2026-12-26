@@ -299,6 +299,10 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
         "input_validation": {"valid": not input_errors, "errors": input_errors},
         "score_is_not_p_accept": True,
     }
+    # Preserve provenance from batch ledger adapters so missingness, claimed
+    # coverage, and blocking gates remain visible after scoring.
+    if isinstance(card.get("ledger_diagnostics"), dict):
+        result["ledger_diagnostics"] = card["ledger_diagnostics"]
     if include_sensitivity:
         result["weight_sensitivity"] = _sensitivity(card)
     return result
@@ -309,6 +313,11 @@ def load_cards(path: str | Path) -> list[dict[str, Any]]:
     if isinstance(value, list):
         return value
     if isinstance(value, dict):
+        # Ledger adapters and other batch producers may wrap cards with
+        # provenance and diagnostics. Preserve the envelope on disk while
+        # scoring its cards through the normal batch path.
+        if isinstance(value.get("cards"), list):
+            return value["cards"]
         return [value]
     raise ValueError("input JSON must be an object or an array")
 

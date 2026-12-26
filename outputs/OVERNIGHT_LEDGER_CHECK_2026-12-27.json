@@ -1,0 +1,24 @@
+{
+  "protocol": "P-Idea overnight ledger compatibility check v0.1",
+  "source": "..\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
+  "source_sha256": "e49bd8a22ff9b2e32a7ea2c292532abc5f303e099a990eef9fe70e4819e67778",
+  "n_cards": 237,
+  "evidence_level_counts": {
+    "cross_model": 0,
+    "missing": 169,
+    "mock_only": 2,
+    "real_task": 0,
+    "single_model": 0,
+    "unclassified": 66
+  },
+  "duplicate_candidates": 18,
+  "score_status_counts": {
+    "STOP_OR_MERGE": 237
+  },
+  "score_coverage_counts": {
+    "0.0": 237
+  },
+  "all_scores_missing": true,
+  "score_policy": "all scores and gates remain missing/unknown unless explicitly supplied in a later card edit",
+  "diagnostic_only": true
+}\n

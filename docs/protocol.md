@@ -103,6 +103,20 @@ CLI 还会输出 `input_validation`。它检查必需字段、已评分维度的
 
 CLI 输出的 `status_layers` 会显式记录 `failed_gates`、`unknown_gates`、`partial_gates` 和 `blocking_gates`。其中 `blocking_gates` 只包含关键门槛中的 `fail` 或 `unknown`，用于生成下一步补证据清单。`partial_gates` 会保留在审计记录中，但不会单独触发阻断。这样高分 idea 的 `HIGH_SCORE_BLOCKED` 状态可追溯到具体证据缺口。
 
+## 批量候选 ledger 兼容
+
+`experiments/ledger_to_cards.py` 可以把 overnight Markdown ledger 转成带 `cards` 数组的 JSON envelope。每张卡保留 `ledger_diagnostics`，其中包括 `missing`、`coverage`、`blocking_gates`、`evidence_level`、证据原文和下一步反例。`p_idea.py batch` 会识别这个 envelope，不需要手工拆分卡片，评分结果也会保留这些来源诊断。
+
+证据层级按以下顺序记录：
+
+1. `missing`。没有可审计结果，或 ledger 只给出计划。
+2. `mock_only`。mock、合成或占位信号，不能称作真实验证。
+3. `single_model`。一个模型家族或一个模型上的结果。
+4. `cross_model`。至少两个模型家族上的结果，仍需检查任务外部有效性。
+5. `real_task`。真实任务或生产约束下的可审计结果，仍需独立留出和因果门槛。
+
+未能从 ledger 明确分类时记为 `unclassified`。转换器只报告 token overlap 的 alias/merge 候选，不自动删除或合并任何方向。候选卡的分数保持 `missing`，门槛保持 `unknown`，直到有明确证据写回卡片。
+
 ## 评审流程
 
 1. **结构化 idea 卡片**。固定问题、机制、最接近工作、可证伪预测、最小实验和停止条件。

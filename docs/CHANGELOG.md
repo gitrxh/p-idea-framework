@@ -59,3 +59,13 @@ reports percentile 95% intervals for IdeaScore and InnovationIndex Spearman
 correlations and for the descriptive decision AUC when both labels are present.
 The intervals quantify uncertainty in the small purposive samples and do not
 alter card scores, status thresholds, or the meaning of IdeaScore.
+
+## 2026-12-27 — Overnight ledger compatibility
+
+Added `experiments/ledger_to_cards.py` and `schema/ledger_candidate.schema.json`.
+The adapter preserves ledger missingness, coverage, blocking gates, evidence
+text, next falsifier and evidence level in `ledger_diagnostics`. It recognizes
+`missing`, `mock_only`, `single_model`, `cross_model` and `real_task` without
+promoting an unclassified row. Token-overlap duplicate candidates are reported
+for alias or merge review, while no candidate is merged automatically. The
+batch loader now accepts a JSON envelope containing `cards`.

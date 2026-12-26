@@ -11,6 +11,14 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 & 'D:\Anaconda\python.exe' .\p_idea.py score --input .\my_idea.json --output .\my_idea.score.json
 & 'D:\Anaconda\python.exe' .\p_idea.py batch --input .\ideas.json --output .\ideas.scores.json
 & 'D:\Anaconda\python.exe' .\p_idea.py compare --input .\ideas.json --output .\ideas.compare.json
+
+# 将 overnight Markdown ledger 转成保留诊断字段的批量卡片
+& 'D:\Anaconda\python.exe' experiments\ledger_to_cards.py `
+  --input ..\OVERNIGHT_IDEA_LEDGER_2026-12-27.md `
+  --output .\overnight_ledger.cards.json
+& 'D:\Anaconda\python.exe' .\p_idea.py batch `
+  --input .\overnight_ledger.cards.json `
+  --output .\overnight_ledger.scores.json
 ```
 
 `score` 接受一个对象或对象数组。`batch` 明确要求批量输入。`compare` 会先评分，再输出每一对 idea 的分差和诊断性胜者。所有命令均只读本地 JSON，不调用模型或网络。
@@ -27,6 +35,9 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 - `weight_sensitivity` 默认对 novelty、mechanism、falsifiability、evidence_readiness 做 ±20% 一因子扰动。
 - `status_layers` 现在同时列出 `failed_gates`、`unknown_gates`、`partial_gates` 和 `blocking_gates`。`blocking_gates` 是关键门槛中导致当前状态不能放行的具体门槛，便于把 `HIGH_SCORE_BLOCKED` 转成下一步补证据清单。
 - `input_validation` 会报告必需字段、维度分数和门槛值的问题。它只提示卡片需要修复，不改变已有分数或状态计算。
+- `ledger_to_cards.py` 接受 Markdown ledger 或等价的表格行，输出可供 `batch` 使用的 `cards` envelope。ledger 的 `missing`、`coverage`、`blocking_gates`、证据层级和下一步反例会保存在每张卡的 `ledger_diagnostics` 中，评分结果也会保留这些诊断。
+- 证据层级分为 `missing`、`mock_only`、`single_model`、`cross_model` 和 `real_task`。未明确标注时使用 `unclassified`，不会根据标题推断真实实验已完成。
+- ledger 转换只做 alias/merge 候选提示，不自动合并。重复机制必须人工复核后再决定是否合并。
 
 ## 硬门槛和状态
 
@@ -48,4 +59,6 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 ```
 
 当前协议是内部 provisional triage 量表。当前 14 个方向的评测见 [`CURRENT_QUEUE_EVALUATION.md`](CURRENT_QUEUE_EVALUATION.md)。公开 ICLR 2024/2025 reviewer-score 外部实验见 [`outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md)。ICLR 2026/2027 扩展验证见 [`outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md)。固定 seed 的 bootstrap 诊断结果见 [`outputs/ICLR_2026_2027_BOOTSTRAP_DIAGNOSTICS.json`](outputs/ICLR_2026_2027_BOOTSTRAP_DIAGNOSTICS.json)。后续应使用人工双评、已完成 pilot 的结果和留出任务做权重校准，不把单次模型或单次评审当作真值。
+
+当前 overnight ledger 的兼容性快照见 [`outputs/OVERNIGHT_LEDGER_CHECK_2026-12-27.json`](outputs/OVERNIGHT_LEDGER_CHECK_2026-12-27.json)。这是转换诊断，不是对 237 个候选的质量结论。
 
