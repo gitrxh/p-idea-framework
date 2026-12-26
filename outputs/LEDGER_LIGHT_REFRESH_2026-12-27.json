@@ -1,8 +1,8 @@
 {
   "protocol": "P-Idea lightweight ledger refresh v0.2",
-  "checked_at_utc": "2026-12-26T18:11:07.005832+00:00",
-  "source_lines": 898,
-  "source_sha256": "90970f3e7609e69e6ae382d7b7feb322a77ad840c95784e756a90683244b27f8",
+  "checked_at_utc": "2026-12-26T18:40:31.079500+00:00",
+  "source_lines": 911,
+  "source_sha256": "6d61fbdde0453dac0141ae3238dc6c04703ebe215068279b23c4116b117da9ff",
   "n_cards": 654,
   "unique_ids": 654,
   "duplicate_id_count": 0,
@@ -14,7 +14,7 @@
     "single_model": 0,
     "unclassified": 140
   },
-  "previous_evidence_level_counts": {
+  "previous_frozen_evidence_level_counts": {
     "cross_model": 0,
     "missing": 499,
     "mock_only": 15,
@@ -22,7 +22,29 @@
     "single_model": 0,
     "unclassified": 140
   },
-  "mock_iteration_notes_change_evidence_levels": true,
+  "evidence_levels_unchanged": true,
+  "service_attempt_blockers": [
+    {
+      "pilot": "VS2-10",
+      "status": "missing",
+      "blocker": "deterministic service reproduction does not establish model or production evidence"
+    },
+    {
+      "pilot": "VLM",
+      "status": "missing",
+      "blocker": "API lacked image/video/audio inputs, fixed seed/temperature, and stable judge availability"
+    },
+    {
+      "pilot": "FVLM-083",
+      "status": "missing",
+      "blocker": "judge truncation/rate limiting prevents a stable real-service comparison"
+    },
+    {
+      "pilot": "FVLM-091",
+      "status": "missing",
+      "blocker": "judge truncation/rate limiting prevents a stable OOD false-positive estimate"
+    }
+  ],
   "scores_recomputed": false,
-  "policy": "Refresh only. Mock and iteration notes do not upgrade evidence levels or scores."
+  "policy": "Service reproductions and API-limited attempts remain missing. No score or status upgrade is inferred."
 }
