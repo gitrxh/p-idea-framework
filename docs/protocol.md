@@ -66,6 +66,8 @@ conservative_score = raw_score × coverage
 
 `raw_score` 说明现有证据支持的质量，`coverage` 说明还缺多少信息。筛选状态使用 `conservative_score`，避免一个只填了创新性而没有实验协议的 idea 得到虚高分。
 
+CLI 还会输出 `input_validation`。它检查必需字段、已评分维度的取值范围和门槛枚举值。输入问题会被记录为诊断信息，不会替代 `missing`、改变评分权重或自动修改状态。
+
 ## 硬门槛
 
 每个门槛的状态只能是 `pass`、`partial`、`fail` 或 `unknown`。

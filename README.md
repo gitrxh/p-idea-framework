@@ -26,6 +26,7 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 - `reviewers` 可记录多位评审的维度分数。输出中的 `reviewer_disagreement` 报告范围、标准差和分歧标记。
 - `weight_sensitivity` 默认对 novelty、mechanism、falsifiability、evidence_readiness 做 ±20% 一因子扰动。
 - `status_layers` 现在同时列出 `failed_gates`、`unknown_gates`、`partial_gates` 和 `blocking_gates`。`blocking_gates` 是关键门槛中导致当前状态不能放行的具体门槛，便于把 `HIGH_SCORE_BLOCKED` 转成下一步补证据清单。
+- `input_validation` 会报告必需字段、维度分数和门槛值的问题。它只提示卡片需要修复，不改变已有分数或状态计算。
 
 ## 硬门槛和状态
 

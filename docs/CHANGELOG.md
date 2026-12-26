@@ -42,3 +42,11 @@ but its unknown value does not independently block a state under the protocol.
 This is an additive reporting change. It does not modify weights, score
 thresholds, or the meaning of `IdeaScore`. Tests cover the separation of
 unknown, partial, failed, and non-blocking gate states.
+
+## 2026-12-26 — Input validation diagnostics
+
+The CLI now emits `input_validation` with required-field, dimension-range, and
+gate-enum diagnostics. Invalid input remains visible in the scored output so a
+reviewer can repair the card without silently converting missing evidence to a
+zero score. The validation layer does not change weights, thresholds, or status
+classification.

@@ -32,6 +32,18 @@ class PIdeaTests(unittest.TestCase):
         result = p_idea.score_card(value)
         self.assertEqual(result["dimensions"]["mechanism"]["status"], "invalid")
         self.assertAlmostEqual(result["coverage"], 0.25)
+        self.assertFalse(result["input_validation"]["valid"])
+        self.assertTrue(any("score must be numeric" in error for error in result["input_validation"]["errors"]))
+
+    def test_input_validation_reports_missing_fields_without_changing_score(self):
+        value = card()
+        value.pop("claim")
+        value["gates"]["negative_control"] = "unknown-value"
+        result = p_idea.score_card(value)
+        self.assertFalse(result["input_validation"]["valid"])
+        self.assertIn("missing required field: claim", result["input_validation"]["errors"])
+        self.assertTrue(any("gates.negative_control" in error for error in result["input_validation"]["errors"]))
+        self.assertEqual(result["status"], "STOP_OR_MERGE")
 
     def test_alias_causal_intervention_keeps_old_cards_usable(self):
         value = card(gates={"causal_intervention": "pass"})

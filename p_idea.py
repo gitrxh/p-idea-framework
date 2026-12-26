@@ -34,10 +34,59 @@ GATES = [
 ]
 GATE_VALUES = {"pass", "partial", "fail", "unknown"}
 CRITICAL_GATES = set(GATES) - {"nearest_prior_map"}
+REQUIRED_CARD_FIELDS = {
+    "id", "title", "claim", "closest_prior", "novelty", "dimensions", "gates", "scope",
+}
+DIMENSION_FIELDS = tuple(name for name in WEIGHTS if name != "novelty")
 
 
 def _number(value: Any, default: float = 0.0) -> float:
     return float(value) if isinstance(value, (int, float)) and not isinstance(value, bool) else default
+
+
+def validate_card(card: Any) -> list[str]:
+    """Return input issues without changing the score or status calculation."""
+    if not isinstance(card, dict):
+        return ["card must be a JSON object"]
+    errors: list[str] = []
+    for field in sorted(REQUIRED_CARD_FIELDS - set(card)):
+        errors.append(f"missing required field: {field}")
+    if "closest_prior" in card and not isinstance(card.get("closest_prior"), list):
+        errors.append("closest_prior must be an array")
+    novelty = card.get("novelty")
+    if "novelty" in card and not isinstance(novelty, dict):
+        errors.append("novelty must be an object")
+    dimensions = card.get("dimensions")
+    if "dimensions" in card and not isinstance(dimensions, dict):
+        errors.append("dimensions must be an object")
+    elif isinstance(dimensions, dict):
+        for name in DIMENSION_FIELDS:
+            cell = dimensions.get(name)
+            if cell is None:
+                continue
+            if not isinstance(cell, dict):
+                errors.append(f"dimensions.{name} must be an object")
+                continue
+            status = cell.get("status", "missing")
+            if status == "rated":
+                value = cell.get("score")
+                if not isinstance(value, (int, float)) or isinstance(value, bool) or not 0 <= float(value) <= MAX_DIMENSION_SCORE:
+                    errors.append(f"dimensions.{name}.score must be numeric in [0, 5] when rated")
+                if "evidence" in cell and not isinstance(cell.get("evidence"), list):
+                    errors.append(f"dimensions.{name}.evidence must be an array")
+            elif status not in {"missing", "rated"}:
+                errors.append(f"dimensions.{name}.status must be missing or rated")
+    gates = card.get("gates")
+    if "gates" in card and not isinstance(gates, dict):
+        errors.append("gates must be an object")
+    elif isinstance(gates, dict):
+        for gate, value in gates.items():
+            if gate in GATES and value not in GATE_VALUES:
+                errors.append(f"gates.{gate} must be one of {sorted(GATE_VALUES)}")
+    scope = card.get("scope")
+    if "scope" in card and not isinstance(scope, dict):
+        errors.append("scope must be an object")
+    return errors
 
 
 def innovation_index(novelty: dict[str, Any] | None) -> tuple[int, dict[str, Any]]:
@@ -229,6 +278,9 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
 
 
 def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[str, Any]:
+    if not isinstance(card, dict):
+        raise TypeError("card must be a JSON object")
+    input_errors = validate_card(card)
     novelty, novelty_meta = innovation_index(card.get("novelty", {}))
     raw_score, conservative_score, details = _weighted_score(card, WEIGHTS)
     rated_weight = sum(float(cell["weight"]) for cell in details.values() if cell.get("status") == "rated")
@@ -244,6 +296,7 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
         "status": status, "status_layers": layers, "dimensions": details,
         "gates": gates, "scope": card.get("scope", {}) or {},
         "reviewer_disagreement": _reviewer_disagreement(card),
+        "input_validation": {"valid": not input_errors, "errors": input_errors},
         "score_is_not_p_accept": True,
     }
     if include_sensitivity:
