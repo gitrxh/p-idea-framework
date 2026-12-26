@@ -70,9 +70,6 @@ The local Antigravity CLI was found at `E:\Antigravity\CLI\agy.exe`, version 1.6
 - `examples/current_queue_pairwise.json` is the pairwise audit output.
 - `examples/current_queue_evaluation.json` is the structured report index.
 
-## Gemini / Antigravity audit
-
-GEMINI_AUDIT.md records CLI discovery, three completed Gemini role reviews, one authentication-only Antigravity check, one failed strongest-opposing gateway round, and the decision to keep v0.2 weights/statuses unchanged pending calibration. The completed reviews support a future v0.3 split between rubric coverage and evidence coverage, claim-class gates, stage-tiered gates, and an INSUFFICIENT_EVIDENCE distinction. They did not justify changing current results.
 
 
 
