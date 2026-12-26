@@ -72,3 +72,11 @@ placeholder rows cannot be mistaken for prior-work evidence. In the next card
 revision, add an valuation_surface object with model families, task families,
 and independent dimensions. It remains status: missing until those surfaces
 are explicitly specified and auditable.
+
+## R6 protocol hardening
+
+R6-E-02, R6-C-02 and R6-E-05 are documented in
+outputs/R6_PROTOCOL_HARDENING_2026-12-27.md. The accompanying CPU-FSM smoke
+results are in outputs/R6_PROTOCOL_SMOKE_RESULTS.json. They check protocol and
+statistical wiring only. Their vidence_status remains missing, so they do
+not upgrade P-Idea evidence or scientific validation.

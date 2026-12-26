@@ -1,0 +1,31 @@
+{
+  "protocol_smoke_test": true,
+  "evidence_status": "missing",
+  "R6-E-02": {
+    "pooled_plugin": {
+      "A": 0.875,
+      "B": 0.875
+    },
+    "per_task_macro": {
+      "A": 0.635,
+      "B": 0.875
+    },
+    "rank_pooled": "tie",
+    "rank_per_task": "B>A",
+    "note": "Synthetic heterogeneity creates an aggregation-order inversion."
+  },
+  "R6-C-02": {
+    "true_effect": 0.2,
+    "did_matched_control": 0.2,
+    "did_mismatched_control": 0.35,
+    "bias_from_control_shift": 0.14999999999999997,
+    "note": "Synthetic control shift is deliberately injected. This is a protocol sanity check, not detector evidence."
+  },
+  "R6-E-05": {
+    "n": 100,
+    "surface_only_false_pass_rate": 0.7,
+    "backend_only_false_fail_rate": 0.15,
+    "dual_oracle_error_rate": 0.0,
+    "note": "Synthetic disagreement is deliberate. Real agent/backend traces are still missing."
+  }
+}

@@ -2,9 +2,9 @@
   "protocol": "P-Idea central ledger audit v0.2",
   "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
   "snapshot_frozen": true,
-  "checked_at_utc": "2026-12-26T17:50:13.817280+00:00",
-  "source_sha256": "3d1fbed86a1bd88ec2034770fc35fc9535fee6ad0f4c8630e2fbf156ffd5c97b",
-  "source_lines": 848,
+  "checked_at_utc": "2026-12-26T17:57:03.912976+00:00",
+  "source_sha256": "52bf5e6687413af443492c43fe63b6248d16a309eef09190c0a43bf858e21abd",
+  "source_lines": 867,
   "n_cards": 654,
   "duplicate_candidates": 129,
   "confirmed_automatic_merges": 0,
@@ -21,6 +21,9 @@
     "rows_with_padding": 654,
     "rows_with_missing_evaluation_surface": 654,
     "interpretation": "Structural placeholders do not count as verified nearest-prior evidence."
+  },
+  "evaluation_surface_coverage": {
+    "missing": 654
   },
   "field_consistency": {
     "invalid_card_count": 0,
@@ -39,6 +42,13 @@
     "fast_pretrain_blocking": false,
     "fast_pretrain_warning_count": 20,
     "policy": "machine idea_score is authoritative; legacy P-Idea score is separate"
+  },
+  "r6_protocol_smoke": {
+    "status": "protocol_sanity_only",
+    "evidence_status": "missing",
+    "protocol_smoke_test": true,
+    "source": "outputs/R6_PROTOCOL_SMOKE_RESULTS.json",
+    "note": "CPU-FSM smoke checks protocol/statistics wiring. It is not model evidence and does not upgrade any P-Idea evidence field."
   },
   "score_status_counts": {
     "STOP_OR_MERGE": 654
