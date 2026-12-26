@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "p-idea"
+version = "0.2.0"
+description = "Evidence-grounded triage for LLM research ideas"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Zhang Ranxu"}]
+dependencies = []
+
+[project.scripts]
+p-idea = "p_idea:main"
+
+[tool.setuptools]
+py-modules = ["p_idea"]

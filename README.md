@@ -1,0 +1,40 @@
+# P-Idea v0.2
+
+P-Idea 是面向大模型研究 idea 的离线前置筛选器。它把 P-Accept 4.2 的创新性部分拆成 `p_accept_innovation.score_0_10`，再结合机制、可证伪性、证据准备度、跨任务有效性、强基线和可复现性给出资源决策分数。
+
+P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备好目标 venue 后，才单独运行 P-Accept。
+
+## 快速运行
+
+```powershell
+& 'D:\Anaconda\python.exe' .\p_idea.py template --output .\my_idea.json
+& 'D:\Anaconda\python.exe' .\p_idea.py score --input .\my_idea.json --output .\my_idea.score.json
+& 'D:\Anaconda\python.exe' .\p_idea.py batch --input .\ideas.json --output .\ideas.scores.json
+& 'D:\Anaconda\python.exe' .\p_idea.py compare --input .\ideas.json --output .\ideas.compare.json
+```
+
+`score` 接受一个对象或对象数组。`batch` 明确要求批量输入。`compare` 会先评分，再输出每一对 idea 的分差和诊断性胜者。所有命令均只读本地 JSON，不调用模型或网络。
+
+## 评分卡约定
+
+- `p_accept_innovation.score_0_10` 只代表 P-Accept 的创新性分量。它不是接收概率。
+- `raw_score` 在已有评分权重上归一化，`coverage` 是被 `rated` 字段覆盖的权重比例。
+- `conservative_score` 把缺失项按零计入总分，`idea_score` 是其兼容别名。
+- `status: missing` 与 `status: rated, score: 0` 含义不同。前者不计入 `raw_score` 的分母，后者是有证据的零分并计入覆盖率。
+- 每个非零分数应附 `evidence`。没有证据时保留 `missing`，不要用零分掩盖缺失。
+- `reviewers` 可记录多位评审的维度分数。输出中的 `reviewer_disagreement` 报告范围、标准差和分歧标记。
+- `weight_sensitivity` 默认对 novelty、mechanism、falsifiability、evidence_readiness 做 ±20% 一因子扰动。
+
+## 硬门槛和状态
+
+门槛包括最近邻去重、机制因果性、可证伪性、负对照、独立留出、跨任务外部有效性、强基线、伪影控制和可复现性。`causal_intervention` 作为旧卡片的兼容别名保留。
+
+`ORAL_BP_CANDIDATE` 还必须同时具备 P-Accept 创新分数至少 7、IdeaScore 至少 85、全部门槛通过、两个模型家族、两个任务族、第三独立维度、独立留出、因果干预和强基线。缺少任一条件时，最高为 `HIGH_SCORE_BLOCKED`。
+
+## 测试
+
+```powershell
+& 'D:\Anaconda\python.exe' -m unittest discover -s .\tests -v
+```
+
+当前协议是内部 provisional triage 量表。后续应使用人工双评、已完成 pilot 的结果和留出任务做权重校准，不把单次模型或单次评审当作真值。

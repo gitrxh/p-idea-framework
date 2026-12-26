@@ -1,0 +1,201 @@
+[
+  {
+    "id": "contamination_matched_gain_controls",
+    "title": "Matched-gain controls for contamination identifiability",
+    "domain": "LLM evaluation",
+    "stage": "pilot",
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 1,
+        "new_algorithm": 0
+      },
+      "pioneer_bonus": 1,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "BoolQ matched-gain DID=0.066"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "held-out raw sequence and JSON field-reorder control"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "GPT-2 and Contam-Small, BoolQ and OpenBookQA"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "two benchmarks, with cross-language and detector-family extensions still missing"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "matched-gain comparison rather than raw contamination score"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "CPU pilot with auditable outputs and no NPU dependency"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "causal_intervention": "pass",
+      "negative_control": "pass",
+      "independent_holdout": "partial",
+      "strong_baseline": "partial",
+      "artifact_controls": "partial",
+      "reproducibility": "pass"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 2,
+      "independent_dimensions": 2
+    },
+    "notes": "Provisional score from existing pilot only. It is not an Oral or Best Paper verdict.",
+    "claim": "Matched-gain controls reduce the apparent contamination gain while preserving performance under an independently held-out raw-sequence control.",
+    "closest_prior": [
+      {
+        "citation": "Contamination-detection benchmark baselines (primary-paper map pending)",
+        "delta": "They report contamination or memorization signals; this idea tests matched-gain causal identifiability.",
+        "evidence": "provisional placeholder; verify primary citations before use"
+      },
+      {
+        "citation": "Data contamination audit methods (primary-paper map pending)",
+        "delta": "They use raw score differences; this idea adds matched-gain controls.",
+        "evidence": "provisional placeholder; verify primary citations before use"
+      },
+      {
+        "citation": "Counterfactual evaluation controls (primary-paper map pending)",
+        "delta": "This idea specializes the control to contamination-matched gains.",
+        "evidence": "provisional placeholder; verify primary citations before use"
+      }
+    ]
+  },
+  {
+    "id": "internal_mechanism_identifiability",
+    "title": "Internal mechanism identifiability under function-equivalent circuits",
+    "domain": "LLM interpretability",
+    "stage": "idea",
+    "novelty": {
+      "routing_mode": "analytical_diagnostic_route",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 1,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 1,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "causal tracing and editing mismatch are explicit testable mechanisms"
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "function-equivalent transform and causal editing counterexamples are specified"
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "runtime lacks the required PyTorch/Transformers path"
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "cross-model and cross-task holdout not built"
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "editing and probing baselines are planned, not run"
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "tiny-model CPU route is plausible after runtime repair"
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "causal_intervention": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "notes": "High conceptual promise, currently blocked by missing runtime and evidence.",
+    "claim": "Function-equivalent circuit transformations can preserve outputs while changing the internal mechanism identified by causal tracing and editing.",
+    "closest_prior": [
+      {
+        "citation": "Causal tracing literature (primary-paper map pending)",
+        "delta": "Existing tracing localizes effects; this idea tests identifiability under function-equivalent circuits.",
+        "evidence": "provisional placeholder; verify primary citations before use"
+      },
+      {
+        "citation": "Activation editing literature (primary-paper map pending)",
+        "delta": "Editing changes outputs or behavior; this idea tests whether inferred mechanism is invariant.",
+        "evidence": "provisional placeholder; verify primary citations before use"
+      },
+      {
+        "citation": "Probe and representation analysis (primary-paper map pending)",
+        "delta": "Probes expose decodable information; this idea separates decodability from causal mechanism.",
+        "evidence": "provisional placeholder; verify primary citations before use"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2298 @@
+[
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "contamination_matched_gain_controls",
+    "title": "Matched-gain controls for contamination identifiability",
+    "stage": "pilot",
+    "p_accept_innovation": {
+      "score_0_10": 7,
+      "route": "strict_novelty_ruler",
+      "base": 7.0,
+      "penalty": 0.0
+    },
+    "idea_score": 72.5,
+    "raw_score": 72.5,
+    "conservative_score": 72.5,
+    "coverage": 1.0,
+    "status": "RESEARCH_READY",
+    "status_layers": {
+      "score_band": "high",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": true,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": true,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 7,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 5.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "pass",
+      "causal_intervention": "pass",
+      "falsifiability": "pass",
+      "negative_control": "pass",
+      "independent_holdout": "partial",
+      "cross_task_external_validity": "partial",
+      "strong_baseline": "partial",
+      "artifact_controls": "partial",
+      "reproducibility": "pass"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 2,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": true,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 72.5,
+          "conservative_score": 72.5
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 76.0,
+          "conservative_score": 72.38
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 69.0,
+          "conservative_score": 72.63
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 74.9,
+          "conservative_score": 72.02
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 70.1,
+          "conservative_score": 73.02
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 74.9,
+          "conservative_score": 72.72
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 70.1,
+          "conservative_score": 72.27
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 74.9,
+          "conservative_score": 72.72
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 70.1,
+          "conservative_score": 72.27
+        }
+      ],
+      "conservative_range": [
+        72.02,
+        73.02
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "transfer_neuron_causal_bridge",
+    "title": "Transfer-neuron causal bridge for factual editing",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 7,
+      "route": "strict_novelty_ruler",
+      "base": 7.0,
+      "penalty": 0.0
+    },
+    "idea_score": 20.5,
+    "raw_score": 68.33,
+    "conservative_score": 20.5,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "status_layers": {
+      "score_band": "low",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": false,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 7,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 0
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 68.33,
+          "conservative_score": 20.5
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 72.0,
+          "conservative_score": 22.86
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 64.6,
+          "conservative_score": 17.89
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 71.07,
+          "conservative_score": 19.71
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 65.6,
+          "conservative_score": 21.35
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 70.38,
+          "conservative_score": 19.9
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 66.28,
+          "conservative_score": 21.13
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 70.38,
+          "conservative_score": 19.9
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 66.28,
+          "conservative_score": 21.13
+        }
+      ],
+      "conservative_range": [
+        17.89,
+        22.86
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "language_reasoning_routing_collapse",
+    "title": "Language-dependent routing collapse in reasoning",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 5,
+      "route": "strict_novelty_ruler",
+      "base": 5.0,
+      "penalty": 0.0
+    },
+    "idea_score": 16.5,
+    "raw_score": 55.0,
+    "conservative_score": 16.5,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "status_layers": {
+      "score_band": "low",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": false,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 5,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 0
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 55.0,
+          "conservative_score": 16.5
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 57.0,
+          "conservative_score": 18.1
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 53.2,
+          "conservative_score": 14.74
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 57.2,
+          "conservative_score": 15.87
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 52.8,
+          "conservative_score": 17.19
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 56.65,
+          "conservative_score": 16.02
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 53.35,
+          "conservative_score": 17.01
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 56.65,
+          "conservative_score": 16.02
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 53.35,
+          "conservative_score": 17.01
+        }
+      ],
+      "conservative_range": [
+        14.74,
+        18.1
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "multilingual_confidence_hidden_state",
+    "title": "Multilingual confidence signal in hidden states",
+    "stage": "observe",
+    "p_accept_innovation": {
+      "score_0_10": 4,
+      "route": "strict_novelty_ruler",
+      "base": 4.0,
+      "penalty": 0.0
+    },
+    "idea_score": 28.0,
+    "raw_score": 31.11,
+    "conservative_score": 28.0,
+    "coverage": 0.9,
+    "status": "STOP_OR_MERGE",
+    "status_layers": {
+      "score_band": "low",
+      "evidence_band": "sparse",
+      "gate_band": "failed",
+      "critical_fail": true,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": false,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 4,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 1.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 1.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 1.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "fail",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "pass",
+      "independent_holdout": "fail",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 1,
+      "independent_dimensions": 1
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 31.11,
+          "conservative_score": 28.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 33.16,
+          "conservative_score": 28.57
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 29.06,
+          "conservative_score": 27.37
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 31.86,
+          "conservative_score": 27.69
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 30.36,
+          "conservative_score": 28.33
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 32.34,
+          "conservative_score": 28.35
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 29.88,
+          "conservative_score": 27.63
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 31.68,
+          "conservative_score": 27.77
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 30.55,
+          "conservative_score": 28.25
+        }
+      ],
+      "conservative_range": [
+        27.37,
+        28.57
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "cross_modal_task_vector_invariance",
+    "title": "Cross-modal task-vector invariance",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 6,
+      "route": "strict_novelty_ruler",
+      "base": 6.0,
+      "penalty": 0.0
+    },
+    "idea_score": 17.0,
+    "raw_score": 56.67,
+    "conservative_score": 17.0,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "status_layers": {
+      "score_band": "low",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": false,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 6,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 0
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 56.67,
+          "conservative_score": 17.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 60.0,
+          "conservative_score": 19.05
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 53.2,
+          "conservative_score": 14.74
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 58.93,
+          "conservative_score": 16.35
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 54.4,
+          "conservative_score": 17.71
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 58.37,
+          "conservative_score": 16.5
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 54.97,
+          "conservative_score": 17.53
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 58.37,
+          "conservative_score": 16.5
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 54.97,
+          "conservative_score": 17.53
+        }
+      ],
+      "conservative_range": [
+        14.74,
+        19.05
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "shared_visual_evidence_subspace",
+    "title": "Shared visual evidence subspace",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 7,
+      "route": "strict_novelty_ruler",
+      "base": 7.0,
+      "penalty": 0.0
+    },
+    "idea_score": 19.5,
+    "raw_score": 65.0,
+    "conservative_score": 19.5,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "status_layers": {
+      "score_band": "low",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": false,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 7,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 0
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 65.0,
+          "conservative_score": 19.5
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 69.0,
+          "conservative_score": 21.9
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 60.8,
+          "conservative_score": 16.84
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 67.6,
+          "conservative_score": 18.75
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 62.4,
+          "conservative_score": 20.31
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 66.95,
+          "conservative_score": 18.93
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 63.05,
+          "conservative_score": 20.1
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 66.95,
+          "conservative_score": 18.93
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 63.05,
+          "conservative_score": 20.1
+        }
+      ],
+      "conservative_range": [
+        16.84,
+        21.9
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "entity_attribute_binding_loop",
+    "title": "Entity–attribute binding loop",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 7,
+      "route": "strict_novelty_ruler",
+      "base": 7.0,
+      "penalty": 0.0
+    },
+    "idea_score": 20.5,
+    "raw_score": 68.33,
+    "conservative_score": 20.5,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "status_layers": {
+      "score_band": "low",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": false,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 7,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 0
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 68.33,
+          "conservative_score": 20.5
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 72.0,
+          "conservative_score": 22.86
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 64.6,
+          "conservative_score": 17.89
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 71.07,
+          "conservative_score": 19.71
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 65.6,
+          "conservative_score": 21.35
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 70.38,
+          "conservative_score": 19.9
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 66.28,
+          "conservative_score": 21.13
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 70.38,
+          "conservative_score": 19.9
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 66.28,
+          "conservative_score": 21.13
+        }
+      ],
+      "conservative_range": [
+        17.89,
+        22.86
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "cot_cross_language_causal_faithfulness",
+    "title": "Cross-language causal faithfulness of chain of thought",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 5,
+      "route": "strict_novelty_ruler",
+      "base": 5.0,
+      "penalty": 0.0
+    },
+    "idea_score": 16.5,
+    "raw_score": 55.0,
+    "conservative_score": 16.5,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "status_layers": {
+      "score_band": "low",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": false,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 5,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 0
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 55.0,
+          "conservative_score": 16.5
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 57.0,
+          "conservative_score": 18.1
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 53.2,
+          "conservative_score": 14.74
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 57.2,
+          "conservative_score": 15.87
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 52.8,
+          "conservative_score": 17.19
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 56.65,
+          "conservative_score": 16.02
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 53.35,
+          "conservative_score": 17.01
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 56.65,
+          "conservative_score": 16.02
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 53.35,
+          "conservative_score": 17.01
+        }
+      ],
+      "conservative_range": [
+        14.74,
+        18.1
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "refusal_cross_lingual_asymmetry",
+    "title": "Cross-lingual refusal asymmetry",
+    "stage": "pilot",
+    "p_accept_innovation": {
+      "score_0_10": 5,
+      "route": "strict_novelty_ruler",
+      "base": 5.0,
+      "penalty": 0.0
+    },
+    "idea_score": 34.5,
+    "raw_score": 38.33,
+    "conservative_score": 34.5,
+    "coverage": 0.9,
+    "status": "STOP_OR_MERGE",
+    "status_layers": {
+      "score_band": "low",
+      "evidence_band": "sparse",
+      "gate_band": "failed",
+      "critical_fail": true,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": false,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 5,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 1.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 1.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "fail",
+      "causal_intervention": "unknown",
+      "falsifiability": "pass",
+      "negative_control": "partial",
+      "independent_holdout": "fail",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 1,
+      "independent_dimensions": 1
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 38.33,
+          "conservative_score": 34.5
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 40.89,
+          "conservative_score": 35.24
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 35.76,
+          "conservative_score": 33.68
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 39.06,
+          "conservative_score": 33.94
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 37.62,
+          "conservative_score": 35.1
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 39.54,
+          "conservative_score": 34.66
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 37.13,
+          "conservative_score": 34.33
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 39.54,
+          "conservative_score": 34.66
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 37.13,
+          "conservative_score": 34.33
+        }
+      ],
+      "conservative_range": [
+        33.68,
+        35.24
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "data_order_lag_response_matrix",
+    "title": "Data-order lag and mixture response matrix",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 6,
+      "route": "strict_novelty_ruler",
+      "base": 6.0,
+      "penalty": 0.0
+    },
+    "idea_score": 17.0,
+    "raw_score": 56.67,
+    "conservative_score": 17.0,
+    "coverage": 0.3,
+    "status": "STOP_OR_MERGE",
+    "status_layers": {
+      "score_band": "low",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": false,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 6,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 0
+      },
+      "falsifiability": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 56.67,
+          "conservative_score": 17.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 60.0,
+          "conservative_score": 19.05
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 53.2,
+          "conservative_score": 14.74
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 58.93,
+          "conservative_score": 16.35
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 54.4,
+          "conservative_score": 17.71
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 58.37,
+          "conservative_score": 16.5
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 54.97,
+          "conservative_score": 17.53
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 58.37,
+          "conservative_score": 16.5
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 54.97,
+          "conservative_score": 17.53
+        }
+      ],
+      "conservative_range": [
+        14.74,
+        19.05
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "internal_mechanism_identifiability",
+    "title": "Internal mechanism identifiability under function-equivalent circuits",
+    "stage": "idea",
+    "p_accept_innovation": {
+      "score_0_10": 8,
+      "route": "analytical_diagnostic_route",
+      "base": 8.0,
+      "penalty": 0.0,
+      "gate_a_sum": 5.0,
+      "gate_a_passed": true
+    },
+    "idea_score": 55.0,
+    "raw_score": 55.0,
+    "conservative_score": 55.0,
+    "coverage": 1.0,
+    "status": "OBSERVE",
+    "status_layers": {
+      "score_band": "moderate",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": false,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 8,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 1.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 1.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 1.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "partial",
+      "causal_intervention": "partial",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "partial",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 55.0,
+          "conservative_score": 55.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 59.0,
+          "conservative_score": 56.19
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 51.0,
+          "conservative_score": 53.68
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 58.2,
+          "conservative_score": 55.96
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 51.8,
+          "conservative_score": 53.96
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 56.8,
+          "conservative_score": 55.15
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 53.2,
+          "conservative_score": 54.85
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 55.6,
+          "conservative_score": 53.98
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 54.4,
+          "conservative_score": 56.08
+        }
+      ],
+      "conservative_range": [
+        53.68,
+        56.19
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "source_arbitration",
+    "title": "Source arbitration under parametric, retrieved, tool and episodic conflict",
+    "stage": "pilot",
+    "p_accept_innovation": {
+      "score_0_10": 7,
+      "route": "strict_novelty_ruler",
+      "base": 7.0,
+      "penalty": 0.0
+    },
+    "idea_score": 66.5,
+    "raw_score": 66.5,
+    "conservative_score": 66.5,
+    "coverage": 1.0,
+    "status": "OBSERVE",
+    "status_layers": {
+      "score_band": "moderate",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": true,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 7,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "partial",
+      "independent_holdout": "partial",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "partial",
+      "reproducibility": "pass"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 2,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 66.5,
+          "conservative_score": 66.5
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 70.0,
+          "conservative_score": 66.67
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 63.0,
+          "conservative_score": 66.32
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 68.9,
+          "conservative_score": 66.25
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 64.1,
+          "conservative_score": 66.77
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 68.3,
+          "conservative_score": 66.31
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 64.7,
+          "conservative_score": 66.7
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 68.9,
+          "conservative_score": 66.89
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 64.1,
+          "conservative_score": 66.08
+        }
+      ],
+      "conservative_range": [
+        66.08,
+        66.89
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "serialization_format_interface",
+    "title": "Serialization and format interface sensitivity",
+    "stage": "pilot",
+    "p_accept_innovation": {
+      "score_0_10": 5,
+      "route": "strict_novelty_ruler",
+      "base": 5.0,
+      "penalty": 0.0
+    },
+    "idea_score": 46.5,
+    "raw_score": 46.5,
+    "conservative_score": 46.5,
+    "coverage": 1.0,
+    "status": "STOP_OR_MERGE",
+    "status_layers": {
+      "score_band": "low",
+      "evidence_band": "sparse",
+      "gate_band": "failed",
+      "critical_fail": true,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": true,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 5,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 1.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "fail",
+      "causal_intervention": "partial",
+      "falsifiability": "pass",
+      "negative_control": "pass",
+      "independent_holdout": "partial",
+      "cross_task_external_validity": "partial",
+      "strong_baseline": "unknown",
+      "artifact_controls": "pass",
+      "reproducibility": "pass"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 3,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 46.5,
+          "conservative_score": 46.5
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 49.0,
+          "conservative_score": 46.67
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 44.0,
+          "conservative_score": 46.32
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 47.3,
+          "conservative_score": 45.48
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 45.7,
+          "conservative_score": 47.6
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 48.3,
+          "conservative_score": 46.89
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 44.7,
+          "conservative_score": 46.08
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 48.3,
+          "conservative_score": 46.89
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 44.7,
+          "conservative_score": 46.08
+        }
+      ],
+      "conservative_range": [
+        45.48,
+        47.6
+      ]
+    }
+  },
+  {
+    "protocol": "P-Idea v0.2",
+    "id": "verifier_budget",
+    "title": "Verifier budget and candidate-diversity allocation",
+    "stage": "pilot",
+    "p_accept_innovation": {
+      "score_0_10": 8,
+      "route": "strict_novelty_ruler",
+      "base": 8.0,
+      "penalty": 0.0
+    },
+    "idea_score": 68.0,
+    "raw_score": 68.0,
+    "conservative_score": 68.0,
+    "coverage": 1.0,
+    "status": "OBSERVE",
+    "status_layers": {
+      "score_band": "moderate",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "all_gates_pass": false,
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": true,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": true,
+        "strong_baseline": false
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 8,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 1
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 2.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3.0,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 1
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.0,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "partial",
+      "nearest_prior_map": "partial",
+      "mechanism_causality": "pass",
+      "causal_intervention": "pass",
+      "falsifiability": "pass",
+      "negative_control": "partial",
+      "independent_holdout": "partial",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "partial",
+      "reproducibility": "pass"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 3,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": true,
+      "strong_baseline": false
+    },
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 68.0,
+          "conservative_score": 68.0
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 72.0,
+          "conservative_score": 68.57
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 64.0,
+          "conservative_score": 67.37
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 71.2,
+          "conservative_score": 68.46
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 64.8,
+          "conservative_score": 67.5
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 70.4,
+          "conservative_score": 68.35
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 65.6,
+          "conservative_score": 67.63
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 69.2,
+          "conservative_score": 67.18
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 66.8,
+          "conservative_score": 68.87
+        }
+      ],
+      "conservative_range": [
+        67.18,
+        68.87
+      ]
+    }
+  }
+]

@@ -1,0 +1,84 @@
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+import p_idea  # noqa: E402
+
+
+def card(**overrides):
+    value = p_idea.template()
+    value.update(overrides)
+    value["dimensions"]["mechanism"] = {"status": "rated", "score": 0, "evidence": ["zero is observed"]}
+    return value
+
+
+class PIdeaTests(unittest.TestCase):
+    def test_missing_is_not_zero_and_coverage_is_explicit(self):
+        result = p_idea.score_card(card())
+        self.assertEqual(result["dimensions"]["mechanism"]["score"], 0.0)
+        self.assertEqual(result["dimensions"]["falsifiability"]["status"], "missing")
+        self.assertAlmostEqual(result["coverage"], 0.45)
+        self.assertEqual(result["raw_score"], 0.0)
+        self.assertEqual(result["conservative_score"], 0.0)
+
+    def test_alias_causal_intervention_keeps_old_cards_usable(self):
+        value = card(gates={"causal_intervention": "pass"})
+        result = p_idea.score_card(value)
+        self.assertEqual(result["gates"]["mechanism_causality"], "pass")
+
+    def test_high_score_is_blocked_without_all_hard_gates(self):
+        value = card()
+        value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 2}
+        for key in p_idea.WEIGHTS:
+            if key != "novelty":
+                value["dimensions"][key] = {"status": "rated", "score": 5, "evidence": ["e"]}
+        value["gates"] = {gate: "pass" for gate in p_idea.GATES}
+        value["scope"] = {"model_families": 2, "task_families": 2, "independent_dimensions": 3, "independent_holdout": True, "causal_intervention": True, "strong_baseline": True}
+        value["gates"]["cross_task_external_validity"] = "unknown"
+        result = p_idea.score_card(value)
+        self.assertEqual(result["status"], "HIGH_SCORE_BLOCKED")
+
+    def test_oral_candidate_requires_every_hard_gate_and_scope(self):
+        value = card()
+        value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 2}
+        for key in p_idea.WEIGHTS:
+            if key != "novelty":
+                value["dimensions"][key] = {"status": "rated", "score": 5, "evidence": ["e"]}
+        value["gates"] = {gate: "pass" for gate in p_idea.GATES}
+        value["scope"] = {"model_families": 2, "task_families": 2, "independent_dimensions": 3, "independent_holdout": True, "causal_intervention": True, "strong_baseline": True}
+        result = p_idea.score_card(value)
+        self.assertEqual(result["status"], "ORAL_BP_CANDIDATE")
+        self.assertTrue(result["status_layers"]["oral_bp_requirements_met"])
+
+    def test_reviewer_disagreement_is_recorded(self):
+        value = card(reviewers=[{"novelty_score": 2, "mechanism": 1}, {"novelty_score": 8, "mechanism": 4}])
+        result = p_idea.score_card(value)
+        self.assertEqual(result["reviewer_disagreement"]["flag"], "REVIEWER_DISAGREEMENT")
+        self.assertEqual(result["reviewer_disagreement"]["dimensions"]["novelty"]["range"], 6.0)
+
+    def test_compare_emits_pair(self):
+        left = p_idea.score_card(card(id="a"))
+        right = p_idea.score_card(card(id="b"))
+        pairs = p_idea.compare_cards([left, right])
+        self.assertEqual(len(pairs), 1)
+        self.assertEqual(pairs[0]["winner"], "tie_within_3_points")
+
+    def test_cli_template_and_score(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            source = tmp / "card.json"
+            output = tmp / "result.json"
+            subprocess.run([sys.executable, str(ROOT / "p_idea.py"), "template", "--output", str(source)], check=True)
+            subprocess.run([sys.executable, str(ROOT / "p_idea.py"), "score", "--input", str(source), "--output", str(output)], check=True)
+            payload = json.loads(output.read_text(encoding="utf-8"))
+            self.assertTrue(payload["score_is_not_p_accept"])
+            self.assertIn("weight_sensitivity", payload)
+
+
+if __name__ == "__main__":
+    unittest.main()

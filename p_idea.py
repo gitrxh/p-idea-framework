@@ -1,0 +1,297 @@
+#!/usr/bin/env python3
+"""P-Idea, an offline and deterministic research-idea triage CLI.
+
+P-Idea computes a provisional innovation/triage score for LLM research ideas.
+It never estimates a paper's acceptance probability. The implementation is
+dependency-free so the same JSON card produces the same output offline.
+"""
+from __future__ import annotations
+
+import argparse
+import itertools
+import json
+import statistics
+from pathlib import Path
+from typing import Any, Iterable
+
+VERSION = "P-Idea v0.2"
+MAX_DIMENSION_SCORE = 5.0
+WEIGHTS: dict[str, float] = {
+    "novelty": 25.0,
+    "mechanism": 20.0,
+    "falsifiability": 15.0,
+    "evidence_readiness": 15.0,
+    "breadth": 10.0,
+    "baseline_separation": 10.0,
+    "feasibility": 5.0,
+}
+# Keep causal_intervention as a compatibility alias for v0.1 cards.
+GATES = [
+    "duplicate_check", "nearest_prior_map", "mechanism_causality",
+    "causal_intervention", "falsifiability", "negative_control",
+    "independent_holdout", "cross_task_external_validity", "strong_baseline",
+    "artifact_controls", "reproducibility",
+]
+GATE_VALUES = {"pass", "partial", "fail", "unknown"}
+CRITICAL_GATES = set(GATES) - {"nearest_prior_map"}
+
+
+def _number(value: Any, default: float = 0.0) -> float:
+    return float(value) if isinstance(value, (int, float)) and not isinstance(value, bool) else default
+
+
+def innovation_index(novelty: dict[str, Any] | None) -> tuple[int, dict[str, Any]]:
+    """Return only P-Accept's innovation component on a 0--10 scale."""
+    novelty = novelty or {}
+    route = novelty.get("routing_mode", "strict_novelty_ruler")
+    core = novelty.get("core", {}) or {}
+    pioneer = _number(novelty.get("pioneer_bonus"))
+    penalties = novelty.get("penalties", {}) or {}
+    penalty = min(2.0, sum(max(0.0, _number(penalties.get(k))) for k in (
+        "textbook_assembly_exercise", "artificial_closed_assumption_tautology",
+        "zero_gain_overcomplexity",
+    )))
+    if route == "fallback_default":
+        axes = novelty.get("benchmark_axes", {}) or {}
+        base = sum(_number(v) for v in axes.values())
+        return int(max(0.0, min(10.0, base - penalty))), {"route": route, "base": base, "penalty": penalty}
+    if route == "analytical_diagnostic_route":
+        gate_a_sum = sum(_number(core.get(k)) for k in ("new_problem", "new_paradigm", "insight"))
+        base = gate_a_sum + _number(core.get("field_impact")) + pioneer
+        return int(max(0.0, min(10.0, base - penalty))), {
+            "route": route, "base": base, "penalty": penalty,
+            "gate_a_sum": gate_a_sum, "gate_a_passed": gate_a_sum >= 5,
+        }
+    base = sum(_number(core.get(k)) for k in (
+        "new_problem", "new_paradigm", "insight", "new_scenario", "new_algorithm",
+    )) + _number(core.get("field_impact")) + pioneer
+    return int(max(0.0, min(10.0, base - penalty))), {"route": route, "base": base, "penalty": penalty}
+
+
+def _valid_dimension(cell: Any) -> tuple[bool, float | None, str]:
+    if not isinstance(cell, dict):
+        return False, None, "missing"
+    status = str(cell.get("status", "missing"))
+    value = cell.get("score")
+    valid = status == "rated" and isinstance(value, (int, float)) and not isinstance(value, bool) and 0 <= float(value) <= MAX_DIMENSION_SCORE
+    return valid, float(value) if valid else None, status
+
+
+def _gate_summary(card: dict[str, Any]) -> dict[str, str]:
+    given = card.get("gates", {}) or {}
+    result: dict[str, str] = {}
+    for gate in GATES:
+        value = given.get(gate)
+        if value is None and gate == "mechanism_causality":
+            value = given.get("causal_intervention")
+        if value is None and gate == "causal_intervention":
+            value = given.get("mechanism_causality")
+        result[gate] = value if value in GATE_VALUES else "unknown"
+    return result
+
+
+def _scope_flags(scope: dict[str, Any]) -> dict[str, bool]:
+    return {
+        "two_model_families": int(_number(scope.get("model_families"))) >= 2,
+        "two_task_families": int(_number(scope.get("task_families"))) >= 2,
+        "third_independent_dimension": int(_number(scope.get("independent_dimensions"))) >= 3,
+        "independent_holdout": bool(scope.get("independent_holdout", False)),
+        "causal_intervention": bool(scope.get("causal_intervention", False)),
+        "strong_baseline": bool(scope.get("strong_baseline", False)),
+    }
+
+
+def _weighted_score(card: dict[str, Any], weights: dict[str, float]) -> tuple[float, float, dict[str, Any]]:
+    novelty, _ = innovation_index(card.get("novelty", {}))
+    novelty_present = isinstance(card.get("novelty"), dict)
+    dimensions = card.get("dimensions", {}) or {}
+    weighted = 0.0
+    rated_weight = 0.0
+    details: dict[str, Any] = {}
+    # Sensitivity scenarios perturb a single weight. Renormalize here so their
+    # conservative scores remain comparable with the 0--100 baseline.
+    normalizer = 100.0 / sum(weights.values()) if weights and sum(weights.values()) else 1.0
+    for name, weight in weights.items():
+        effective_weight = weight * normalizer
+        if name == "novelty":
+            details[name] = {"status": "rated" if novelty_present else "missing", "score": novelty if novelty_present else None, "max": 10, "weight": effective_weight, "evidence_count": 0}
+            if novelty_present:
+                weighted += effective_weight * novelty / 10.0
+                rated_weight += effective_weight
+            continue
+        valid, score, status = _valid_dimension(dimensions.get(name, {}))
+        cell = dimensions.get(name, {}) if isinstance(dimensions.get(name, {}), dict) else {}
+        details[name] = {
+            "status": status, "score": score if valid else None,
+            "max": MAX_DIMENSION_SCORE, "weight": effective_weight,
+            "evidence_count": len(cell.get("evidence", []) or []),
+        }
+        if valid and score is not None:
+            weighted += effective_weight * score / MAX_DIMENSION_SCORE
+            rated_weight += effective_weight
+    coverage = rated_weight / sum(weights.values()) if weights else 0.0
+    raw_score = weighted / coverage if coverage else 0.0
+    return raw_score, weighted, details
+
+
+def _sensitivity(card: dict[str, Any]) -> dict[str, Any]:
+    scenarios: list[dict[str, Any]] = []
+    for changed in (None, "novelty", "mechanism", "falsifiability", "evidence_readiness"):
+        directions = (("baseline", 1.0),) if changed is None else (("up20", 1.2), ("down20", 0.8))
+        for label, factor in directions:
+            weights = dict(WEIGHTS)
+            scenario = "baseline" if changed is None else f"{changed}_{label}"
+            if changed:
+                weights[changed] *= factor
+            raw, conservative, _ = _weighted_score(card, weights)
+            scenarios.append({"scenario": scenario, "raw_score": round(raw, 2), "conservative_score": round(conservative, 2)})
+    scores = [row["conservative_score"] for row in scenarios]
+    return {
+        "method": "one-factor weight perturbation by +/-20 percent",
+        "scenarios": scenarios,
+        "conservative_range": [round(min(scores), 2), round(max(scores), 2)] if scores else [0.0, 0.0],
+    }
+
+
+def _reviewer_disagreement(card: dict[str, Any]) -> dict[str, Any]:
+    reviewers = card.get("reviewers", card.get("reviewer_ratings", [])) or []
+    if not isinstance(reviewers, list) or len(reviewers) < 2:
+        return {"n_reviewers": len(reviewers) if isinstance(reviewers, list) else 0, "status": "not_recorded", "dimensions": {}}
+    rows: dict[str, list[float]] = {name: [] for name in WEIGHTS}
+    for reviewer in reviewers:
+        if not isinstance(reviewer, dict):
+            continue
+        if isinstance(reviewer.get("novelty_score"), (int, float)):
+            rows["novelty"].append(float(reviewer["novelty_score"]))
+        for name in WEIGHTS:
+            if name == "novelty":
+                continue
+            cell = reviewer.get("dimensions", {}).get(name, reviewer.get(name)) if isinstance(reviewer.get("dimensions", {}), dict) else reviewer.get(name)
+            if isinstance(cell, dict):
+                cell = cell.get("score")
+            if isinstance(cell, (int, float)):
+                rows[name].append(float(cell))
+    result: dict[str, Any] = {}
+    for name, values in rows.items():
+        if len(values) >= 2:
+            result[name] = {"n": len(values), "mean": round(statistics.mean(values), 3), "stdev": round(statistics.pstdev(values), 3), "min": min(values), "max": max(values), "range": round(max(values) - min(values), 3)}
+    ranges = [v["range"] for v in result.values()]
+    return {"n_reviewers": len(reviewers), "status": "recorded", "dimensions": result, "max_dimension_range": max(ranges) if ranges else 0.0, "flag": "REVIEWER_DISAGREEMENT" if any(r > 2 for r in ranges) else "within_2_points"}
+
+
+def _classify_status(conservative: float, novelty: int, gates: dict[str, str], scope: dict[str, Any]) -> tuple[str, dict[str, Any]]:
+    flags = _scope_flags(scope)
+    critical_fail = any(gates[g] == "fail" for g in CRITICAL_GATES)
+    all_pass = all(gates[g] == "pass" for g in GATES)
+    broad_scope = all(flags[k] for k in ("two_model_families", "two_task_families", "third_independent_dimension"))
+    oral_requirements = novelty >= 7 and conservative >= 85 and all_pass and broad_scope and all(flags[k] for k in ("independent_holdout", "causal_intervention", "strong_baseline"))
+    if gates["duplicate_check"] == "fail" or conservative <= 40:
+        status = "STOP_OR_MERGE"
+    elif conservative < 55:
+        status = "STOP_OR_MERGE"
+    elif critical_fail:
+        status = "HIGH_SCORE_BLOCKED" if conservative >= 70 else "OBSERVE"
+    elif conservative < 70:
+        status = "OBSERVE"
+    elif conservative < 85:
+        status = "RESEARCH_READY"
+    elif oral_requirements:
+        status = "ORAL_BP_CANDIDATE"
+    else:
+        status = "HIGH_SCORE_BLOCKED"
+    return status, {
+        "score_band": "low" if conservative < 55 else "moderate" if conservative < 70 else "high" if conservative < 85 else "very_high",
+        "evidence_band": "sparse" if not flags["independent_holdout"] else "complete" if all_pass else "developing",
+        "gate_band": "failed" if critical_fail else "complete" if all_pass else "partial",
+        "critical_fail": critical_fail, "all_gates_pass": all_pass,
+        "broad_scope": broad_scope, "oral_bp_requirements_met": oral_requirements,
+        "scope_flags": flags,
+    }
+
+
+def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[str, Any]:
+    novelty, novelty_meta = innovation_index(card.get("novelty", {}))
+    raw_score, conservative_score, details = _weighted_score(card, WEIGHTS)
+    rated_weight = sum(float(cell["weight"]) for cell in details.values() if cell.get("status") == "rated")
+    coverage = rated_weight / 100.0
+    gates = _gate_summary(card)
+    status, layers = _classify_status(conservative_score, novelty, gates, card.get("scope", {}) or {})
+    result: dict[str, Any] = {
+        "protocol": VERSION, "id": card.get("id"), "title": card.get("title"),
+        "stage": card.get("stage", "idea"),
+        "p_accept_innovation": {"score_0_10": novelty, **novelty_meta},
+        "idea_score": round(conservative_score, 2), "raw_score": round(raw_score, 2),
+        "conservative_score": round(conservative_score, 2), "coverage": round(coverage, 3),
+        "status": status, "status_layers": layers, "dimensions": details,
+        "gates": gates, "scope": card.get("scope", {}) or {},
+        "reviewer_disagreement": _reviewer_disagreement(card),
+        "score_is_not_p_accept": True,
+    }
+    if include_sensitivity:
+        result["weight_sensitivity"] = _sensitivity(card)
+    return result
+
+
+def load_cards(path: str | Path) -> list[dict[str, Any]]:
+    value = json.loads(Path(path).read_text(encoding="utf-8"))
+    if isinstance(value, list):
+        return value
+    if isinstance(value, dict):
+        return [value]
+    raise ValueError("input JSON must be an object or an array")
+
+
+def write_json(path: str | Path, value: Any) -> None:
+    Path(path).write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def compare_cards(results: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    pairs: list[dict[str, Any]] = []
+    for left, right in itertools.combinations(results, 2):
+        delta = float(left["conservative_score"]) - float(right["conservative_score"])
+        pairs.append({
+            "left": left.get("id"), "right": right.get("id"),
+            "left_status": left.get("status"), "right_status": right.get("status"),
+            "conservative_score_delta_left_minus_right": round(delta, 2),
+            "raw_score_delta_left_minus_right": round(float(left["raw_score"]) - float(right["raw_score"]), 2),
+            "innovation_delta_left_minus_right": left["p_accept_innovation"]["score_0_10"] - right["p_accept_innovation"]["score_0_10"],
+            "winner": "tie_within_3_points" if abs(delta) < 3 else (left.get("id") if delta > 0 else right.get("id")),
+            "status_note": "Pairwise comparison is diagnostic and does not replace evidence gates.",
+        })
+    return pairs
+
+
+def template() -> dict[str, Any]:
+    return {
+        "id": "example_id", "title": "One-sentence LLM research idea", "domain": "LLM research",
+        "claim": "A falsifiable claim with a predicted direction and boundary", "stage": "idea",
+        "closest_prior": [{"citation": f"Primary paper {i}", "delta": "Exact difference", "evidence": "URL or local locator"} for i in range(1, 4)],
+        "novelty": {"routing_mode": "strict_novelty_ruler", "core": {"new_problem": 0, "new_paradigm": 0, "insight": 0, "new_scenario": 0, "new_algorithm": 0, "field_impact": 0}, "pioneer_bonus": 0, "penalties": {"textbook_assembly_exercise": 0, "artificial_closed_assumption_tautology": 0, "zero_gain_overcomplexity": 0}},
+        "dimensions": {name: {"status": "missing", "score": None, "evidence": []} for name in WEIGHTS if name != "novelty"},
+        "gates": {gate: "unknown" for gate in GATES},
+        "scope": {"model_families": 0, "task_families": 0, "independent_dimensions": 0, "independent_holdout": False, "causal_intervention": False, "strong_baseline": False},
+        "reviewers": [],
+    }
+
+
+def main(argv: Iterable[str] | None = None) -> None:
+    parser = argparse.ArgumentParser(prog="p-idea", description="Offline LLM research-idea triage. Never outputs P(Accept).")
+    sub = parser.add_subparsers(dest="command", required=True)
+    for name, help_text in (("score", "score one card or a JSON array"), ("batch", "score a JSON array of cards"), ("compare", "score cards and emit all pairwise comparisons")):
+        cmd = sub.add_parser(name, help=help_text); cmd.add_argument("--input", required=True); cmd.add_argument("--output", required=True); cmd.add_argument("--no-sensitivity", action="store_true")
+    template_parser = sub.add_parser("template", help="write a blank card"); template_parser.add_argument("--output", required=True)
+    args = parser.parse_args(list(argv) if argv is not None else None)
+    if args.command == "template":
+        write_json(args.output, template()); return
+    cards = load_cards(args.input)
+    results = [score_card(card, include_sensitivity=not args.no_sensitivity) for card in cards]
+    if args.command == "compare":
+        write_json(args.output, {"protocol": VERSION, "items": results, "pairs": compare_cards(results), "score_is_not_p_accept": True})
+    elif args.command == "batch" or len(results) > 1:
+        write_json(args.output, results)
+    else:
+        write_json(args.output, results[0])
+
+
+if __name__ == "__main__":
+    main()
