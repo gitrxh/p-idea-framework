@@ -21,6 +21,7 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 - `raw_score` 在已有评分权重上归一化，`coverage` 是被 `rated` 字段覆盖的权重比例。
 - `conservative_score` 把缺失项按零计入总分，`idea_score` 是其兼容别名。
 - `status: missing` 与 `status: rated, score: 0` 含义不同。前者不计入 `raw_score` 的分母，后者是有证据的零分并计入覆盖率。
+- 越界或非数值的 `status: rated` 会在输出中标成 `invalid`，不计入 `coverage`，便于修复输入卡片。
 - 每个非零分数应附 `evidence`。没有证据时保留 `missing`，不要用零分掩盖缺失。
 - `reviewers` 可记录多位评审的维度分数。输出中的 `reviewer_disagreement` 报告范围、标准差和分歧标记。
 - `weight_sensitivity` 默认对 novelty、mechanism、falsifiability、evidence_readiness 做 ±20% 一因子扰动。
