@@ -17,6 +17,14 @@ PROHIBITED_CARD_KEYS = {
     "reviewer_average", "review_average", "reviewer_scores", "reviews_raw",
     "review_text", "reviews_json", "metareview_raw", "meta_review", "decision",
 }
+REQUIRED_CARD_KEYS = {
+    "id", "title", "claim", "closest_prior", "novelty", "dimensions", "gates", "scope",
+}
+EXPECTED_GATES = {
+    "duplicate_check", "nearest_prior_map", "mechanism_causality", "causal_intervention",
+    "falsifiability", "negative_control", "independent_holdout", "cross_task_external_validity",
+    "strong_baseline", "artifact_controls", "reproducibility",
+}
 
 
 def load(path: Path) -> Any:
@@ -54,6 +62,15 @@ def check_pair(root: Path, prefix: str) -> dict[str, Any]:
     leaked = sorted({key for card in cards for key in card if key in PROHIBITED_CARD_KEYS})
     if leaked:
         errors.append("held-out keys leaked into cards: " + ", ".join(leaked))
+    malformed = []
+    for card in cards:
+        missing = sorted(REQUIRED_CARD_KEYS - set(card))
+        gates = card.get("gates") if isinstance(card, dict) else None
+        missing_gates = sorted(EXPECTED_GATES - set(gates)) if isinstance(gates, dict) else sorted(EXPECTED_GATES)
+        if missing or missing_gates:
+            malformed.append({"id": card.get("id"), "missing": missing, "missing_gates": missing_gates})
+    if malformed:
+        errors.append("cards missing required schema fields: " + json.dumps(malformed, ensure_ascii=False))
     counts: dict[str, int] = {}
     for result in results:
         status = result.get("status")

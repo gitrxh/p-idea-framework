@@ -26,6 +26,15 @@ class ValidationArtifactConsistencyTests(unittest.TestCase):
         self.assertEqual(result["n"], 20)
         self.assertEqual(result["errors"], [])
 
+    def test_checker_rejects_missing_required_card_fields(self) -> None:
+        original = MODULE.REQUIRED_CARD_KEYS
+        MODULE.REQUIRED_CARD_KEYS = set(original) | {"__test_required_field__"}
+        try:
+            result = MODULE.check_pair(ROOT, "iclr2027")
+        finally:
+            MODULE.REQUIRED_CARD_KEYS = original
+        self.assertTrue(any("required schema fields" in error for error in result["errors"]))
+
 
 if __name__ == "__main__":
     unittest.main()
