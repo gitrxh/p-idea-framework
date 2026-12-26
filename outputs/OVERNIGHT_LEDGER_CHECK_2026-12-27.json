@@ -1,29 +1,45 @@
 {
-  "protocol": "P-Idea overnight ledger compatibility check v0.1",
+  "protocol": "P-Idea central ledger audit v0.2",
   "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-  "checked_at_utc": "2026-12-26T17:27:33.939271+00:00",
-  "source_sha256": "7642539852634bdaaf37217ba01011e4c4b42573b35bb786dcf1911529d691f6",
-  "source_lines": 708,
-  "n_cards": 574,
+  "snapshot_frozen": true,
+  "checked_at_utc": "2026-12-26T17:39:25.898320+00:00",
+  "source_sha256": "fed3d1e8a36805bb783306ee0847d8ef069c67a1a897bf4b39932c96e2686dd5",
+  "source_lines": 802,
+  "n_cards": 632,
+  "duplicate_candidates": 113,
+  "confirmed_automatic_merges": 0,
   "evidence_level_counts": {
     "cross_model": 0,
-    "missing": 429,
+    "missing": 477,
     "mock_only": 15,
     "real_task": 0,
     "single_model": 0,
-    "unclassified": 130
+    "unclassified": 140
   },
-  "duplicate_candidates": 81,
+  "field_consistency": {
+    "invalid_card_count": 0,
+    "errors": []
+  },
+  "score_card_consistency": {
+    "card_ids_match": true,
+    "diagnostics_preserved": true,
+    "all_scores_missing": true,
+    "status_counts": {
+      "STOP_OR_MERGE": 632
+    }
+  },
+  "score_report_card_consistency": {
+    "current_ledger_report": "not_provided",
+    "fast_pretrain_blocking": false,
+    "fast_pretrain_warning_count": 20,
+    "policy": "machine idea_score is authoritative; legacy P-Idea score is separate"
+  },
   "score_status_counts": {
-    "STOP_OR_MERGE": 574
+    "STOP_OR_MERGE": 632
   },
   "score_coverage_counts": {
-    "0.0": 574
+    "0.0": 632
   },
-  "all_scores_missing": true,
-  "ledger_diagnostics_preserved": true,
-  "score_policy": "Ledger rows receive no inferred scores. Missing evidence stays missing and gates stay unknown.",
-  "diagnostic_only": true,
-  "snapshot_frozen": true,
-  "note": "Time-point snapshot. The source ledger may continue to append after capture."
+  "missing_policy": "All ledger-derived dimensions remain missing and gates remain unknown unless explicitly mapped from evidence.",
+  "diagnostic_only": true
 }
