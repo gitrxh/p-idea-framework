@@ -1,24 +1,24 @@
 {
   "protocol": "P-Idea overnight ledger compatibility check v0.1",
   "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-  "checked_at_utc": "2026-12-26T16:58:46.341463+00:00",
-  "source_sha256": "8ec9a41a48aa4788034e09f008aa03e3214d3a327ea4323261bcef6ac7992b38",
-  "source_lines": 609,
-  "n_cards": 505,
+  "checked_at_utc": "2026-12-26T17:05:19.259718+00:00",
+  "source_sha256": "2df7b6b79d5ab34cfd384b9d515de9322aee93c49ce65b11d8db0cb6313e0917",
+  "source_lines": 619,
+  "n_cards": 515,
   "evidence_level_counts": {
     "cross_model": 0,
     "missing": 385,
     "mock_only": 7,
     "real_task": 0,
     "single_model": 0,
-    "unclassified": 113
+    "unclassified": 123
   },
   "duplicate_candidates": 67,
   "score_status_counts": {
-    "STOP_OR_MERGE": 505
+    "STOP_OR_MERGE": 515
   },
   "score_coverage_counts": {
-    "0.0": 505
+    "0.0": 515
   },
   "all_scores_missing": true,
   "ledger_diagnostics_preserved": true,
