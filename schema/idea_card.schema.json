@@ -82,27 +82,27 @@
             "new_problem": {
               "type": "number",
               "minimum": 0,
-              "maximum": 10
+              "maximum": 2
             },
             "new_paradigm": {
               "type": "number",
               "minimum": 0,
-              "maximum": 10
+              "maximum": 2
             },
             "insight": {
               "type": "number",
               "minimum": 0,
-              "maximum": 10
+              "maximum": 2
             },
             "new_scenario": {
               "type": "number",
               "minimum": 0,
-              "maximum": 10
+              "maximum": 2
             },
             "new_algorithm": {
               "type": "number",
               "minimum": 0,
-              "maximum": 10
+              "maximum": 2
             },
             "field_impact": {
               "type": "number",
@@ -127,15 +127,18 @@
           "properties": {
             "textbook_assembly_exercise": {
               "type": "number",
-              "minimum": 0
+              "minimum": 0,
+              "maximum": 1
             },
             "artificial_closed_assumption_tautology": {
               "type": "number",
-              "minimum": 0
+              "minimum": 0,
+              "maximum": 1
             },
             "zero_gain_overcomplexity": {
               "type": "number",
-              "minimum": 0
+              "minimum": 0,
+              "maximum": 1
             }
           }
         }
@@ -282,4 +285,5 @@
       ]
     }
   }
-}\n\n
+}
+
