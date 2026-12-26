@@ -1,0 +1,136 @@
+{
+  "status": "mock_only",
+  "cpu_only": true,
+  "generated_at": "2026-12-26T18:00:48.719Z",
+  "elapsed_ms": 56,
+  "ns03": {
+    "fits": {
+      "token": {
+        "train_mae": 0.22032639279646238,
+        "test_mae": 0.2443824846833298,
+        "weights": [
+          3.7699343845819473,
+          -0.7000725213923864
+        ]
+      },
+      "byte": {
+        "train_mae": 0.16554299537392125,
+        "test_mae": 0.13594575475278448,
+        "weights": [
+          3.8086732636642426,
+          -0.6629390421631931
+        ]
+      },
+      "coverage": {
+        "train_mae": 0.009597901704131937,
+        "test_mae": 0.01020833477218109,
+        "weights": [
+          3.387384918826968,
+          -0.27171372323050746,
+          -0.42480148882750085,
+          0.8955944857000341
+        ]
+      },
+      "coverage_shuffle": {
+        "train_mae": 0.15880307705872504,
+        "test_mae": 0.1613998865642407,
+        "weights": [
+          3.960972588331698,
+          -0.24412584492174533,
+          -0.46179066664722407,
+          0.010034020222028246
+        ]
+      }
+    },
+    "interpretation": "Synthetic response contains a coverage term by construction. Coverage control should lose when shuffled. This checks metric plumbing only."
+  },
+  "ns04": {
+    "spectral_pair": [
+      0,
+      1
+    ],
+    "spectral_loss": 0,
+    "entropy_pair": [
+      0,
+      2
+    ],
+    "entropy_loss": 2.121320343559643,
+    "random_losses": [
+      0,
+      2.121320343559643,
+      0.7071067811865476,
+      0.7071067811865476,
+      2.121320343559643,
+      0
+    ],
+    "interpretation": "Synthetic domains have equal trace and complementary spectra by construction. Spectral pair wins by construction. This checks selector and negative-control plumbing only."
+  },
+  "odr201": {
+    "modes": {
+      "full": [
+        {
+          "final_error": 0.000535267476881568,
+          "rank": 1
+        },
+        {
+          "final_error": 0.00044051018586815927,
+          "rank": 1
+        },
+        {
+          "final_error": 0.0006283226075208814,
+          "rank": 1
+        }
+      ],
+      "fixed1": [
+        {
+          "final_error": 0.7515968457139933,
+          "rank": 1
+        },
+        {
+          "final_error": 0.7517718592589886,
+          "rank": 1
+        },
+        {
+          "final_error": 0.7507666524522008,
+          "rank": 1
+        }
+      ],
+      "adaptive": [
+        {
+          "final_error": 0.0005313607239952056,
+          "rank": 4
+        },
+        {
+          "final_error": 0.0004417833477111388,
+          "rank": 4
+        },
+        {
+          "final_error": 0.0006244767553470476,
+          "rank": 4
+        }
+      ],
+      "random": [
+        {
+          "final_error": 0.0002539005581160825,
+          "rank": 4
+        },
+        {
+          "final_error": 0.00034125470569854044,
+          "rank": 4
+        },
+        {
+          "final_error": 0.00036596751346906764,
+          "rank": 4
+        }
+      ]
+    },
+    "interpretation": "Toy phase changes gradient support from rank 1 to rank 4. Adaptive rank is expected to react. This is not optimizer evidence."
+  },
+  "ledger": {
+    "token_budget": "toy only",
+    "negative_controls": "included",
+    "ood_holdout": "synthetic held-out rows/pair",
+    "stop_conditions": "protocol-defined",
+    "evidence_status": "mock_only"
+  }
+}

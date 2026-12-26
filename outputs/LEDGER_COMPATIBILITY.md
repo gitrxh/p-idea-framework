@@ -80,3 +80,11 @@ outputs/R6_PROTOCOL_HARDENING_2026-12-27.md. The accompanying CPU-FSM smoke
 results are in outputs/R6_PROTOCOL_SMOKE_RESULTS.json. They check protocol and
 statistical wiring only. Their vidence_status remains missing, so they do
 not upgrade P-Idea evidence or scientific validation.
+
+## Mock pilot registration
+
+The pretrain sanity run, MEM2-08/VS2-10/AG3X-06 agent simulations, and
+FVLM-083/FVLM-091 checks are registered as mock_only or
+protocol_sanity_only. They do not upgrade scientific evidence. FVLM-083
+showed a 38.5% shared-judge padding rank flip. FVLM-091 showed 84.93% OOD
+false-positive retrieval and remains stopped.

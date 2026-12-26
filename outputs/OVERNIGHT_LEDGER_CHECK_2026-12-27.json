@@ -2,9 +2,9 @@
   "protocol": "P-Idea central ledger audit v0.2",
   "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
   "snapshot_frozen": true,
-  "checked_at_utc": "2026-12-26T17:57:03.912976+00:00",
-  "source_sha256": "52bf5e6687413af443492c43fe63b6248d16a309eef09190c0a43bf858e21abd",
-  "source_lines": 867,
+  "checked_at_utc": "2026-12-26T18:04:53.921564+00:00",
+  "source_sha256": "0de89bb37ebcc99ba45a9a17e3ceea271c0c0bc3483aca63172ab85294a1bcb3",
+  "source_lines": 883,
   "n_cards": 654,
   "duplicate_candidates": 129,
   "confirmed_automatic_merges": 0,
@@ -49,6 +49,37 @@
     "protocol_smoke_test": true,
     "source": "outputs/R6_PROTOCOL_SMOKE_RESULTS.json",
     "note": "CPU-FSM smoke checks protocol/statistics wiring. It is not model evidence and does not upgrade any P-Idea evidence field."
+  },
+  "mock_pilot_audit": {
+    "status": "mock_only",
+    "protocol_sanity_only": true,
+    "scientific_evidence_upgrade": false,
+    "pretrain": {
+      "status": "mock_only",
+      "elapsed_ms": 56,
+      "pilots": [
+        "NS-03",
+        "NS-04",
+        "ODR201"
+      ]
+    },
+    "agent": {
+      "status": "mock_only",
+      "pilots": [
+        "MEM2-08",
+        "VS2-10",
+        "AG3X-06"
+      ]
+    },
+    "vlm": {
+      "status": "mock_only",
+      "FVLM_083_shared_judge_rank_flip_rate": 0.385,
+      "FVLM_091_ood_false_positive_rate": 0.8493,
+      "stopped": [
+        "FVLM-091 due to high OOD false-positive retrieval",
+        "FVLM-083 shared-judge length artifact"
+      ]
+    }
   },
   "score_status_counts": {
     "STOP_OR_MERGE": 654

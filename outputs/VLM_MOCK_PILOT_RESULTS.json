@@ -1,0 +1,84 @@
+{
+  "status": "mock_only",
+  "seed": 20261227,
+  "scope": "CPU synthetic sanity checks, no VLM/API/GPU/NPU execution",
+  "FVLM-083": {
+    "distractor_load_summary": {
+      "0": {
+        "single_pass_acc": 0.15,
+        "majority_acc": 0.1625,
+        "shared_grounding_rank_acc": 0.9917,
+        "independent_grounding_rank_acc": 0.9958
+      },
+      "2": {
+        "single_pass_acc": 0.0875,
+        "majority_acc": 0.1125,
+        "shared_grounding_rank_acc": 0.9792,
+        "independent_grounding_rank_acc": 1.0
+      },
+      "5": {
+        "single_pass_acc": 0.025,
+        "majority_acc": 0.05,
+        "shared_grounding_rank_acc": 0.9708,
+        "independent_grounding_rank_acc": 0.9792
+      },
+      "10": {
+        "single_pass_acc": 0.0125,
+        "majority_acc": 0.0042,
+        "shared_grounding_rank_acc": 0.9375,
+        "independent_grounding_rank_acc": 0.9292
+      }
+    },
+    "padding_artifact_test": {
+      "paired_cases": 600,
+      "shared_judge_rank_flip_rate": 0.385,
+      "independent_judge_rank_flip_rate": 0.0017,
+      "interpretation": "length padding is a detected artifact if the shared judge flips materially more often than the independent judge"
+    }
+  },
+  "FVLM-089": {
+    "ood_margin_threshold": -0.2151,
+    "ood_entropy_threshold": 0.5585,
+    "ood_maxprob_threshold": 0.7071,
+    "margin_coverage": 0.6483,
+    "margin_risk": 0.4344,
+    "entropy_coverage": 0.6417,
+    "entropy_risk": 0.426,
+    "maxprob_coverage": 0.7183,
+    "maxprob_risk": 0.6265
+  },
+  "FVLM-091": {
+    "dev_precheck": {
+      "precision": 0.3644,
+      "recall": 0.988,
+      "fpr": 0.5958
+    },
+    "ood_precheck": {
+      "precision": 0.8667,
+      "recall": 0.9975,
+      "fpr": 0.8493
+    },
+    "ood_generic": {
+      "precision": 0.8632,
+      "recall": 1.0,
+      "fpr": 0.8767
+    },
+    "ood_entropy": {
+      "precision": 0.8504,
+      "recall": 0.9851,
+      "fpr": 0.9589
+    },
+    "thresholds": {
+      "pre": 0.8174,
+      "generic": 0.7437,
+      "entropy": 0.1628
+    },
+    "ood_n": 477
+  },
+  "stop_conditions": [
+    "Stop if a proposed gain disappears under independent judge or matched candidate count.",
+    "Stop if length padding changes ranking materially for the judge used in the protocol.",
+    "Stop if OOD risk/coverage or answerability false-positive retrieval exceeds the report thresholds.",
+    "Do not upgrade mock_only to partial/validated evidence."
+  ]
+}
