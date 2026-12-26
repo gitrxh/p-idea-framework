@@ -38,6 +38,8 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 - `ledger_to_cards.py` 接受 Markdown ledger 或等价的表格行，输出可供 `batch` 使用的 `cards` envelope。ledger 的 `missing`、`coverage`、`blocking_gates`、证据层级和下一步反例会保存在每张卡的 `ledger_diagnostics` 中，评分结果也会保留这些诊断。
 - 证据层级分为 `missing`、`mock_only`、`single_model`、`cross_model` 和 `real_task`。未明确标注时使用 `unclassified`，不会根据标题推断真实实验已完成。
 - ledger 转换只做 alias/merge 候选提示，不自动合并。重复机制必须人工复核后再决定是否合并。
+- `check_report_score_consistency.py` 只把明确标为 `IdeaScore` 的值与 machine `idea_score` 比较。旧版 `P-Idea score` 单独记录为 warning，不与 `idea_score` 混算。
+- fast-pretrain 报告的实际检查结果保存在 `outputs/FAST_PRETRAIN_SCORE_CONSISTENCY.json`，其中 20 个旧版 `P-Idea score` 只作为 warning。
 
 ## 硬门槛和状态
 

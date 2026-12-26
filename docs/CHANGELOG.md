@@ -69,3 +69,12 @@ text, next falsifier and evidence level in `ledger_diagnostics`. It recognizes
 promoting an unclassified row. Token-overlap duplicate candidates are reported
 for alias or merge review, while no candidate is merged automatically. The
 batch loader now accepts a JSON envelope containing `cards`.
+
+## 2026-12-27 — Report and card score consistency
+
+Added xperiments/check_report_score_consistency.py. Machine-readable
+idea_score is authoritative. Explicit IdeaScore values in tables and card
+bodies are compared and mismatches return a blocking result. A legacy
+P-Idea score label is kept separate and reported as a warning, because it is
+not directly comparable to machine idea_score. The fast-pretrain report
+check found no same-field blocking mismatch and 20 legacy-label warnings.

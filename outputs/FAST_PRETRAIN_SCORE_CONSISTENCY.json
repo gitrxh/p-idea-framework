@@ -1,0 +1,177 @@
+{
+  "protocol": "P-Idea report/card score consistency v0.1",
+  "authoritative_source": "machine_json",
+  "report": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-pretrain-idea-factory\\outputs\\pretrain_batch_r1.md",
+  "machine_json": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-pretrain-idea-factory\\work\\pretrain_pidea_scores.json",
+  "machine_count": 20,
+  "table_count": 20,
+  "body_count": 20,
+  "body_claim_count": 40,
+  "blocking": false,
+  "issues": [],
+  "warnings": [
+    {
+      "source": "card_body",
+      "id": "DO-01",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 72.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "DO-02",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 72.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "DO-03",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 72.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "DO-04",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 68.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "DO-05",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 68.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "DO-06",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 72.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "DO-07",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 68.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "DO-08",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 76.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "DO-09",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 68.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "DO-10",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 72.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "SR-01",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 80.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "SR-02",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 80.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "SR-03",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 80.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "SR-04",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 80.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "SR-05",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 80.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "SR-06",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 76.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "SR-07",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 72.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "SR-08",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 76.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "SR-09",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 76.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    },
+    {
+      "source": "card_body",
+      "id": "SR-10",
+      "type": "legacy_score_not_comparable",
+      "label": "P-Idea score",
+      "rendered_score": 80.0,
+      "message": "Legacy P-Idea score is a separate field and must not be compared with machine idea_score."
+    }
+  ],
+  "warning_count": 20,
+  "field_policy": "machine idea_score is comparable only with explicit IdeaScore labels. Legacy P-Idea score is a separate field.",
+  "policy": "Never silently replace machine scores. Resolve rendering or card provenance before publication."
+}
