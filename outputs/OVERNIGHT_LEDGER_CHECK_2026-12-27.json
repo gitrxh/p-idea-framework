@@ -1,26 +1,27 @@
 {
   "protocol": "P-Idea overnight ledger compatibility check v0.1",
-  "source": "..\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-  "n_cards": 306,
+  "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
+  "checked_at_utc": "2026-12-26T16:55:26.696083+00:00",
+  "source_sha256": "e65cb54e8647b1e28f8cb219f82fb6fc1a91c0719edcbe9f243ff3ebe4494410",
+  "source_lines": 577,
+  "n_cards": 481,
   "evidence_level_counts": {
     "cross_model": 0,
-    "missing": 212,
-    "mock_only": 3,
+    "missing": 361,
+    "mock_only": 16,
     "real_task": 0,
     "single_model": 0,
-    "unclassified": 91
+    "unclassified": 104
   },
-  "duplicate_candidates": 27,
+  "duplicate_candidates": 61,
   "score_status_counts": {
-    "STOP_OR_MERGE": 306
+    "STOP_OR_MERGE": 481
   },
   "score_coverage_counts": {
-    "0.0": 306
+    "0.0": 481
   },
   "all_scores_missing": true,
   "ledger_diagnostics_preserved": true,
   "score_policy": "Ledger rows receive no inferred scores. Missing evidence stays missing and gates stay unknown.",
-  "diagnostic_only": true,
-  "checked_at_utc": "2026-12-26T16:45:43.276774+00:00",
-  "source_sha256": "c50df1accb467a58586998884c50f44b079b6ff71501d16a128d8337b3d67645"
+  "diagnostic_only": true
 }

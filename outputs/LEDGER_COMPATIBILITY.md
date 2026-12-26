@@ -54,13 +54,10 @@ score merely because it was generated.
 
 ## Current ledger check
 
-The 2026-12-27 overnight snapshot contained 189 rows. Evidence levels were
-20 `missing`, 1 `mock_only`, 168 `unclassified`, and no `single_model`,
-`cross_model`, or `real_task` rows. The adapter reported 10 token-overlap
-duplicate candidates for review. After batch scoring, all 189 rows had
-coverage `0.0` and retained missing dimension evidence. The resulting
-`STOP_OR_MERGE` labels are resource-triage outputs for an unverified ledger,
-not claims that every idea is scientifically disproven.
-
-The compact machine-readable check is
-`outputs/OVERNIGHT_LEDGER_CHECK_2026-12-27.json`.
+The overnight ledger is append-only and can change while a batch is being
+processed. The adapter therefore records the exact source hash, line count,
+row count, evidence-level counts, alias/merge candidate count, and score
+coverage in the compact check. Read outputs/OVERNIGHT_LEDGER_CHECK_2026-12-27.json
+for the latest checked snapshot instead of copying counts from an earlier run.
+The check also records whether all converted scores remain missing and whether
+ledger_diagnostics survived batch scoring.
