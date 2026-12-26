@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "viySlQiXEA",
+    "title": "AN APPROACH FOR LARGE LANGUAGE MODEL DEPLOYMENT IN DISTRIBUTED EDGE ENVIRONMENTS Anonymous authors Paper under double-blind review",
+    "domain": "LLM research",
+    "claim": "AN APPROACH FOR LARGE LANGUAGE MODEL DEPLOYMENT IN DISTRIBUTED EDGE ENVIRONMENTS Anonymous authors Paper under double-blind review",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "viySlQiXEA",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 1,
+        "new_paradigm": 1,
+        "insight": 1,
+        "new_scenario": 1,
+        "new_algorithm": 1,
+        "field_impact": 1
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract-only: Multi-LLM aggregation and INT8 deployment are stated, but abstract-level evidence lacks independent tasks, causal component ablations and strong baselines."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Multi-LLM aggregation and INT8 deployment are stated, but abstract-level evidence lacks independent tasks, causal component ablations and strong baselines."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Multi-LLM aggregation and INT8 deployment are stated, but abstract-level evidence lacks independent tasks, causal component ablations and strong baselines."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract-only: Multi-LLM aggregation and INT8 deployment are stated, but abstract-level evidence lacks independent tasks, causal component ablations and strong baselines."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract-only: Multi-LLM aggregation and INT8 deployment are stated, but abstract-level evidence lacks independent tasks, causal component ablations and strong baselines."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Multi-LLM aggregation and INT8 deployment are stated, but abstract-level evidence lacks independent tasks, causal component ablations and strong baselines."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 1,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Multi-LLM aggregation and INT8 deployment are stated, but abstract-level evidence lacks independent tasks, causal component ablations and strong baselines."
+  },
+  {
+    "id": "f9R6eIsGh1",
+    "title": "PRIMAL-DUAL DIRECT PREFERENCE OPTIMIZATION FOR CONSTRAINED LLM ALIGNMENT",
+    "domain": "LLM research",
+    "claim": "PRIMAL-DUAL DIRECT PREFERENCE OPTIMIZATION FOR CONSTRAINED LLM ALIGNMENT",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "f9R6eIsGh1",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Primal-dual DPO has explicit constrained-alignment theory and PKU-SafeRLHF evaluation, while external validity and independent holdout are unspecified."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Primal-dual DPO has explicit constrained-alignment theory and PKU-SafeRLHF evaluation, while external validity and independent holdout are unspecified."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Primal-dual DPO has explicit constrained-alignment theory and PKU-SafeRLHF evaluation, while external validity and independent holdout are unspecified."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Primal-dual DPO has explicit constrained-alignment theory and PKU-SafeRLHF evaluation, while external validity and independent holdout are unspecified."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Primal-dual DPO has explicit constrained-alignment theory and PKU-SafeRLHF evaluation, while external validity and independent holdout are unspecified."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Primal-dual DPO has explicit constrained-alignment theory and PKU-SafeRLHF evaluation, while external validity and independent holdout are unspecified."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 2,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Primal-dual DPO has explicit constrained-alignment theory and PKU-SafeRLHF evaluation, while external validity and independent holdout are unspecified."
+  },
+  {
+    "id": "hkZpskx9mL",
+    "title": "OPTIMIZATION-BASED TRAJECTORY DEVIATION AT-TACKS IN AGENTIC LLM SYSTEMS",
+    "domain": "LLM research",
+    "claim": "OPTIMIZATION-BASED TRAJECTORY DEVIATION AT-TACKS IN AGENTIC LLM SYSTEMS",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "hkZpskx9mL",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Trajectory deviation attacks have formal attack types and multi-domain victim evaluations, but abstract does not establish artifact controls or general holdout."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Trajectory deviation attacks have formal attack types and multi-domain victim evaluations, but abstract does not establish artifact controls or general holdout."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Trajectory deviation attacks have formal attack types and multi-domain victim evaluations, but abstract does not establish artifact controls or general holdout."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Trajectory deviation attacks have formal attack types and multi-domain victim evaluations, but abstract does not establish artifact controls or general holdout."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Trajectory deviation attacks have formal attack types and multi-domain victim evaluations, but abstract does not establish artifact controls or general holdout."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Trajectory deviation attacks have formal attack types and multi-domain victim evaluations, but abstract does not establish artifact controls or general holdout."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 3,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Trajectory deviation attacks have formal attack types and multi-domain victim evaluations, but abstract does not establish artifact controls or general holdout."
+  },
+  {
+    "id": "VgYEM6IkLZ",
+    "title": "REPO: DETOXIFYING LLMS VIA REPRESENTATION ERASURE-BASED PREFERENCE OPTIMIZATION",
+    "domain": "LLM research",
+    "claim": "REPO: DETOXIFYING LLMS VIA REPRESENTATION ERASURE-BASED PREFERENCE OPTIMIZATION",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "VgYEM6IkLZ",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Representation erasure and domain-adversarial objectives are explicit, with in/out-of-distribution and attack evaluations, but causal attribution remains incomplete."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Representation erasure and domain-adversarial objectives are explicit, with in/out-of-distribution and attack evaluations, but causal attribution remains incomplete."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Representation erasure and domain-adversarial objectives are explicit, with in/out-of-distribution and attack evaluations, but causal attribution remains incomplete."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Representation erasure and domain-adversarial objectives are explicit, with in/out-of-distribution and attack evaluations, but causal attribution remains incomplete."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Representation erasure and domain-adversarial objectives are explicit, with in/out-of-distribution and attack evaluations, but causal attribution remains incomplete."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Representation erasure and domain-adversarial objectives are explicit, with in/out-of-distribution and attack evaluations, but causal attribution remains incomplete."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Representation erasure and domain-adversarial objectives are explicit, with in/out-of-distribution and attack evaluations, but causal attribution remains incomplete."
+  },
+  {
+    "id": "loP9q6E5kQ",
+    "title": "DISSECTING IMPLICIT CHAIN OF THOUGHT: CAN TRANSFORMERS LEARN IT SPONTANEOUSLY?",
+    "domain": "LLM research",
+    "claim": "DISSECTING IMPLICIT CHAIN OF THOUGHT: CAN TRANSFORMERS LEARN IT SPONTANEOUSLY?",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "loP9q6E5kQ",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 1,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: The abstract gives a theoretical compression argument for implicit CoT but little empirical evidence or baseline separation."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: The abstract gives a theoretical compression argument for implicit CoT but little empirical evidence or baseline separation."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract-only: The abstract gives a theoretical compression argument for implicit CoT but little empirical evidence or baseline separation."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract-only: The abstract gives a theoretical compression argument for implicit CoT but little empirical evidence or baseline separation."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 1,
+        "evidence": [
+          "abstract-only: The abstract gives a theoretical compression argument for implicit CoT but little empirical evidence or baseline separation."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: The abstract gives a theoretical compression argument for implicit CoT but little empirical evidence or baseline separation."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 1,
+      "task_families": 2,
+      "independent_dimensions": 2,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "The abstract gives a theoretical compression argument for implicit CoT but little empirical evidence or baseline separation."
+  },
+  {
+    "id": "lM3dNuwy2r",
+    "title": "WHAT IS PREFERENCE OPTIMIZATION DOING, HOW AND WHY?",
+    "domain": "LLM research",
+    "claim": "WHAT IS PREFERENCE OPTIMIZATION DOING, HOW AND WHY?",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "lM3dNuwy2r",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract-only: Preference-optimization dynamics are analyzed mechanistically and tested with controlled ablations, but broad model/task external validity is not visible."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Preference-optimization dynamics are analyzed mechanistically and tested with controlled ablations, but broad model/task external validity is not visible."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Preference-optimization dynamics are analyzed mechanistically and tested with controlled ablations, but broad model/task external validity is not visible."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Preference-optimization dynamics are analyzed mechanistically and tested with controlled ablations, but broad model/task external validity is not visible."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Preference-optimization dynamics are analyzed mechanistically and tested with controlled ablations, but broad model/task external validity is not visible."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Preference-optimization dynamics are analyzed mechanistically and tested with controlled ablations, but broad model/task external validity is not visible."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Preference-optimization dynamics are analyzed mechanistically and tested with controlled ablations, but broad model/task external validity is not visible."
+  },
+  {
+    "id": "UYm4DvmxBj",
+    "title": "SPLIT-VLM: SALIENCE-GUIDED PARTITIONING TO-WARDS LOCAL COVERAGE FOR IMPORTANCE-AWARE TOKEN DROPPING IN VISION-LANGUAGE MODELS",
+    "domain": "LLM research",
+    "claim": "SPLIT-VLM: SALIENCE-GUIDED PARTITIONING TO-WARDS LOCAL COVERAGE FOR IMPORTANCE-AWARE TOKEN DROPPING IN VISION-LANGUAGE MODELS",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "UYm4DvmxBj",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: SPLIT combines temporal hidden-state salience, regional budgeting and diversity selection, with theoretical coverage and multimodal benchmark results."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: SPLIT combines temporal hidden-state salience, regional budgeting and diversity selection, with theoretical coverage and multimodal benchmark results."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: SPLIT combines temporal hidden-state salience, regional budgeting and diversity selection, with theoretical coverage and multimodal benchmark results."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: SPLIT combines temporal hidden-state salience, regional budgeting and diversity selection, with theoretical coverage and multimodal benchmark results."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: SPLIT combines temporal hidden-state salience, regional budgeting and diversity selection, with theoretical coverage and multimodal benchmark results."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: SPLIT combines temporal hidden-state salience, regional budgeting and diversity selection, with theoretical coverage and multimodal benchmark results."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "SPLIT combines temporal hidden-state salience, regional budgeting and diversity selection, with theoretical coverage and multimodal benchmark results."
+  },
+  {
+    "id": "bBus2TbuWY",
+    "title": "ADAPTIVE DECODING VIA LATENT PREFERENCE OPTIMIZATION",
+    "domain": "LLM research",
+    "claim": "ADAPTIVE DECODING VIA LATENT PREFERENCE OPTIMIZATION",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "bBus2TbuWY",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Adaptive temperature selection is a clear intervention with LPO and three task settings, but the abstract does not show independent holdout."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Adaptive temperature selection is a clear intervention with LPO and three task settings, but the abstract does not show independent holdout."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Adaptive temperature selection is a clear intervention with LPO and three task settings, but the abstract does not show independent holdout."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Adaptive temperature selection is a clear intervention with LPO and three task settings, but the abstract does not show independent holdout."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Adaptive temperature selection is a clear intervention with LPO and three task settings, but the abstract does not show independent holdout."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Adaptive temperature selection is a clear intervention with LPO and three task settings, but the abstract does not show independent holdout."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Adaptive temperature selection is a clear intervention with LPO and three task settings, but the abstract does not show independent holdout."
+  },
+  {
+    "id": "KxSBc0ESFU",
+    "title": "UNIAPL: A UNIFIED ADVERSARIAL PREFERENCE LEARNING FRAMEWORK FOR INSTRUCT-FOLLOWING Anonymous",
+    "domain": "LLM research",
+    "claim": "UNIAPL: A UNIFIED ADVERSARIAL PREFERENCE LEARNING FRAMEWORK FOR INSTRUCT-FOLLOWING Anonymous",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "KxSBc0ESFU",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: UniAPL gives a unified constrained objective and reports Qwen3 scale, language and coding evaluations, though causal mechanism is not isolated."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: UniAPL gives a unified constrained objective and reports Qwen3 scale, language and coding evaluations, though causal mechanism is not isolated."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: UniAPL gives a unified constrained objective and reports Qwen3 scale, language and coding evaluations, though causal mechanism is not isolated."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: UniAPL gives a unified constrained objective and reports Qwen3 scale, language and coding evaluations, though causal mechanism is not isolated."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: UniAPL gives a unified constrained objective and reports Qwen3 scale, language and coding evaluations, though causal mechanism is not isolated."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: UniAPL gives a unified constrained objective and reports Qwen3 scale, language and coding evaluations, though causal mechanism is not isolated."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 4,
+      "independent_dimensions": 4,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "UniAPL gives a unified constrained objective and reports Qwen3 scale, language and coding evaluations, though causal mechanism is not isolated."
+  },
+  {
+    "id": "kPzHDirm8M",
+    "title": "HIGHER-ORDER COGNITIVE CHAIN-OF-THOUGHT IS ENOUGH: EVALUATION, ANALYSIS, AND OPTIMIZA-TION",
+    "domain": "LLM research",
+    "claim": "HIGHER-ORDER COGNITIVE CHAIN-OF-THOUGHT IS ENOUGH: EVALUATION, ANALYSIS, AND OPTIMIZA-TION",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "kPzHDirm8M",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Cognitive-guided CoT data enhancement is testable, but abstract-level evidence does not specify strong baselines or independent validation."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Cognitive-guided CoT data enhancement is testable, but abstract-level evidence does not specify strong baselines or independent validation."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Cognitive-guided CoT data enhancement is testable, but abstract-level evidence does not specify strong baselines or independent validation."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Cognitive-guided CoT data enhancement is testable, but abstract-level evidence does not specify strong baselines or independent validation."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 2,
+        "evidence": [
+          "abstract-only: Cognitive-guided CoT data enhancement is testable, but abstract-level evidence does not specify strong baselines or independent validation."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Cognitive-guided CoT data enhancement is testable, but abstract-level evidence does not specify strong baselines or independent validation."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Cognitive-guided CoT data enhancement is testable, but abstract-level evidence does not specify strong baselines or independent validation."
+  },
+  {
+    "id": "a9dngZLqGS",
+    "title": "FROST: FILTERING REASONING OUTLIERS WITH AT-TENTION FOR EFFICIENT REASONING",
+    "domain": "LLM research",
+    "claim": "FROST: FILTERING REASONING OUTLIERS WITH AT-TENTION FOR EFFICIENT REASONING",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "a9dngZLqGS",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: FROST states a sentence-level outlier mechanism with four benchmarks, two reasoning models and explicit efficiency/accuracy metrics."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: FROST states a sentence-level outlier mechanism with four benchmarks, two reasoning models and explicit efficiency/accuracy metrics."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: FROST states a sentence-level outlier mechanism with four benchmarks, two reasoning models and explicit efficiency/accuracy metrics."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: FROST states a sentence-level outlier mechanism with four benchmarks, two reasoning models and explicit efficiency/accuracy metrics."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: FROST states a sentence-level outlier mechanism with four benchmarks, two reasoning models and explicit efficiency/accuracy metrics."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: FROST states a sentence-level outlier mechanism with four benchmarks, two reasoning models and explicit efficiency/accuracy metrics."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "FROST states a sentence-level outlier mechanism with four benchmarks, two reasoning models and explicit efficiency/accuracy metrics."
+  },
+  {
+    "id": "GECUTH82ze",
+    "title": "STYLITRUTH: UNLOCKING STYLIZED YET TRUTHFUL LLM GENERATION VIA DISENTANGLED STEERING",
+    "domain": "LLM research",
+    "claim": "STYLITRUTH: UNLOCKING STYLIZED YET TRUTHFUL LLM GENERATION VIA DISENTANGLED STEERING",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "GECUTH82ze",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Orthogonal style/truth subspaces and token-level steering are mechanistic claims tested across styles and languages, while intervention controls are incomplete."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Orthogonal style/truth subspaces and token-level steering are mechanistic claims tested across styles and languages, while intervention controls are incomplete."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Orthogonal style/truth subspaces and token-level steering are mechanistic claims tested across styles and languages, while intervention controls are incomplete."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Orthogonal style/truth subspaces and token-level steering are mechanistic claims tested across styles and languages, while intervention controls are incomplete."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Orthogonal style/truth subspaces and token-level steering are mechanistic claims tested across styles and languages, while intervention controls are incomplete."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Orthogonal style/truth subspaces and token-level steering are mechanistic claims tested across styles and languages, while intervention controls are incomplete."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Orthogonal style/truth subspaces and token-level steering are mechanistic claims tested across styles and languages, while intervention controls are incomplete."
+  },
+  {
+    "id": "SsUjdSVdUl",
+    "title": "CRITIQUE-RL: TRAINING LANGUAGE MODELS FOR CRITIQUING THROUGH TWO-STAGE REINFORCEMENT LEARNING",
+    "domain": "LLM research",
+    "claim": "CRITIQUE-RL: TRAINING LANGUAGE MODELS FOR CRITIQUING THROUGH TWO-STAGE REINFORCEMENT LEARNING",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "SsUjdSVdUl",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Two-stage critique RL separates discriminability and helpfulness with explicit rewards, out-of-domain gains and model evidence."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Two-stage critique RL separates discriminability and helpfulness with explicit rewards, out-of-domain gains and model evidence."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Two-stage critique RL separates discriminability and helpfulness with explicit rewards, out-of-domain gains and model evidence."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Two-stage critique RL separates discriminability and helpfulness with explicit rewards, out-of-domain gains and model evidence."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Two-stage critique RL separates discriminability and helpfulness with explicit rewards, out-of-domain gains and model evidence."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Two-stage critique RL separates discriminability and helpfulness with explicit rewards, out-of-domain gains and model evidence."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Two-stage critique RL separates discriminability and helpfulness with explicit rewards, out-of-domain gains and model evidence."
+  },
+  {
+    "id": "LUhzOlwAEa",
+    "title": "TIR-BENCH: A COMPREHENSIVE BENCHMARK FOR AGENTIC THINKING-WITH-IMAGES REASONING",
+    "domain": "LLM research",
+    "claim": "TIR-BENCH: A COMPREHENSIVE BENCHMARK FOR AGENTIC THINKING-WITH-IMAGES REASONING",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "LUhzOlwAEa",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: TIR-Bench defines 13 tool-use tasks and evaluates 22 MLLMs, giving breadth and falsifiability, though benchmark artifact checks are abstract-unknown."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: TIR-Bench defines 13 tool-use tasks and evaluates 22 MLLMs, giving breadth and falsifiability, though benchmark artifact checks are abstract-unknown."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: TIR-Bench defines 13 tool-use tasks and evaluates 22 MLLMs, giving breadth and falsifiability, though benchmark artifact checks are abstract-unknown."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract-only: TIR-Bench defines 13 tool-use tasks and evaluates 22 MLLMs, giving breadth and falsifiability, though benchmark artifact checks are abstract-unknown."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: TIR-Bench defines 13 tool-use tasks and evaluates 22 MLLMs, giving breadth and falsifiability, though benchmark artifact checks are abstract-unknown."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: TIR-Bench defines 13 tool-use tasks and evaluates 22 MLLMs, giving breadth and falsifiability, though benchmark artifact checks are abstract-unknown."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 3,
+      "task_families": 5,
+      "independent_dimensions": 4,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "TIR-Bench defines 13 tool-use tasks and evaluates 22 MLLMs, giving breadth and falsifiability, though benchmark artifact checks are abstract-unknown."
+  },
+  {
+    "id": "rdE9qxGfIv",
+    "title": "MAD-LOGIC: MULTI-AGENT DEBATE ENHANCES SYMBOLIC TRANSLATION AND REASONING",
+    "domain": "LLM research",
+    "claim": "MAD-LOGIC: MULTI-AGENT DEBATE ENHANCES SYMBOLIC TRANSLATION AND REASONING",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "rdE9qxGfIv",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Multi-agent debate is applied to translation and reasoning across three datasets with adaptive communication, but causal contribution of debate is unclear."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Multi-agent debate is applied to translation and reasoning across three datasets with adaptive communication, but causal contribution of debate is unclear."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Multi-agent debate is applied to translation and reasoning across three datasets with adaptive communication, but causal contribution of debate is unclear."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Multi-agent debate is applied to translation and reasoning across three datasets with adaptive communication, but causal contribution of debate is unclear."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Multi-agent debate is applied to translation and reasoning across three datasets with adaptive communication, but causal contribution of debate is unclear."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Multi-agent debate is applied to translation and reasoning across three datasets with adaptive communication, but causal contribution of debate is unclear."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Multi-agent debate is applied to translation and reasoning across three datasets with adaptive communication, but causal contribution of debate is unclear."
+  },
+  {
+    "id": "EQhUvWH78U",
+    "title": "SHOOT FIRST, ASK QUESTIONS LATER? BUILDING RATIONAL AGENTS THAT EXPLORE AND ACT LIKE PEOPLE",
+    "domain": "LLM research",
+    "claim": "SHOOT FIRST, ASK QUESTIONS LATER? BUILDING RATIONAL AGENTS THAT EXPLORE AND ACT LIKE PEOPLE",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "EQhUvWH78U",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Bayesian experimental-design inference is evaluated against humans and frontier models on two tasks, with strong effect sizes and cross-task replication."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Bayesian experimental-design inference is evaluated against humans and frontier models on two tasks, with strong effect sizes and cross-task replication."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract-only: Bayesian experimental-design inference is evaluated against humans and frontier models on two tasks, with strong effect sizes and cross-task replication."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Bayesian experimental-design inference is evaluated against humans and frontier models on two tasks, with strong effect sizes and cross-task replication."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract-only: Bayesian experimental-design inference is evaluated against humans and frontier models on two tasks, with strong effect sizes and cross-task replication."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Bayesian experimental-design inference is evaluated against humans and frontier models on two tasks, with strong effect sizes and cross-task replication."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 3,
+      "task_families": 3,
+      "independent_dimensions": 4,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Bayesian experimental-design inference is evaluated against humans and frontier models on two tasks, with strong effect sizes and cross-task replication."
+  },
+  {
+    "id": "GCd5v3ehmr",
+    "title": "MARSHAL: INCENTIVIZING MULTI-AGENT REASON-ING VIA SELF-PLAY WITH STRATEGIC LLMS",
+    "domain": "LLM research",
+    "claim": "MARSHAL: INCENTIVIZING MULTI-AGENT REASON-ING VIA SELF-PLAY WITH STRATEGIC LLMS",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "GCd5v3ehmr",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract-only: MARSHAL provides turn-level advantage and agent-specific normalization, held-out games and transfer to AIME/GPQA benchmarks."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: MARSHAL provides turn-level advantage and agent-specific normalization, held-out games and transfer to AIME/GPQA benchmarks."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract-only: MARSHAL provides turn-level advantage and agent-specific normalization, held-out games and transfer to AIME/GPQA benchmarks."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: MARSHAL provides turn-level advantage and agent-specific normalization, held-out games and transfer to AIME/GPQA benchmarks."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: MARSHAL provides turn-level advantage and agent-specific normalization, held-out games and transfer to AIME/GPQA benchmarks."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: MARSHAL provides turn-level advantage and agent-specific normalization, held-out games and transfer to AIME/GPQA benchmarks."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 4,
+      "independent_dimensions": 4,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "MARSHAL provides turn-level advantage and agent-specific normalization, held-out games and transfer to AIME/GPQA benchmarks."
+  },
+  {
+    "id": "ZfdnZhOP0k",
+    "title": "HUBBLE: A MODEL SUITE TO ADVANCE THE STUDY OF LLM MEMORIZATION",
+    "domain": "LLM research",
+    "claim": "HUBBLE: A MODEL SUITE TO ADVANCE THE STUDY OF LLM MEMORIZATION",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "ZfdnZhOP0k",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 4
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: HUBBLE releases controlled standard/perturbed models and studies insertion frequency, training phase, membership inference and unlearning."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: HUBBLE releases controlled standard/perturbed models and studies insertion frequency, training phase, membership inference and unlearning."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract-only: HUBBLE releases controlled standard/perturbed models and studies insertion frequency, training phase, membership inference and unlearning."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: HUBBLE releases controlled standard/perturbed models and studies insertion frequency, training phase, membership inference and unlearning."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: HUBBLE releases controlled standard/perturbed models and studies insertion frequency, training phase, membership inference and unlearning."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: HUBBLE releases controlled standard/perturbed models and studies insertion frequency, training phase, membership inference and unlearning."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 3,
+      "task_families": 4,
+      "independent_dimensions": 4,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "HUBBLE releases controlled standard/perturbed models and studies insertion frequency, training phase, membership inference and unlearning."
+  },
+  {
+    "id": "R8A12kykPG",
+    "title": "FOLLOWING THE NAVIGATION: ENHANCING SMALL LANGUAGE MODELS CONTEXTUAL REASONING WITH LLM GUIDANCE",
+    "domain": "LLM research",
+    "claim": "FOLLOWING THE NAVIGATION: ENHANCING SMALL LANGUAGE MODELS CONTEXTUAL REASONING WITH LLM GUIDANCE",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "R8A12kykPG",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 1,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 2
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: Navigation transfers LLM-derived templates to two SLM families and diverse contextual tasks with a clear data-efficiency claim."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Navigation transfers LLM-derived templates to two SLM families and diverse contextual tasks with a clear data-efficiency claim."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Navigation transfers LLM-derived templates to two SLM families and diverse contextual tasks with a clear data-efficiency claim."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Navigation transfers LLM-derived templates to two SLM families and diverse contextual tasks with a clear data-efficiency claim."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Navigation transfers LLM-derived templates to two SLM families and diverse contextual tasks with a clear data-efficiency claim."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: Navigation transfers LLM-derived templates to two SLM families and diverse contextual tasks with a clear data-efficiency claim."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "partial",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 2,
+      "task_families": 3,
+      "independent_dimensions": 3,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "Navigation transfers LLM-derived templates to two SLM families and diverse contextual tasks with a clear data-efficiency claim."
+  },
+  {
+    "id": "uBThjlbzxS",
+    "title": "DOXING VIA THE LENS: REVEALING LOCATION-RELATED PRIVACY LEAKAGE ON MULTI-MODAL LARGE REASONING MODELS",
+    "domain": "LLM research",
+    "claim": "DOXING VIA THE LENS: REVEALING LOCATION-RELATED PRIVACY LEAKAGE ON MULTI-MODAL LARGE REASONING MODELS",
+    "stage": "idea",
+    "source": {
+      "venue": "ICLR_2026 PRISM subset",
+      "paper_id": "uBThjlbzxS",
+      "annotation": "abstract-only card; reviewer targets withheld during scoring"
+    },
+    "closest_prior": [
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      },
+      {
+        "citation": "abstract-mentioned prior work",
+        "delta": "exact prior map not constructed in abstract-only screen",
+        "evidence": "abstract-only"
+      }
+    ],
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 2,
+        "new_paradigm": 2,
+        "insight": 2,
+        "new_scenario": 2,
+        "new_algorithm": 2,
+        "field_impact": 3
+      },
+      "pioneer_bonus": 0,
+      "penalties": {
+        "textbook_assembly_exercise": 0,
+        "artificial_closed_assumption_tautology": 0,
+        "zero_gain_overcomplexity": 0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: DOXBENCH and GEOMINER define privacy leakage risks across 13 multimodal reasoning models and six scenario categories, with explicit factors."
+        ]
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: DOXBENCH and GEOMINER define privacy leakage risks across 13 multimodal reasoning models and six scenario categories, with explicit factors."
+        ]
+      },
+      "evidence_readiness": {
+        "status": "rated",
+        "score": 5,
+        "evidence": [
+          "abstract-only: DOXBENCH and GEOMINER define privacy leakage risks across 13 multimodal reasoning models and six scenario categories, with explicit factors."
+        ]
+      },
+      "breadth": {
+        "status": "rated",
+        "score": 4,
+        "evidence": [
+          "abstract-only: DOXBENCH and GEOMINER define privacy leakage risks across 13 multimodal reasoning models and six scenario categories, with explicit factors."
+        ]
+      },
+      "baseline_separation": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: DOXBENCH and GEOMINER define privacy leakage risks across 13 multimodal reasoning models and six scenario categories, with explicit factors."
+        ]
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 3,
+        "evidence": [
+          "abstract-only: DOXBENCH and GEOMINER define privacy leakage risks across 13 multimodal reasoning models and six scenario categories, with explicit factors."
+        ]
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "partial",
+      "causal_intervention": "unknown",
+      "falsifiability": "partial",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "partial"
+    },
+    "scope": {
+      "model_families": 3,
+      "task_families": 4,
+      "independent_dimensions": 4,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "annotation_note": "DOXBENCH and GEOMINER define privacy leakage risks across 13 multimodal reasoning models and six scenario categories, with explicit factors."
+  }
+]

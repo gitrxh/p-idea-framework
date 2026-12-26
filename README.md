@@ -38,4 +38,5 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 & 'D:\Anaconda\python.exe' -m unittest discover -s .\tests -v
 ```
 
-当前协议是内部 provisional triage 量表。当前 14 个方向的评测见 [`CURRENT_QUEUE_EVALUATION.md`](CURRENT_QUEUE_EVALUATION.md)。公开 ICLR reviewer-score 外部实验见 [`outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md)。后续应使用人工双评、已完成 pilot 的结果和留出任务做权重校准，不把单次模型或单次评审当作真值。
+当前协议是内部 provisional triage 量表。当前 14 个方向的评测见 [`CURRENT_QUEUE_EVALUATION.md`](CURRENT_QUEUE_EVALUATION.md)。公开 ICLR 2024/2025 reviewer-score 外部实验见 [`outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md)。ICLR 2026/2027 扩展验证见 [`outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md)。后续应使用人工双评、已完成 pilot 的结果和留出任务做权重校准，不把单次模型或单次评审当作真值。
+

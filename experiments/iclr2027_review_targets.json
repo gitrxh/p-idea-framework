@@ -1,0 +1,222 @@
+[
+  {
+    "id": "0GRFyS79go",
+    "review_average": 1.0,
+    "review_sd": 0.0,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "2XDUbuZOTH",
+    "review_average": 2.0,
+    "review_sd": 0.0,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "zxN7uhwRY0",
+    "review_average": 2.0,
+    "review_sd": 1.0,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "SmGx4xzBpU",
+    "review_average": 2.1666666666666665,
+    "review_sd": 0.4082482904638631,
+    "n_reviews": 6,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "UdK5PffTBI",
+    "review_average": 2.25,
+    "review_sd": 0.5,
+    "n_reviews": 4,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "yl1XFtnTn4",
+    "review_average": 2.25,
+    "review_sd": 0.9574271077563381,
+    "n_reviews": 4,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Accept",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "002z9w7Cev",
+    "review_average": 2.3333333333333335,
+    "review_sd": 0.5773502691896258,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "UeqjOP0eqf",
+    "review_average": 2.3333333333333335,
+    "review_sd": 0.5773502691896258,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "zvlokcL4Sk",
+    "review_average": 2.3333333333333335,
+    "review_sd": 0.5773502691896258,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "A45WQo73BD",
+    "review_average": 2.4,
+    "review_sd": 0.5477225575051661,
+    "n_reviews": 5,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "QEI9S25Ec2",
+    "review_average": 2.6666666666666665,
+    "review_sd": 0.5773502691896258,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Accept",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "zqc9KEjVtT",
+    "review_average": 2.6666666666666665,
+    "review_sd": 0.5773502691896258,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Accept",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "13FlZnpjSN",
+    "review_average": 2.75,
+    "review_sd": 0.49999999999999994,
+    "n_reviews": 4,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Accept",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "bDk97oNoCj",
+    "review_average": 3.0,
+    "review_sd": 1.0,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Accept",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "mztlVxoA85",
+    "review_average": 4.0,
+    "review_sd": 0.0,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Accept",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "01xQfhQPAk",
+    "review_average": 3.3333333333333335,
+    "review_sd": 0.5773502691896257,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "0XYSiwbjue",
+    "review_average": 3.0,
+    "review_sd": 0.0,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Accept",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "1BGsVqZmAl",
+    "review_average": 2.6666666666666665,
+    "review_sd": 0.5773502691896258,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "1gTlmbMVek",
+    "review_average": 2.0,
+    "review_sd": 0.0,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  },
+  {
+    "id": "2NYg6XW9mZ",
+    "review_average": 2.3333333333333335,
+    "review_sd": 0.5773502691896258,
+    "n_reviews": 3,
+    "status": "Submission",
+    "target_source": "nielsr/iclr-2027-reviews HF snapshot lastModified=2026-12-20T18:23:45Z; rows queried locally from parquet",
+    "decision_available": true,
+    "decision": "Reject",
+    "decision_source": "nielsr/iclr-2027-reviews notes.parquet decision notes, fetched snapshot 2026-12-20"
+  }
+]

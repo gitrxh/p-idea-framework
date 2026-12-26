@@ -1,0 +1,288 @@
+{
+  "n": 20,
+  "target": "public OpenReview reviewer-average score",
+  "IdeaScore": {
+    "spearman_rho": 0.34510738043915923,
+    "kendall_tau": 0.24938499291832836,
+    "pearson_r": 0.5140833156028435
+  },
+  "InnovationIndex": {
+    "spearman_rho": 0.3628979853847675,
+    "kendall_tau": 0.30179673162184983,
+    "pearson_r": 0.6325037165343895
+  },
+  "top_k_overlap": {
+    "k5": 0.2,
+    "k10": 0.6
+  },
+  "low_quartile_mean": {
+    "review_average": 1.8333333333333333,
+    "idea_score": 78.3
+  },
+  "high_quartile_mean": {
+    "review_average": 3.216666666666667,
+    "idea_score": 86.9
+  },
+  "status_counts": {
+    "HIGH_SCORE_BLOCKED": 19,
+    "OBSERVE": 1
+  },
+  "rows": [
+    {
+      "id": "0GRFyS79go",
+      "title": "Typed Retry Trajectories: Structuring Agent Context for Tool-Use Recovery",
+      "review_average": 1.0,
+      "review_sd": 0.0,
+      "decision": "Reject",
+      "idea_score": 66.5,
+      "innovation_index": 5,
+      "status": "OBSERVE",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "2XDUbuZOTH",
+      "title": "Kronecker Delta Rule for Long Context Linear Attention",
+      "review_average": 2.0,
+      "review_sd": 0.0,
+      "decision": "Reject",
+      "idea_score": 70.5,
+      "innovation_index": 7,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "zxN7uhwRY0",
+      "title": "RepRSI: Can Internal Learning Progress Guide Recursive Self-Improvement?",
+      "review_average": 2.0,
+      "review_sd": 1.0,
+      "decision": "Reject",
+      "idea_score": 83.0,
+      "innovation_index": 8,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "SmGx4xzBpU",
+      "title": "Test-Time Scaling via Error Localization",
+      "review_average": 2.1666666666666665,
+      "review_sd": 0.4082482904638631,
+      "decision": "Reject",
+      "idea_score": 90.0,
+      "innovation_index": 8,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "UdK5PffTBI",
+      "title": "Sparse RL Relaxation for LLM Reasoning",
+      "review_average": 2.25,
+      "review_sd": 0.5,
+      "decision": "Reject",
+      "idea_score": 76.5,
+      "innovation_index": 7,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "yl1XFtnTn4",
+      "title": "Auditing Harness Evolution: Selected Gains, Persistent Edits, and Runtime Behavior",
+      "review_average": 2.25,
+      "review_sd": 0.9574271077563381,
+      "decision": "Accept",
+      "idea_score": 92.5,
+      "innovation_index": 9,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "002z9w7Cev",
+      "title": "Task-Oriented Memory Compilation: Executable State Representations for Long-Context Language Models",
+      "review_average": 2.3333333333333335,
+      "review_sd": 0.5773502691896258,
+      "decision": "Reject",
+      "idea_score": 87.0,
+      "innovation_index": 8,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "UeqjOP0eqf",
+      "title": "Tracing Arrow-of-Time: Diagnosing and Addressing Temporal Information Loss in Video-LLMs",
+      "review_average": 2.3333333333333335,
+      "review_sd": 0.5773502691896258,
+      "decision": "Reject",
+      "idea_score": 88.0,
+      "innovation_index": 8,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "zvlokcL4Sk",
+      "title": "HAPRL: Human-Anchored Process Reinforcement Learning for Visual Search Agent",
+      "review_average": 2.3333333333333335,
+      "review_sd": 0.5773502691896258,
+      "decision": "Reject",
+      "idea_score": 72.5,
+      "innovation_index": 7,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "A45WQo73BD",
+      "title": "Doing More with Less Tokens: Hierarchical Reinforcement Learning for Efficient Coding Agents",
+      "review_average": 2.4,
+      "review_sd": 0.5477225575051661,
+      "decision": "Reject",
+      "idea_score": 78.5,
+      "innovation_index": 7,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "QEI9S25Ec2",
+      "title": "Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals",
+      "review_average": 2.6666666666666665,
+      "review_sd": 0.5773502691896258,
+      "decision": "Accept",
+      "idea_score": 72.5,
+      "innovation_index": 7,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "zqc9KEjVtT",
+      "title": "Where Should LLM Agents Adapt at Test Time? In Context, in Weights, or Both",
+      "review_average": 2.6666666666666665,
+      "review_sd": 0.5773502691896258,
+      "decision": "Accept",
+      "idea_score": 97.0,
+      "innovation_index": 10,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "13FlZnpjSN",
+      "title": "Attention-Derived Memory-Use Traces for Agent Memory Refinement",
+      "review_average": 2.75,
+      "review_sd": 0.49999999999999994,
+      "decision": "Accept",
+      "idea_score": 88.0,
+      "innovation_index": 8,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "bDk97oNoCj",
+      "title": "Unbundling the Vision Encoder in Multimodal LLMs",
+      "review_average": 3.0,
+      "review_sd": 1.0,
+      "decision": "Accept",
+      "idea_score": 87.0,
+      "innovation_index": 8,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "mztlVxoA85",
+      "title": "Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models",
+      "review_average": 4.0,
+      "review_sd": 0.0,
+      "decision": "Accept",
+      "idea_score": 94.0,
+      "innovation_index": 10,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "01xQfhQPAk",
+      "title": "Can LLMs Learn to Reason Robustly under Noisy Labels?",
+      "review_average": 3.3333333333333335,
+      "review_sd": 0.5773502691896257,
+      "decision": "Reject",
+      "idea_score": 88.0,
+      "innovation_index": 8,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "0XYSiwbjue",
+      "title": "GHGPO: Finite-Budget Graph-Hit Credit Assignment for Multi-turn Agentic Tasks",
+      "review_average": 3.0,
+      "review_sd": 0.0,
+      "decision": "Accept",
+      "idea_score": 77.5,
+      "innovation_index": 7,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "1BGsVqZmAl",
+      "title": "AbridgeKV: Compressing Long Reasoning into the KV Cache of Learned Pause Tokens",
+      "review_average": 2.6666666666666665,
+      "review_sd": 0.5773502691896258,
+      "decision": "Reject",
+      "idea_score": 75.5,
+      "innovation_index": 7,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "1gTlmbMVek",
+      "title": "Instruction Retrieval at Inference Time for Small Language Models",
+      "review_average": 2.0,
+      "review_sd": 0.0,
+      "decision": "Reject",
+      "idea_score": 81.5,
+      "innovation_index": 7,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    },
+    {
+      "id": "2NYg6XW9mZ",
+      "title": "SeekJudge: A Practical Reward Framework for Reinforcement Learning in Computer-Use Agents",
+      "review_average": 2.3333333333333335,
+      "review_sd": 0.5773502691896258,
+      "decision": "Reject",
+      "idea_score": 80.5,
+      "innovation_index": 7,
+      "status": "HIGH_SCORE_BLOCKED",
+      "coverage": 1.0,
+      "decision_available": true
+    }
+  ],
+  "protocol": "P-Idea v0.2",
+  "review_scores_used_after_scoring": true,
+  "decision_is_evaluation_only": true,
+  "limitations": [
+    "abstract-only cards",
+    "manual annotation",
+    "purposive or stratified sample",
+    "review-score snapshot is not a paper acceptance model"
+  ],
+  "decision_metrics": {
+    "accept_n": 7,
+    "reject_n": 13,
+    "IdeaScore_auc": 0.7362637362637363,
+    "label": "final public decision when present",
+    "warning": "descriptive diagnostic for a purposive abstract-only sample; never P(Accept)"
+  }
+}

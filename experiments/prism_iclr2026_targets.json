@@ -1,0 +1,182 @@
+[
+  {
+    "id": "viySlQiXEA",
+    "title": "AN APPROACH FOR LARGE LANGUAGE MODEL DEPLOYMENT IN DISTRIBUTED EDGE ENVIRONMENTS Anonymous authors Paper under double-blind review",
+    "review_average": 2.0,
+    "review_sd": 0.0,
+    "decision": "Reject",
+    "venue": "ICLR_2026",
+    "source_paper_id": "viySlQiXEA"
+  },
+  {
+    "id": "f9R6eIsGh1",
+    "title": "PRIMAL-DUAL DIRECT PREFERENCE OPTIMIZATION FOR CONSTRAINED LLM ALIGNMENT",
+    "review_average": 3.0,
+    "review_sd": 2.0,
+    "decision": "Reject",
+    "venue": "ICLR_2026",
+    "source_paper_id": "f9R6eIsGh1"
+  },
+  {
+    "id": "hkZpskx9mL",
+    "title": "OPTIMIZATION-BASED TRAJECTORY DEVIATION AT-TACKS IN AGENTIC LLM SYSTEMS",
+    "review_average": 3.5,
+    "review_sd": 2.0,
+    "decision": "Reject",
+    "venue": "ICLR_2026",
+    "source_paper_id": "hkZpskx9mL"
+  },
+  {
+    "id": "VgYEM6IkLZ",
+    "title": "REPO: DETOXIFYING LLMS VIA REPRESENTATION ERASURE-BASED PREFERENCE OPTIMIZATION",
+    "review_average": 3.33,
+    "review_sd": 4.0,
+    "decision": "Reject",
+    "venue": "ICLR_2026",
+    "source_paper_id": "VgYEM6IkLZ"
+  },
+  {
+    "id": "loP9q6E5kQ",
+    "title": "DISSECTING IMPLICIT CHAIN OF THOUGHT: CAN TRANSFORMERS LEARN IT SPONTANEOUSLY?",
+    "review_average": 3.0,
+    "review_sd": 2.0,
+    "decision": "Reject",
+    "venue": "ICLR_2026",
+    "source_paper_id": "loP9q6E5kQ"
+  },
+  {
+    "id": "lM3dNuwy2r",
+    "title": "WHAT IS PREFERENCE OPTIMIZATION DOING, HOW AND WHY?",
+    "review_average": 4.0,
+    "review_sd": 4.0,
+    "decision": "Reject",
+    "venue": "ICLR_2026",
+    "source_paper_id": "lM3dNuwy2r"
+  },
+  {
+    "id": "UYm4DvmxBj",
+    "title": "SPLIT-VLM: SALIENCE-GUIDED PARTITIONING TO-WARDS LOCAL COVERAGE FOR IMPORTANCE-AWARE TOKEN DROPPING IN VISION-LANGUAGE MODELS",
+    "review_average": 4.0,
+    "review_sd": 4.0,
+    "decision": "Reject",
+    "venue": "ICLR_2026",
+    "source_paper_id": "UYm4DvmxBj"
+  },
+  {
+    "id": "bBus2TbuWY",
+    "title": "ADAPTIVE DECODING VIA LATENT PREFERENCE OPTIMIZATION",
+    "review_average": 4.0,
+    "review_sd": 6.0,
+    "decision": "Reject",
+    "venue": "ICLR_2026",
+    "source_paper_id": "bBus2TbuWY"
+  },
+  {
+    "id": "KxSBc0ESFU",
+    "title": "UNIAPL: A UNIFIED ADVERSARIAL PREFERENCE LEARNING FRAMEWORK FOR INSTRUCT-FOLLOWING Anonymous",
+    "review_average": 4.0,
+    "review_sd": 4.0,
+    "decision": "Reject",
+    "venue": "ICLR_2026",
+    "source_paper_id": "KxSBc0ESFU"
+  },
+  {
+    "id": "kPzHDirm8M",
+    "title": "HIGHER-ORDER COGNITIVE CHAIN-OF-THOUGHT IS ENOUGH: EVALUATION, ANALYSIS, AND OPTIMIZA-TION",
+    "review_average": 4.0,
+    "review_sd": 4.0,
+    "decision": "Reject",
+    "venue": "ICLR_2026",
+    "source_paper_id": "kPzHDirm8M"
+  },
+  {
+    "id": "a9dngZLqGS",
+    "title": "FROST: FILTERING REASONING OUTLIERS WITH AT-TENTION FOR EFFICIENT REASONING",
+    "review_average": 5.0,
+    "review_sd": 4.0,
+    "decision": "Accept (Poster)",
+    "venue": "ICLR_2026",
+    "source_paper_id": "a9dngZLqGS"
+  },
+  {
+    "id": "GECUTH82ze",
+    "title": "STYLITRUTH: UNLOCKING STYLIZED YET TRUTHFUL LLM GENERATION VIA DISENTANGLED STEERING",
+    "review_average": 4.67,
+    "review_sd": 2.0,
+    "decision": "Accept (Poster)",
+    "venue": "ICLR_2026",
+    "source_paper_id": "GECUTH82ze"
+  },
+  {
+    "id": "SsUjdSVdUl",
+    "title": "CRITIQUE-RL: TRAINING LANGUAGE MODELS FOR CRITIQUING THROUGH TWO-STAGE REINFORCEMENT LEARNING",
+    "review_average": 5.0,
+    "review_sd": 2.0,
+    "decision": "Accept (Poster)",
+    "venue": "ICLR_2026",
+    "source_paper_id": "SsUjdSVdUl"
+  },
+  {
+    "id": "LUhzOlwAEa",
+    "title": "TIR-BENCH: A COMPREHENSIVE BENCHMARK FOR AGENTIC THINKING-WITH-IMAGES REASONING",
+    "review_average": 4.5,
+    "review_sd": 2.0,
+    "decision": "Reject",
+    "venue": "ICLR_2026",
+    "source_paper_id": "LUhzOlwAEa"
+  },
+  {
+    "id": "rdE9qxGfIv",
+    "title": "MAD-LOGIC: MULTI-AGENT DEBATE ENHANCES SYMBOLIC TRANSLATION AND REASONING",
+    "review_average": 4.5,
+    "review_sd": 2.0,
+    "decision": "Accept (Poster)",
+    "venue": "ICLR_2026",
+    "source_paper_id": "rdE9qxGfIv"
+  },
+  {
+    "id": "EQhUvWH78U",
+    "title": "SHOOT FIRST, ASK QUESTIONS LATER? BUILDING RATIONAL AGENTS THAT EXPLORE AND ACT LIKE PEOPLE",
+    "review_average": 6.67,
+    "review_sd": 4.0,
+    "decision": "Accept (Oral)",
+    "venue": "ICLR_2026",
+    "source_paper_id": "EQhUvWH78U"
+  },
+  {
+    "id": "GCd5v3ehmr",
+    "title": "MARSHAL: INCENTIVIZING MULTI-AGENT REASON-ING VIA SELF-PLAY WITH STRATEGIC LLMS",
+    "review_average": 6.0,
+    "review_sd": 4.0,
+    "decision": "Accept (Poster)",
+    "venue": "ICLR_2026",
+    "source_paper_id": "GCd5v3ehmr"
+  },
+  {
+    "id": "ZfdnZhOP0k",
+    "title": "HUBBLE: A MODEL SUITE TO ADVANCE THE STUDY OF LLM MEMORIZATION",
+    "review_average": 7.5,
+    "review_sd": 2.0,
+    "decision": "Accept (Oral)",
+    "venue": "ICLR_2026",
+    "source_paper_id": "ZfdnZhOP0k"
+  },
+  {
+    "id": "R8A12kykPG",
+    "title": "FOLLOWING THE NAVIGATION: ENHANCING SMALL LANGUAGE MODELS CONTEXTUAL REASONING WITH LLM GUIDANCE",
+    "review_average": 5.5,
+    "review_sd": 4.0,
+    "decision": "Accept (Poster)",
+    "venue": "ICLR_2026",
+    "source_paper_id": "R8A12kykPG"
+  },
+  {
+    "id": "uBThjlbzxS",
+    "title": "DOXING VIA THE LENS: REVEALING LOCATION-RELATED PRIVACY LEAKAGE ON MULTI-MODAL LARGE REASONING MODELS",
+    "review_average": 6.0,
+    "review_sd": 4.0,
+    "decision": "Accept (Poster)",
+    "venue": "ICLR_2026",
+    "source_paper_id": "uBThjlbzxS"
+  }
+]

@@ -1,0 +1,2431 @@
+{
+  "protocol": "P-Idea v0.2 abstract-only external validation",
+  "scoring_rules": {
+    "novelty": "manual pre-registered axes from title/abstract only",
+    "dimensions": "0-5 from title/abstract only",
+    "gates": "unknown when evidence is not observable in abstract",
+    "review_blindness": "review averages, reviews and status are excluded from scoring input"
+  },
+  "cards": [
+    {
+      "id": "0GRFyS79go",
+      "title": "Typed Retry Trajectories: Structuring Agent Context for Tool-Use Recovery",
+      "domain": "LLM research",
+      "claim": "Typed Retry Trajectories: Structuring Agent Context for Tool-Use Recovery",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=0GRFyS79go",
+        "paper_id": "0GRFyS79go",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Agents often need to recover from failed or uncertain actions, using information from earlier steps to decide their next action. However, these histories often combine task instructions, external results, errors, constraints, feedback, and earlier actions in a single text representation, leaving the model to infer the role and reliability of each part.\nWe introduce typed retry trajectories, a structured representation that separates an agent’s decision context into four parts: instruction, data, requirement, and execution. The instruction part states the task goal. The data part contains observations, tool results, earlier actions, and other external information. The requirement part contains rules, limits, and verifier feedback. The execution part describes the next proposed action.\nWe implement this schema in LLMON (Hind et al., 2026), a general-purpose markup language that allows the definition of arbitrary tags or concepts. We leverage a fine-tuned LLMON model pretrained on tags such as instr, data, and exec, and extend it by defining retry-specific tags (e.g., goal, stopping_criteria) and mapping them to LLMON’s existing tags.\nWe evaluate typed action trajectories on the repair of failed tool-use cases from τ-bench (Yao et al., 2024). We compare the same model and the same trajectory information in three formats: typed, plain JSON, and prose logs. Typed formats improve F1 for predicting the next tool-call name by 0.088 (JSON) and 0.060 (prose logs). The structured format also improves tool selection and tool-argument accuracy.\nThese results show that separating instructions, observations, rules, and actions can help agents recover from failed tool calls. More broadly, typed retry trajectories provide a practical way to distinguish trusted task instructions and constraints from external information that may be incomplete, incorrect, or unsafe. This distinction is not limited to tool-use recovery; it can also support other agent actions, including memory writes, record updates, message sending, and delegation to other agents.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 1,
+          "insight": 1,
+          "new_scenario": 1,
+          "new_algorithm": 1,
+          "field_impact": 2,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: format separation and recovery are explicit, but single task and no causal intervention/holdout visible"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: format separation and recovery are explicit, but single task and no causal intervention/holdout visible"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: format separation and recovery are explicit, but single task and no causal intervention/holdout visible"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 2,
+          "evidence": [
+            "abstract-only: format separation and recovery are explicit, but single task and no causal intervention/holdout visible"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: format separation and recovery are explicit, but single task and no causal intervention/holdout visible"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: format separation and recovery are explicit, but single task and no causal intervention/holdout visible"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "format separation and recovery are explicit, but single task and no causal intervention/holdout visible"
+    },
+    {
+      "id": "2XDUbuZOTH",
+      "title": "Kronecker Delta Rule for Long Context Linear Attention",
+      "domain": "LLM research",
+      "claim": "Kronecker Delta Rule for Long Context Linear Attention",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=2XDUbuZOTH",
+        "paper_id": "2XDUbuZOTH",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "We propose KronLSTM, a linear-attention architecture based on the Kronecker Delta Rule, a novel update rule for associative matrix memories. KronLSTM extends the xLSTM family with a memory-revision mechanism that corrects targeted associations while modifying the memory only along a single direction in matrix space. This minimally invasive memory revision reduces interference with previously stored information compared with delta-rule updates, making it particularly well suited for long-context language modeling. The resulting memory dynamics can be mathematically described as a Markov chain that converges to a steady-state distribution, while the expected norm of the memory matrix remains uniformly bounded throughout the entire input sequence. \nHence, the Kronecker Delta Rule yields stable memory dynamics without requiring additional normalization and stabilization mechanisms for the memory state.\nExperiments show that KronLSTM is competitive with, and often outperforms, existing linear-attention architectures, including models of the (Gated) DeltaNet family, with particularly strong performance on long context benchmarks. These results establish the Kronecker Delta Rule as an effective and analytically tractable foundation for stable associative memory in recurrent linear-attention architectures.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 1,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: mathematical memory revision mechanism and long-context comparisons are explicit"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: mathematical memory revision mechanism and long-context comparisons are explicit"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: mathematical memory revision mechanism and long-context comparisons are explicit"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: mathematical memory revision mechanism and long-context comparisons are explicit"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: mathematical memory revision mechanism and long-context comparisons are explicit"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: mathematical memory revision mechanism and long-context comparisons are explicit"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "mathematical memory revision mechanism and long-context comparisons are explicit"
+    },
+    {
+      "id": "zxN7uhwRY0",
+      "title": "RepRSI: Can Internal Learning Progress Guide Recursive Self-Improvement?",
+      "domain": "LLM research",
+      "claim": "RepRSI: Can Internal Learning Progress Guide Recursive Self-Improvement?",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=zxN7uhwRY0",
+        "paper_id": "zxN7uhwRY0",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Recursive self-improvement relies on generated training experiences that support further learning. Immediate task accuracy can overlook internal \\rev{changes associated with later capability acquisition}. We study \\emph{semantic cohesion}: agreement between hidden representations of equivalent intermediate computations across contexts, relative to representations of different computations. In a controlled compositional task, semantic patching links these representations to reusable computation, and curriculum interventions show that cross-context exposure shapes cohesion and subsequent learning. \\rev{On held-out runs, adding cohesion progress to a regression using behavioral features reduces mean absolute error against measured post-continuation accuracy from 19.3 to 10.1 percentage points.} \nWe introduce \\textbf{\\textsc{RepRSI}}, a \\textbf{Rep}resentation-guided \\textbf{R}ecursive\n\\textbf{S}elf-\\textbf{I}mprovement framework that leverages curriculum-induced semantic\ncohesion progress to reward a curriculum-generating teacher and\nselect student branches for continuation, while training the\nstudent with verifiable task rewards.\nAt matched total training compute, it improves pass@32 over a teacher rewarded by target-performance gains by \\textit{13.8, 3.1, and 5.7} percentage points on Manufactoria--HAS, MATH, and HARP, respectively. Its curricula also improve fresh students, and the recursive system reaches the comparison method's final greedy performance using \\textit{65--75\\% of the common full budget}. Cohesion progress thus provides useful feedback for recursive self-improvement beyond immediate task accuracy.\nThe code is available at https://anonymous.4open.science/r/RERSI-BB36/",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: cohesion intervention and held-out runs are described, though external validity is limited"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: cohesion intervention and held-out runs are described, though external validity is limited"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: cohesion intervention and held-out runs are described, though external validity is limited"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: cohesion intervention and held-out runs are described, though external validity is limited"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: cohesion intervention and held-out runs are described, though external validity is limited"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: cohesion intervention and held-out runs are described, though external validity is limited"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "cohesion intervention and held-out runs are described, though external validity is limited"
+    },
+    {
+      "id": "SmGx4xzBpU",
+      "title": "Test-Time Scaling via Error Localization",
+      "domain": "LLM research",
+      "claim": "Test-Time Scaling via Error Localization",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=SmGx4xzBpU",
+        "paper_id": "SmGx4xzBpU",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Scaling inference-time computation has emerged as a reliable method to improve the performance of large language models on complex reasoning and programming tasks. However, standard approaches such as independent sampling and sequential multi-turn refinement operate without token-level credit assignment, resulting in computational inefficiency, since valid reasoning prefixes are frequently discarded. In this work, we introduce Test-Time Scaling via Error Localization (TTEL), an inference-time algorithm that utilizes fixed or environment feedback to perform token-level error localization. By comparing conditional probabilities under informed feedback against a non-diagnostic baseline, TTEL isolates the step at which an error occurred. The algorithm then truncates the trajectory and branches a new generation, maximally reusing the valid prefix. Extensive evaluations demonstrate that TTEL establishes strictly dominating Pareto frontiers across sequential reasoning domains, measured by pass-at-k vs. generated-token cost. With Qwen3-8B on LiveCodeBench, TTEL attains a pass@64 of 71.0% while generating approximately half as many tokens as independent sampling (360.4k vs. 735.0k). Generalizing to math benchmarks AIME-2025 and HMMT-2025, TTEL cleanly outperforms competing test-time baselines across both Qwen3-8B and Qwen3-4B-Thinking-2507.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: error localization has a direct intervention and multiple tasks/models"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: error localization has a direct intervention and multiple tasks/models"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: error localization has a direct intervention and multiple tasks/models"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: error localization has a direct intervention and multiple tasks/models"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: error localization has a direct intervention and multiple tasks/models"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: error localization has a direct intervention and multiple tasks/models"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "error localization has a direct intervention and multiple tasks/models"
+    },
+    {
+      "id": "UdK5PffTBI",
+      "title": "Sparse RL Relaxation for LLM Reasoning",
+      "domain": "LLM research",
+      "claim": "Sparse RL Relaxation for LLM Reasoning",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=UdK5PffTBI",
+        "paper_id": "UdK5PffTBI",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Recent work has explored continuous representations in place of discrete tokens during Chain-of-Thought (CoT) reasoning, often referred to as soft CoT. This is motivated by the idea that a mixture of token embeddings can represent a superposition of multiple reasoning possibilities within a single step. However, it remains challenging to train large language models to realize this potential.\nExisting work has explored reinforcement learning (RL)-style training for soft CoT. However, these approaches treat soft tokens as actions in a Markov decision process rather than as differentiable intermediate computation steps. Thus, they do not propagate gradients across the soft tokens and miss out on the signal of how the choice of one soft token affects the next. In this paper, we propose a sparse relaxation method for RL (called SpaRLax), which leverages the differentiability of soft-CoT reasoning over time steps and makes training more stable and effective. We adopt an entmax sparsity method that adaptively determines the degree of softness, which truncates long-tail noise at confident steps while retaining multiple plausible candidates when uncertain. Across nine reasoning benchmarks, our method achieves the highest average performance compared with baseline methods. Further analyses validate the effective use of\nsoft-token superposition in our approach, and also demonstrate the contribution of adaptive sparsity in our approach.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 1,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: adaptive sparsity mechanism and nine benchmarks are stated"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: adaptive sparsity mechanism and nine benchmarks are stated"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: adaptive sparsity mechanism and nine benchmarks are stated"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: adaptive sparsity mechanism and nine benchmarks are stated"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: adaptive sparsity mechanism and nine benchmarks are stated"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: adaptive sparsity mechanism and nine benchmarks are stated"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "adaptive sparsity mechanism and nine benchmarks are stated"
+    },
+    {
+      "id": "yl1XFtnTn4",
+      "title": "Auditing Harness Evolution: Selected Gains, Persistent Edits, and Runtime Behavior",
+      "domain": "LLM research",
+      "claim": "Auditing Harness Evolution: Selected Gains, Persistent Edits, and Runtime Behavior",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=yl1XFtnTn4",
+        "paper_id": "yl1XFtnTn4",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Language-model agents increasingly pursue recursive self-improvement (RSI) without weight updates by iteratively editing external harnesses, such as prompts, few-shot examples and runtime hooks, against validation tasks. Yet higher held-out scores alone leave two basic questions open: whether the gain genuinely comes from accumulating multiple edits rather than selecting a single edit from the same candidate stream, and whether an accepted rule actually governs runtime behavior rather than acting through wrapper side effects. We present the RSI Information Ledger, an audit protocol that jointly tracks selection credit, edit composition and runtime execution. Across isolated splits and hash-committed harness states, the ledger logs the validation feedback exposed during search, compares multi-step lineages against budget-matched single-edit selection and subset ablations, and tests accepted code edits under nested runtime controls that disable a rule while keeping its wrapper intact. Auditing 4B coding and 27B multi-turn telecom agents shows that retained gains need not reflect multi-step composition, and persisted rules need not drive runtime behavior. Although evolved 4B coding harnesses retain held-out gains over baseline, multi-step lineages show no resolved advantage over single-edit selection in budget-matched 4B comparisons, untouched external holdouts, or eight seeded 27B telecom searches, and surviving edits in the six-lineage coding audit show no detectable positive interaction. In 27B telecom, nested controls further show that an accepted guard never fires during natural rollouts; the observed prompt and tool-call shifts come instead from how its wrapper rewrites message history.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 2,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: audit includes isolated splits, budget-matched controls and nested runtime interventions"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: audit includes isolated splits, budget-matched controls and nested runtime interventions"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: audit includes isolated splits, budget-matched controls and nested runtime interventions"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: audit includes isolated splits, budget-matched controls and nested runtime interventions"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: audit includes isolated splits, budget-matched controls and nested runtime interventions"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: audit includes isolated splits, budget-matched controls and nested runtime interventions"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "audit includes isolated splits, budget-matched controls and nested runtime interventions"
+    },
+    {
+      "id": "002z9w7Cev",
+      "title": "Task-Oriented Memory Compilation: Executable State Representations for Long-Context Language Models",
+      "domain": "LLM research",
+      "claim": "Task-Oriented Memory Compilation: Executable State Representations for Long-Context Language Models",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=002z9w7Cev",
+        "paper_id": "002z9w7Cev",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Answering questions over long interaction histories often requires tracking updated facts, following relations, and aggregating scattered evidence. Retrieval and compression methods supply selected text, which can leave these operations to the answering model, and typically rely on auxiliary neural models to produce it. We propose Task-Oriented Memory Compilation (TOMC), which instead performs these operations while building memory. TOMC computes state, relation, or count records from the history and packs them with selected source text under a fixed token budget. It is training-free, runs on CPU, and supplies plain text to black-box LLM APIs. On the BEAM long-term memory benchmark, with 100K–1M-token histories and three strong LLMs as API readers (GPT-5.1, Rednote preview, and DeepSeek 4.1 Flash), TOMC achieves higher overall mean scores than six retrieval, memory, and compression baselines. It also uses 32.4–36.6% fewer input tokens than the strongest baseline, LIGHT, and 11–17× less construction time than per-call neural compressors. At 500K and 1M tokens, TOMC scores higher in all 36 reader–baseline–length comparisons; its largest gains over BEAM-RAG and LIGHT are in temporal reasoning, which ablation links to the records. These results suggest that executing task operations during memory construction complements retrieval and offers an alternative to token compression.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: records are tied to ablation and three readers with multiple baselines"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: records are tied to ablation and three readers with multiple baselines"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: records are tied to ablation and three readers with multiple baselines"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: records are tied to ablation and three readers with multiple baselines"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: records are tied to ablation and three readers with multiple baselines"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: records are tied to ablation and three readers with multiple baselines"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "records are tied to ablation and three readers with multiple baselines"
+    },
+    {
+      "id": "UeqjOP0eqf",
+      "title": "Tracing Arrow-of-Time: Diagnosing and Addressing Temporal Information Loss in Video-LLMs",
+      "domain": "LLM research",
+      "claim": "Tracing Arrow-of-Time: Diagnosing and Addressing Temporal Information Loss in Video-LLMs",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=UeqjOP0eqf",
+        "paper_id": "UeqjOP0eqf",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "The Arrow-of-Time (AoT) task requires distinguishing forward from backward video playback by recognizing temporally irreversible events. Prior work has revealed a substantial gap between humans and Video-LLMs on AoT in end-to-end evaluations. \nHere, we use AoT as a diagnostic lens to localize where this gap arises: do visual backbones fail to encode temporal information, or is such information lost when transferred to the LLM?\nWe combine vision-encoder probing with downstream video question answering (VQA) to trace temporal information across the encoder, projector, and LLM. We find that video-centric encoders with explicit temporal modeling encode substantially stronger temporal signals than the evaluated frame-centric encoders. However, encoding alone is insufficient: projector design and token compression can disrupt temporal information before it reaches the LLM.\nMoreover, layer-wise analysis reveals the distinction between probe-level recoverability and LLM-level usability, underscoring the complementary roles of probing and VQA.\nGuided by these findings, we combine a temporally aware video encoder with a time-preserving projector and achieve 98.1\\% accuracy on AoT$_{PPB}$, surpassing human performance. Finally, we show that AoT supervision improves temporal reasoning across both short- and long-video benchmarks. Our results position AoT as both a diagnostic lens and an effective supervision for improving broader temporal reasoning in Video-LLMs.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: encoder/projector/LLM localization and intervention-like supervision are explicit"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: encoder/projector/LLM localization and intervention-like supervision are explicit"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: encoder/projector/LLM localization and intervention-like supervision are explicit"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: encoder/projector/LLM localization and intervention-like supervision are explicit"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: encoder/projector/LLM localization and intervention-like supervision are explicit"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: encoder/projector/LLM localization and intervention-like supervision are explicit"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "encoder/projector/LLM localization and intervention-like supervision are explicit"
+    },
+    {
+      "id": "zvlokcL4Sk",
+      "title": "HAPRL: Human-Anchored Process Reinforcement Learning for Visual Search Agent",
+      "domain": "LLM research",
+      "claim": "HAPRL: Human-Anchored Process Reinforcement Learning for Visual Search Agent",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=zvlokcL4Sk",
+        "paper_id": "zvlokcL4Sk",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Multi-turn visual search agents answer questions about high-resolution images by iteratively deciding where to look. Reinforcement learning for these agents rewards only the final answer, leaving the search process unsupervised. Consequently, faulty routes in which the reasoning process is erroneous yet the final result is correct arise frequently, which in turn leads to ineffective training, i.e., scaling along the wrong paths. In this paper, we introduce HaPRL, the first framework to reinforce the search process with human search behavior. We first build an annotation platform and collect 1K+ human-annotated data with fine-grained behavioral signals. During training, a carefully designed judge scores each rollout with task-adaptive weights, anchored on the distilled trace of how a human annotator actually searched the same image. Extensive experiments show that HaPRL consistently outperforms outcome-based RL, and early-stage process supervision yields 6.7× more improvement in subsequent outcome-based scaling. Our results also demonstrate the importance of aligning model behavior with human process annotation signals, which offer new insight into the training of foundation models.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 1,
+          "insight": 2,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: human process supervision is explicit but abstract leaves controls and external holdout unclear"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: human process supervision is explicit but abstract leaves controls and external holdout unclear"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: human process supervision is explicit but abstract leaves controls and external holdout unclear"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: human process supervision is explicit but abstract leaves controls and external holdout unclear"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: human process supervision is explicit but abstract leaves controls and external holdout unclear"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: human process supervision is explicit but abstract leaves controls and external holdout unclear"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "human process supervision is explicit but abstract leaves controls and external holdout unclear"
+    },
+    {
+      "id": "A45WQo73BD",
+      "title": "Doing More with Less Tokens: Hierarchical Reinforcement Learning for Efficient Coding Agents",
+      "domain": "LLM research",
+      "claim": "Doing More with Less Tokens: Hierarchical Reinforcement Learning for Efficient Coding Agents",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=A45WQo73BD",
+        "paper_id": "A45WQo73BD",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Recently, coding agents have emerged as a dominant paradigm for real-world software engineering (SWE) scenarios, which solve complex tasks through multi-turn interactions with development environments. However, frequent interactions with environments would inevitably introduce substantial token overhead, leading to high usage costs and latency. Although recent studies have explored reducing token usage by context manipulation and interaction limits at inference time, these approaches focus on improving token efficiency while overlooking the risk of discarding task-relevant information, thus struggling to balance the trade-off between resolution rate and token efficiency. In this paper, we study a more general paradigm without suffering from the limitation, \\textit{i.e.}, training token-efficient coding agents with promising resolution performance, which is a highly-practical yet less-explored problem. To this end, we reveal two core observations in SWE scenarios: i) \\textit{Efficiency Variation}: successful resolution could be achieved with fewer tokens; ii) \\textit{Entropy Correlation}: unproductive behaviors are associated with turn-level entropy. Motivated by observations, we propose a novel reinforcement learning framework, dubbed HERO. Specifically, HERO prioritizes task resolution over token efficiency during policy optimization and encourages efficient reasoning patterns at both trajectory and turn levels. Extensive experiments on SWE-bench Verified and SWE-bench Multilingual demonstrate that HERO achieves a favorable trade-off between resolution rate and token efficiency compared with state-of-the-art coding agents and reinforcement learning methods.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 1,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: two SWE task families and efficiency/resolution tradeoff are explicit"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: two SWE task families and efficiency/resolution tradeoff are explicit"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: two SWE task families and efficiency/resolution tradeoff are explicit"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: two SWE task families and efficiency/resolution tradeoff are explicit"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: two SWE task families and efficiency/resolution tradeoff are explicit"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: two SWE task families and efficiency/resolution tradeoff are explicit"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "two SWE task families and efficiency/resolution tradeoff are explicit"
+    },
+    {
+      "id": "QEI9S25Ec2",
+      "title": "Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals",
+      "domain": "LLM research",
+      "claim": "Scaling to Tens of Thousands of Test-Time Iterations with Loop-Native Attention Residuals",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=QEI9S25Ec2",
+        "paper_id": "QEI9S25Ec2",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "In this paper, we argue that looped Transformers need their own residual connections to prevent performance degradation as the number of iterations grows. We observe that increasing loop iterations can reduce reasoning accuracy: noisy state updates overwrite correct intermediate deductions and even undo completed solutions. Under the standard carry-last rule, each new output replaces the recurrent state, leaving subsequent iterations to recover lost information from an already degraded representation. We introduce InfiLoop, a loop-native residual connection that learns which past computations to retain and how much to accept from each new update. InfiLoop combines content-based weighting with learned temporal decay to maintain a running summary of recurrent states. An exact streaming recurrence keeps its persistent aggregation memory constant as the loop count grows. The resulting adaptive update suppresses unreliable proposals and preserves useful intermediate states. Across extensive reasoning tasks, a 7M-parameter InfiLoop model outperforms existing recursive architectures, reaching 97.9\\% exact accuracy on Sudoku-Extreme, and 13.6\\% pass@2 on ARC-AGI-2. It is worth noting that on Sudoku-Extreme, InfiLoop scales test-time looping beyond 20,000 effective steps, effectively translating greater computational depth into higher reasoning capacity.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 1,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: loop residual mechanism and two hard reasoning tasks are named"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: loop residual mechanism and two hard reasoning tasks are named"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: loop residual mechanism and two hard reasoning tasks are named"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: loop residual mechanism and two hard reasoning tasks are named"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: loop residual mechanism and two hard reasoning tasks are named"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: loop residual mechanism and two hard reasoning tasks are named"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "loop residual mechanism and two hard reasoning tasks are named"
+    },
+    {
+      "id": "zqc9KEjVtT",
+      "title": "Where Should LLM Agents Adapt at Test Time? In Context, in Weights, or Both",
+      "domain": "LLM research",
+      "claim": "Where Should LLM Agents Adapt at Test Time? In Context, in Weights, or Both",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=zqc9KEjVtT",
+        "paper_id": "zqc9KEjVtT",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "LLM agents operating repeatedly in the same environment, such as a code repository, a database, or an application suite, encounter tasks that share latent structure. Experience can reveal this structure, allowing agents to reuse environment knowledge and learn from environmental feedback. Agents can adapt at test-time through two channels: retaining experience in context and updating their weights. These channels are usually studied separately, leaving unclear what each contributes and when they complement each other. We compare in-context learning (ICL), reinforcement learning with verifiable rewards using GRPO, and self-distillation using SDPO, alone and in combination, through a shared online protocol and modular evaluation framework. Agents encounter matched task streams, are evaluated on each task before adapting to it, and learn only from their own attempts and environment feedback. We evaluate 14 adaptation mechanisms and a stateless baseline with Qwen3.5-9B on 109 tasks from four environments drawn from SWE-bench Verified, AppWorld, ScienceWorld, and BIRD-Critic-SQLite, using five task orders per environment. ICL provides the largest standalone gain: its best policy raises mean success across environments from 28.8% to 49.4%. Adding GRPO to this policy achieves the highest mean success, 51.6%. GRPO improves the overall mean under every ICL policy, whereas SDPO has mixed effects. Trace analyses show fewer lookups and shorter attempts under ICL, consistent with reusing knowledge of this shared structure. However, ICL can also skip task-specific inspection and verification. In our detailed hybrid comparison, GRPO preserves reduced environment lookups while increasing task-specific checks, most visibly through the recovery of database querying along the stream. These observations suggest that reward optimization can refine how an agent applies retained experience, preserving efficient reuse while recovering opportunities for feedback on each new task.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 2,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 2,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: matched task streams, pre-adaptation evaluation and four environments are strong abstract evidence"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: matched task streams, pre-adaptation evaluation and four environments are strong abstract evidence"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: matched task streams, pre-adaptation evaluation and four environments are strong abstract evidence"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: matched task streams, pre-adaptation evaluation and four environments are strong abstract evidence"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: matched task streams, pre-adaptation evaluation and four environments are strong abstract evidence"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: matched task streams, pre-adaptation evaluation and four environments are strong abstract evidence"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "matched task streams, pre-adaptation evaluation and four environments are strong abstract evidence"
+    },
+    {
+      "id": "13FlZnpjSN",
+      "title": "Attention-Derived Memory-Use Traces for Agent Memory Refinement",
+      "domain": "LLM research",
+      "claim": "Attention-Derived Memory-Use Traces for Agent Memory Refinement",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=13FlZnpjSN",
+        "paper_id": "13FlZnpjSN",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Self-evolving agent memory is usually updated from task outcomes, execution trajectories, and post-hoc textual reflections.\nThese signals can guide memory writing, but they provide limited evidence about how retrieved memory was actually used in the decisions made during execution.\nWithout such read-side evidence, it is difficult to distinguish among different causes of memory-related errors.\nWe introduce \\emph{execution-time memory utilization} as a complementary signal for persistent memory refinement.\nTo estimate this utilization, we turn to attention as an indicator of memory access.\nBecause raw attention is distributed across layers and heads, remains at the token level, and is not aligned with semantic memory segments or agent decisions, we identify model-specific retrieval heads and aggregate their attention into a segment-by-decision memory-use trace.\nIntervention experiments provide temporal and segment-level evidence that this trace reflects memory utilization.\nWe then apply this signal in Attention-Guided Memory Refinement (AGMR), a simple refinement procedure that compares the utilization expected from reflection with the utilization observed in the trace to propose targeted edits.\nAcross three interactive benchmarks and two models, AGMR improves task performance while generally reducing memory length.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: attention-use intervention and three benchmarks/two models are explicit"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: attention-use intervention and three benchmarks/two models are explicit"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: attention-use intervention and three benchmarks/two models are explicit"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: attention-use intervention and three benchmarks/two models are explicit"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: attention-use intervention and three benchmarks/two models are explicit"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: attention-use intervention and three benchmarks/two models are explicit"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "attention-use intervention and three benchmarks/two models are explicit"
+    },
+    {
+      "id": "bDk97oNoCj",
+      "title": "Unbundling the Vision Encoder in Multimodal LLMs",
+      "domain": "LLM research",
+      "claim": "Unbundling the Vision Encoder in Multimodal LLMs",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=bDk97oNoCj",
+        "paper_id": "bDk97oNoCj",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "How multimodal LLMs should process images remains unsettled. Most rely on a vision encoder optimized separately for its own objective, while recent recipes train the encoder from scratch alongside the language model or remove it entirely. We view the vision encoder as a bundle of three choices that these recipes keep or discard: a visual prior from separate pretraining, dedicated vision-only capacity, and placement of that capacity before the multimodal backbone (pre-fusion) rather than inside it (in-fusion). Because published models also differ in data, backbone, and compute, we test each choice in a controlled study of 1.7B–8B multimodal LLMs trained from scratch on common data, evaluated on downstream visual question answering and language benchmarks at matched lifetime compute. An encoder trained from scratch with the backbone matches encoders pretrained on the same data, so separate pretraining offers little advantage once its compute is counted. What matters instead is dedicated capacity: encoder-free models trail on visual understanding even with the encoder's parameters added to their backbone, most on OCR and chart questions at 1.7B and on vision-centric questions at 8B. Yet that capacity need not precede multimodal fusion, as vision-only modules added in-fusion to early backbone layers perform comparably to a pre-fusion encoder and can lower time to first token. For multimodal LLMs trained from scratch, our findings favor a single training stage with dedicated vision capacity in the early layers of the language backbone.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: controlled matched-compute study isolates encoder choices across scales"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: controlled matched-compute study isolates encoder choices across scales"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: controlled matched-compute study isolates encoder choices across scales"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: controlled matched-compute study isolates encoder choices across scales"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: controlled matched-compute study isolates encoder choices across scales"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: controlled matched-compute study isolates encoder choices across scales"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "controlled matched-compute study isolates encoder choices across scales"
+    },
+    {
+      "id": "mztlVxoA85",
+      "title": "Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models",
+      "domain": "LLM research",
+      "claim": "Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=mztlVxoA85",
+        "paper_id": "mztlVxoA85",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Vision foundation models (VFMs) provide transferable visual representations, but their inference cost limits deployment in many settings. Fine-tuning specializes a VFM without shrinking it; distillation shrinks it, but through expensive teacher-guided training. Structured pruning offers a more direct route by extracting a compact subnetwork from the VFM. However, as compression gets aggressive, existing methods fail because they treat subnetwork selection and recovery as separate axes. Across layers, capacity must follow task sensitivity rather than spread uniformly. Within a layer, a removal cannot be judged by importance alone; its impact also depends on how well the lost contribution can be recovered from what remains. Selection and recovery must therefore be decided jointly. We introduce Carve VFM, which resolves this interdependence. Given a VFM, a calibration set, and a parameter budget, it (i) searches for task-specific capacity allocations across layers; (ii) guides the search via an adaptive recovery-aware fitness criterion and (iii) reconstructs removed behavior through iterative closed-form low-rank corrections merged into the surviving weights. The result is a dense task model produced in minutes on a single GPU, without training. Across twelve benchmarks and four models from DINOv3 and MetaCLIP-2, Carve VFM ranks first among all evaluated structured-pruning methods at every budget, averaging +9.2%; crucially, this margin widens from +3.0% at 35% parameter removal to +16.3% at 70%. Further fine-tuning surpasses the strongest evaluated edge model 88.1% vs. 83.4%, and carved models cut compute and memory while delivering 1.3-2.0x higher GPU throughput than the uncompressed one. These results show that the compact model you need is inside the VFM; it only has to be carved out.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 2,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 2,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: joint selection/recovery mechanism and broad benchmark/model coverage are explicit"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: joint selection/recovery mechanism and broad benchmark/model coverage are explicit"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: joint selection/recovery mechanism and broad benchmark/model coverage are explicit"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: joint selection/recovery mechanism and broad benchmark/model coverage are explicit"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: joint selection/recovery mechanism and broad benchmark/model coverage are explicit"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: joint selection/recovery mechanism and broad benchmark/model coverage are explicit"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "joint selection/recovery mechanism and broad benchmark/model coverage are explicit"
+    },
+    {
+      "id": "01xQfhQPAk",
+      "title": "Can LLMs Learn to Reason Robustly under Noisy Labels?",
+      "domain": "LLM research",
+      "claim": "Can LLMs Learn to Reason Robustly under Noisy Labels?",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=01xQfhQPAk",
+        "paper_id": "01xQfhQPAk",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Reinforcement Learning with Verifiable Rewards (RLVR) effectively trains reasoning models that rely on abundant perfect supervision, but its vulnerability to unavoidable noisy labels remains underexplored. Through empirical validation, we find that the vanilla RLVR method demonstrates degraded performance for two reasons: (i) data waste: when the LLM itself cannot roll out the noisy label, many data points are overlooked in training; (ii) policy misguidance: if the wrong label is rolled out, the policy will be guided toward the wrong direction, hurting model training. Fortunately, by inspecting the training dynamics, we identify an Early Correctness Coherence phenomenon: in the early stage of training, the probability of correct answers rises similarly for clean and noisy samples. Inspired by this, we develop a novel Online Label Refinement (OLR) algorithm that performs self-consistent label correction when a sample's predicted labels are historically stable and increasingly confident. Evaluated on six in-distribution (ID) math benchmarks and three out-of-distribution (OOD) tasks under 0.1–0.9 noise ratios, OLR achieves average gains of 3.6% (ID) / 3.3% (OOD) under inactive noise and 3.9% (ID) / 4.6% (OOD) under active noise.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 2,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: early-correctness intervention and six ID plus three OOD tasks are stated"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: early-correctness intervention and six ID plus three OOD tasks are stated"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: early-correctness intervention and six ID plus three OOD tasks are stated"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: early-correctness intervention and six ID plus three OOD tasks are stated"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: early-correctness intervention and six ID plus three OOD tasks are stated"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: early-correctness intervention and six ID plus three OOD tasks are stated"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "early-correctness intervention and six ID plus three OOD tasks are stated"
+    },
+    {
+      "id": "0XYSiwbjue",
+      "title": "GHGPO: Finite-Budget Graph-Hit Credit Assignment for Multi-turn Agentic Tasks",
+      "domain": "LLM research",
+      "claim": "GHGPO: Finite-Budget Graph-Hit Credit Assignment for Multi-turn Agentic Tasks",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=0XYSiwbjue",
+        "paper_id": "0XYSiwbjue",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Fine-grained credit assignment is critical for reinforcement learning in\nmulti-turn agents, yet critic-free group-based methods typically provide\nonly coarse trajectory-level supervision.\nRecent graph-based approaches improve process credit by using structural\ndistance to success states, but \nstructural efficiency alone does not fully characterize the downstream success probability under the current policy and the finite interaction budget.\nWe propose **Graph-Hit Group Policy Optimization (GHGPO)**, which\nretains both the state-transition topology and the empirical frequencies of\nrepeated transitions in grouped rollouts to construct an empirical probabilistic\nstate-transition graph reflecting policy-dependent transition behaviors.\nBased on this graph, \nGHGPO estimates a finite-budget graph-hit probability to characterize policy-dependent success probability within the available interaction budget,\nand uses it for fine-grained process credit assignment.\nAcross ALFWorld, WebShop, and Sokoban, GHGPO consistently improves aggregate\nperformance over strong reinforcement learning baselines across different\nmodel scales.\nAblation studies further validate the importance of finite-budget estimation\nand the complementarity between policy-dependent success probability and structural\nefficiency, while GHGPO requires no additional environment interactions and\nintroduces less than 0.2% additional per-iteration computation.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 1,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: finite-budget graph-hit mechanism, three agent tasks and ablations named"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: finite-budget graph-hit mechanism, three agent tasks and ablations named"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: finite-budget graph-hit mechanism, three agent tasks and ablations named"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: finite-budget graph-hit mechanism, three agent tasks and ablations named"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: finite-budget graph-hit mechanism, three agent tasks and ablations named"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: finite-budget graph-hit mechanism, three agent tasks and ablations named"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "finite-budget graph-hit mechanism, three agent tasks and ablations named"
+    },
+    {
+      "id": "1BGsVqZmAl",
+      "title": "AbridgeKV: Compressing Long Reasoning into the KV Cache of Learned Pause Tokens",
+      "domain": "LLM research",
+      "claim": "AbridgeKV: Compressing Long Reasoning into the KV Cache of Learned Pause Tokens",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=1BGsVqZmAl",
+        "paper_id": "1BGsVqZmAl",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Long chain-of-thought decoding is memory-bound: the KV cache of the generated tokens grows linearly with the test-time\ncompute being spent. Evicting cache entries does not fix this, because a model never trained on a cache with entries removed\ngenerates longer, often up to the length limit. We instead train the model to compress its own output. \\method{} writes each\ncompleted block of generated text into the KV entries of a few learned pause tokens and frees the block's cache, trained end to\nend with the next-token loss. Three novel choices make this work: the summary rows take positions inside the block they\nreplace, the row budget is spread across layers by each layer's measured value, and the blocks are large (512 tokens). On 446 competition problems with 32K-token generations,\nkeeping a quarter of the generated cache matches an identically trained full-KV model in accuracy and output length; the\nstrongest published evictor at a matched budget writes far longer, and the closest trained compressor, retrained on the same\ndata, loses 10 points. Served in vLLM, the cache is $3.5\\times$ smaller per sequence and a saturated H100 finishes a problem $3.2\\times$\nfaster than with full KV.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 1,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: cache compression mechanism, matched retraining and serving measurements described"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: cache compression mechanism, matched retraining and serving measurements described"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: cache compression mechanism, matched retraining and serving measurements described"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3,
+          "evidence": [
+            "abstract-only: cache compression mechanism, matched retraining and serving measurements described"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: cache compression mechanism, matched retraining and serving measurements described"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: cache compression mechanism, matched retraining and serving measurements described"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "cache compression mechanism, matched retraining and serving measurements described"
+    },
+    {
+      "id": "1gTlmbMVek",
+      "title": "Instruction Retrieval at Inference Time for Small Language Models",
+      "domain": "LLM research",
+      "claim": "Instruction Retrieval at Inference Time for Small Language Models",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=1gTlmbMVek",
+        "paper_id": "1gTlmbMVek",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "The facts a language model stores are tied to its parameter count, so small models that fit on edge devices fail on expert problems, which need specialized knowledge and follow multi-step procedures. Fine-tuning for a specific domain or task writes the knowledge into the parameters but must be repeated for every model and domain, and a retrieved passage leaves the model to find the relevant fact and apply it on its own. We introduce instruction retrieval, which distills a teacher model's expertise into a corpus of instructions tailored so that a small model can follow. For each cluster of a domain's problems, the teacher writes one instruction with the background knowledge the cluster depends on, a procedure for that kind of problem, and the common mistakes made on it. This reusable corpus needs only to be built once per domain and requires no run-time teacher access.\nAt inference, a frozen small model retrieves the instructions nearest its question and follows them, with no fine-tuning. Across medicine, law, and mathematics benchmarks, we demonstrate the corpus improves over zero-shot on every task and over few-shot prompting, self-consistency, and other retrieved text on medicine and law. On MedQA the corpus raises mean accuracy by 10.6 points, where retrieved textbook passages raise it by 3.9 and few-shot examples from the same teacher lower it. An error analysis shows that only the background knowledge fixes the questions a small model always gets wrong, and that the procedure and common mistakes fix only the questions where it wavers between options. Our results show that automatically retrieved inference-time procedural guidance and domain knowledge can yield substantial gains for small models.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 1,
+          "insight": 2,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: three domains and several retrieval/prompt baselines are explicit"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: three domains and several retrieval/prompt baselines are explicit"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: three domains and several retrieval/prompt baselines are explicit"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: three domains and several retrieval/prompt baselines are explicit"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: three domains and several retrieval/prompt baselines are explicit"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: three domains and several retrieval/prompt baselines are explicit"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "three domains and several retrieval/prompt baselines are explicit"
+    },
+    {
+      "id": "2NYg6XW9mZ",
+      "title": "SeekJudge: A Practical Reward Framework for Reinforcement Learning in Computer-Use Agents",
+      "domain": "LLM research",
+      "claim": "SeekJudge: A Practical Reward Framework for Reinforcement Learning in Computer-Use Agents",
+      "stage": "idea",
+      "source": {
+        "venue": "ICLR 2027 OpenReview public review snapshot",
+        "openreview_url": "https://openreview.net/forum?id=2NYg6XW9mZ",
+        "paper_id": "2NYg6XW9mZ",
+        "snapshot": "nielsr/iclr-2027-reviews lastModified 2026-12-20T18:23:45Z",
+        "annotation": "abstract-only card; reviewer target joined only after scoring"
+      },
+      "abstract": "Deciding whether a trajectory actually fulfills its instruction determines how we measure computer-use agents on long-horizon graphical-user-interface tasks and how we train them with reinforcement learning (RL). This judgment has long relied on rule-based evaluation. Rule-based evaluation often disagrees with human intention and becomes outdated when an app updates or its online content drifts. Existing model-based judges attempt to address these problems, but their judging accuracy remains limited. We propose the \\textbf{SeekJudge} framework, whose four agents, a Condense, a Ground, a Seek and an Analyze agent, reach a verdict through a Seek--Analyze loop over the trajectory. To train a specialized model on densely labeled trajectories, we propose a seed-driven distillation pipeline that expands a few human-labeled seed trajectories into $10$K such trajectories. To evaluate step-level judgments, we build CUAStepBench, a human-annotated benchmark that pairs trajectory verdicts with dense step labels. Beyond accuracy, SeekJudge costs far less than a closed-source large model. We further propose rollout overlap, a reward-server design that reduces the overhead of a reward model in RL training. To our knowledge, SeekJudge is the first model-based reward to match or surpass native rule-based reward in online RL, measured by downstream success rate on held-out RL test goals. In offline judging, SeekJudge-9B also exceeds rule-based evaluation by $9.5$ F1 on AgentRewardBench.",
+      "closest_prior": [
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        },
+        {
+          "citation": "abstract-mentioned prior work",
+          "delta": "exact prior map not constructed in abstract-only screen",
+          "evidence": "abstract-only"
+        }
+      ],
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 1,
+          "new_paradigm": 2,
+          "insight": 1,
+          "new_scenario": 1,
+          "new_algorithm": 2,
+          "field_impact": 3,
+          "pioneer_bonus": 0,
+          "penalties": {
+            "textbook_assembly_exercise": 0,
+            "artificial_closed_assumption_tautology": 0,
+            "zero_gain_overcomplexity": 0
+          }
+        },
+        "pioneer_bonus": 0,
+        "penalties": {
+          "textbook_assembly_exercise": 0,
+          "artificial_closed_assumption_tautology": 0,
+          "zero_gain_overcomplexity": 0
+        }
+      },
+      "dimensions": {
+        "mechanism": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: dense labeled benchmark, held-out RL goals and cost comparison are described"
+          ]
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: dense labeled benchmark, held-out RL goals and cost comparison are described"
+          ]
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 5,
+          "evidence": [
+            "abstract-only: dense labeled benchmark, held-out RL goals and cost comparison are described"
+          ]
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: dense labeled benchmark, held-out RL goals and cost comparison are described"
+          ]
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: dense labeled benchmark, held-out RL goals and cost comparison are described"
+          ]
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4,
+          "evidence": [
+            "abstract-only: dense labeled benchmark, held-out RL goals and cost comparison are described"
+          ]
+        }
+      },
+      "gates": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "partial",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 2,
+        "task_families": 2,
+        "independent_dimensions": 3,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "annotation_note": "dense labeled benchmark, held-out RL goals and cost comparison are described"
+    }
+  ]
+}

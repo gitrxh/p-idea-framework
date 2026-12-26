@@ -25,3 +25,12 @@ P-Idea is an independent implementation. It does not copy source code from the p
 - A score is not a publication decision, a funding recommendation, or a person assessment.
 - Agreement between model reviewers is not ground truth.
 - `P(Accept)` must come from a separate P-Accept run on a complete paper and a compliant peer pool.
+
+## ICLR 2026/2027 public-review validation
+
+- [PRISM paper data, ICLR 2026 subset](https://huggingface.co/datasets/anoyresearcher/prism_paper_data) — public paper metadata, reviewer aggregates and decisions used as held-out references. The P-Idea scorer used only abstract-side fields.
+- [ICLR 2026 review-process retrospective](https://blog.iclr.cc/2026/03/31/a-retrospective-on-the-iclr-2026-review-process/) — official confirmation that the ICLR 2026 selection process concluded.
+- [ICLR OpenReview reviews 2020–2026](https://github.com/qhjqhj00/iclr-openreview-reviews) — public OpenReview mirror. Its ICLR 2026 data was fetched during the decision phase, so it is not used as the final-label source in this validation.
+- [nielsr/iclr-2027-reviews](https://huggingface.co/datasets/nielsr/iclr-2027-reviews) — public ICLR 2027 submission, review and note snapshot. Final decision labels were parsed from public `decision` notes, not from the stale `submissions.status` field.
+- [ICLR 2027 Call for Papers and dates](https://iclr.cc/Conferences/2027/CallForPapers) — official review-release and final-decision dates.
+- [Paper Copilot OpenReview archive](https://github.com/papercopilot/openreview) — public annual and daily OpenReview snapshots used in the source audit for ICLR 2026/2027.
