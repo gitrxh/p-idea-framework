@@ -77,6 +77,21 @@ ICLR 2027 的相关性弱于 ICLR 2026。这个差异不能归因于单一机制
 4. ICLR 2027 的 final decision notes 可用于外部核对，但不参与评分。submission workflow status 不能代替 decision note。
 5. 本轮没有修改 P-Idea 权重和状态规则。小规模、分层、单标注者样本不足以支持协议变更。
 
+## Bootstrap 不确定性诊断
+
+使用固定 seed `20261226`，在每个年份内部对 20 条已完成盲评分的记录进行 2000 次有放回重采样。区间是百分位 bootstrap 95% 区间，属于外部诊断，不参与评分和状态计算。
+
+| 年份 | 指标 | 点估计 | 95% 区间 | 有效重采样数 |
+|---|---|---:|---:|---:|
+| ICLR 2026 | IdeaScore Spearman | 0.635 | 0.208–0.858 | 2000 |
+| ICLR 2026 | InnovationIndex Spearman | 0.312 | -0.189–0.699 | 2000 |
+| ICLR 2026 | decision AUC | 0.727 | 0.480–0.927 | 2000 |
+| ICLR 2027 | IdeaScore Spearman | 0.345 | -0.150–0.714 | 2000 |
+| ICLR 2027 | InnovationIndex Spearman | 0.363 | -0.101–0.730 | 2000 |
+| ICLR 2027 | decision AUC | 0.736 | 0.447–0.976 | 1999 |
+
+区间较宽，说明当前样本只能支持方向性诊断。`decision AUC` 只描述本轮分层样本中的排序表现，不是 `P(Accept)`，也不应转译为论文接收概率。机器可读结果保存在 [`ICLR_2026_2027_BOOTSTRAP_DIAGNOSTICS.json`](ICLR_2026_2027_BOOTSTRAP_DIAGNOSTICS.json)。
+
 ## 已知限制
 
 - 两个年份都使用公开镜像或数据集子集，不是全会议随机留出。
@@ -105,6 +120,11 @@ ICLR 2027 的相关性弱于 ICLR 2026。这个差异不能归因于单一机制
   --cli p_idea.py `
   --results experiments\iclr2027_abstract_only_results.json `
   --metrics experiments\iclr2027_validation_metrics.json
+
+& 'D:\Anaconda\python.exe' experiments\bootstrap_validation_metrics.py `
+  --metrics experiments\prism_iclr2026_validation_metrics.json experiments\iclr2027_validation_metrics.json `
+  --replicates 2000 --seed 20261226 `
+  --output outputs\ICLR_2026_2027_BOOTSTRAP_DIAGNOSTICS.json
 ```
 
 ICLR 2024 和 ICLR 2025 的原始摘要盲评仍保留在 [`outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md`](ICLR_PUBLIC_REVIEW_VALIDATION.md)。

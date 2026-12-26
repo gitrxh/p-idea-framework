@@ -50,3 +50,12 @@ gate-enum diagnostics. Invalid input remains visible in the scored output so a
 reviewer can repair the card without silently converting missing evidence to a
 zero score. The validation layer does not change weights, thresholds, or status
 classification.
+
+## 2026-12-26 — Bootstrap uncertainty for external diagnostics
+
+Added `experiments/bootstrap_validation_metrics.py`, a dependency-free,
+fixed-seed bootstrap report for the post-score ICLR validation artifacts. It
+reports percentile 95% intervals for IdeaScore and InnovationIndex Spearman
+correlations and for the descriptive decision AUC when both labels are present.
+The intervals quantify uncertainty in the small purposive samples and do not
+alter card scores, status thresholds, or the meaning of IdeaScore.

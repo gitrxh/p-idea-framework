@@ -1,0 +1,74 @@
+{
+  "protocol": "post-score bootstrap diagnostic",
+  "seed": 20261226,
+  "resampling": "rows with replacement within each year/source",
+  "metrics_are_not_p_accept": true,
+  "files": [
+    {
+      "path": "experiments\\prism_iclr2026_validation_metrics.json",
+      "n": 20,
+      "metrics": {
+        "IdeaScore_spearman": {
+          "estimate": 0.634897,
+          "ci95_percentile": [
+            0.208028,
+            0.858299
+          ],
+          "valid_replicates": 2000,
+          "replicates": 2000
+        },
+        "InnovationIndex_spearman": {
+          "estimate": 0.311862,
+          "ci95_percentile": [
+            -0.188748,
+            0.699336
+          ],
+          "valid_replicates": 2000,
+          "replicates": 2000
+        },
+        "decision_auc": {
+          "estimate": 0.727273,
+          "ci95_percentile": [
+            0.48,
+            0.927083
+          ],
+          "valid_replicates": 2000,
+          "replicates": 2000
+        }
+      }
+    },
+    {
+      "path": "experiments\\iclr2027_validation_metrics.json",
+      "n": 20,
+      "metrics": {
+        "IdeaScore_spearman": {
+          "estimate": 0.345107,
+          "ci95_percentile": [
+            -0.149842,
+            0.713765
+          ],
+          "valid_replicates": 2000,
+          "replicates": 2000
+        },
+        "InnovationIndex_spearman": {
+          "estimate": 0.362898,
+          "ci95_percentile": [
+            -0.101114,
+            0.730103
+          ],
+          "valid_replicates": 2000,
+          "replicates": 2000
+        },
+        "decision_auc": {
+          "estimate": 0.736264,
+          "ci95_percentile": [
+            0.446556,
+            0.976209
+          ],
+          "valid_replicates": 1999,
+          "replicates": 2000
+        }
+      }
+    }
+  ]
+}

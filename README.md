@@ -41,7 +41,11 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 
 # 检查公开评审验证的盲法、ID 和状态计数一致性
 & 'D:\Anaconda\python.exe' experiments\check_validation_consistency.py
+
+# 对小样本外部诊断报告固定 seed 的 bootstrap 95% 区间
+& 'D:\Anaconda\python.exe' experiments\bootstrap_validation_metrics.py `
+  --metrics experiments\prism_iclr2026_validation_metrics.json experiments\iclr2027_validation_metrics.json
 ```
 
-当前协议是内部 provisional triage 量表。当前 14 个方向的评测见 [`CURRENT_QUEUE_EVALUATION.md`](CURRENT_QUEUE_EVALUATION.md)。公开 ICLR 2024/2025 reviewer-score 外部实验见 [`outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md)。ICLR 2026/2027 扩展验证见 [`outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md)。后续应使用人工双评、已完成 pilot 的结果和留出任务做权重校准，不把单次模型或单次评审当作真值。
+当前协议是内部 provisional triage 量表。当前 14 个方向的评测见 [`CURRENT_QUEUE_EVALUATION.md`](CURRENT_QUEUE_EVALUATION.md)。公开 ICLR 2024/2025 reviewer-score 外部实验见 [`outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md)。ICLR 2026/2027 扩展验证见 [`outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md)。固定 seed 的 bootstrap 诊断结果见 [`outputs/ICLR_2026_2027_BOOTSTRAP_DIAGNOSTICS.json`](outputs/ICLR_2026_2027_BOOTSTRAP_DIAGNOSTICS.json)。后续应使用人工双评、已完成 pilot 的结果和留出任务做权重校准，不把单次模型或单次评审当作真值。
 
