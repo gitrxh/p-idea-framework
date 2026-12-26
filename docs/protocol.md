@@ -97,6 +97,10 @@ conservative_score = raw_score × coverage
 
 `ORAL_BP_CANDIDATE` 额外要求 `N0 >= 7`，两个模型家族、两个任务族、第三独立维度、独立留出、因果干预和强基线都已经通过。否则降级为 `HIGH_SCORE_BLOCKED`。
 
+### 门槛审计输出
+
+CLI 输出的 `status_layers` 会显式记录 `failed_gates`、`unknown_gates`、`partial_gates` 和 `blocking_gates`。其中 `blocking_gates` 只包含关键门槛中的 `fail` 或 `unknown`，用于生成下一步补证据清单。`partial_gates` 会保留在审计记录中，但不会单独触发阻断。这样高分 idea 的 `HIGH_SCORE_BLOCKED` 状态可追溯到具体证据缺口。
+
 ## 评审流程
 
 1. **结构化 idea 卡片**。固定问题、机制、最接近工作、可证伪预测、最小实验和停止条件。

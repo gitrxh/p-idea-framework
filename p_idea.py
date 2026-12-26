@@ -204,11 +204,25 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
         status = "ORAL_BP_CANDIDATE"
     else:
         status = "HIGH_SCORE_BLOCKED"
+    failed_gates = [gate for gate, value in gates.items() if value == "fail"]
+    unknown_gates = [gate for gate, value in gates.items() if value == "unknown"]
+    partial_gates = [gate for gate, value in gates.items() if value == "partial"]
+    # Expose concrete evidence gaps so HIGH_SCORE_BLOCKED is actionable.
+    # Only critical gates can block a status. nearest_prior_map is retained in
+    # the audit lists, but its unknown state does not independently trigger a
+    # status block under the protocol.
+    blocking_gates = [
+        gate for gate in GATES
+        if gate in CRITICAL_GATES and (gate in failed_gates or gate in unknown_gates)
+    ]
     return status, {
         "score_band": "low" if conservative < 55 else "moderate" if conservative < 70 else "high" if conservative < 85 else "very_high",
         "evidence_band": "sparse" if not flags["independent_holdout"] else "complete" if all_pass else "developing",
         "gate_band": "failed" if critical_fail else "complete" if all_pass else "partial",
         "critical_fail": critical_fail, "critical_unknown": critical_unknown, "all_gates_pass": all_pass,
+        "failed_gates": failed_gates, "unknown_gates": unknown_gates,
+        "partial_gates": partial_gates, "blocking_gates": blocking_gates,
+        "blocking_gate_count": len(blocking_gates),
         "broad_scope": broad_scope, "oral_bp_requirements_met": oral_requirements,
         "scope_flags": flags,
     }

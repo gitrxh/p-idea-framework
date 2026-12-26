@@ -25,6 +25,7 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 - 每个非零分数应附 `evidence`。没有证据时保留 `missing`，不要用零分掩盖缺失。
 - `reviewers` 可记录多位评审的维度分数。输出中的 `reviewer_disagreement` 报告范围、标准差和分歧标记。
 - `weight_sensitivity` 默认对 novelty、mechanism、falsifiability、evidence_readiness 做 ±20% 一因子扰动。
+- `status_layers` 现在同时列出 `failed_gates`、`unknown_gates`、`partial_gates` 和 `blocking_gates`。`blocking_gates` 是关键门槛中导致当前状态不能放行的具体门槛，便于把 `HIGH_SCORE_BLOCKED` 转成下一步补证据清单。
 
 ## 硬门槛和状态
 
@@ -36,6 +37,9 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 
 ```powershell
 & 'D:\Anaconda\python.exe' -m unittest discover -s .\tests -v
+
+# 检查公开评审验证的盲法、ID 和状态计数一致性
+& 'D:\Anaconda\python.exe' experiments\check_validation_consistency.py
 ```
 
 当前协议是内部 provisional triage 量表。当前 14 个方向的评测见 [`CURRENT_QUEUE_EVALUATION.md`](CURRENT_QUEUE_EVALUATION.md)。公开 ICLR 2024/2025 reviewer-score 外部实验见 [`outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md)。ICLR 2026/2027 扩展验证见 [`outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md)。后续应使用人工双评、已完成 pilot 的结果和留出任务做权重校准，不把单次模型或单次评审当作真值。

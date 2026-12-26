@@ -49,6 +49,28 @@ class PIdeaTests(unittest.TestCase):
         value["gates"]["cross_task_external_validity"] = "unknown"
         result = p_idea.score_card(value)
         self.assertEqual(result["status"], "HIGH_SCORE_BLOCKED")
+        self.assertIn("cross_task_external_validity", result["status_layers"]["blocking_gates"])
+        self.assertGreater(result["status_layers"]["blocking_gate_count"], 0)
+
+    def test_gate_audit_separates_unknown_partial_and_failed(self):
+        value = card()
+        value["gates"] = {gate: "pass" for gate in p_idea.GATES}
+        value["gates"]["negative_control"] = "unknown"
+        value["gates"]["artifact_controls"] = "partial"
+        value["gates"]["strong_baseline"] = "fail"
+        result = p_idea.score_card(value)
+        layers = result["status_layers"]
+        self.assertIn("negative_control", layers["unknown_gates"])
+        self.assertIn("artifact_controls", layers["partial_gates"])
+        self.assertIn("strong_baseline", layers["failed_gates"])
+        self.assertIn("strong_baseline", layers["blocking_gates"])
+        self.assertIn("negative_control", layers["blocking_gates"])
+        self.assertNotIn("artifact_controls", layers["blocking_gates"])
+
+        value["gates"]["nearest_prior_map"] = "unknown"
+        result = p_idea.score_card(value)
+        self.assertIn("nearest_prior_map", result["status_layers"]["unknown_gates"])
+        self.assertNotIn("nearest_prior_map", result["status_layers"]["blocking_gates"])
 
     def test_oral_candidate_requires_every_hard_gate_and_scope(self):
         value = card()
