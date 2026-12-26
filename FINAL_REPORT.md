@@ -57,3 +57,16 @@ P-Idea 只评估大模型研究 idea 的创新性和前置研究准备度。`p_a
 4. 对 matched-gain controls 和 internal mechanism identifiability 追加独立维度、强基线、因果干预与伪影控制，再重新运行同一版本 CLI。
 5. 只有在上述证据闭环后，才考虑把状态升级为 `ORAL_BP_CANDIDATE`。该状态仍然不是论文 `P(Accept)`。
 
+
+## Gemini / Antigravity audit
+
+The local Antigravity CLI was found at `E:\Antigravity\CLI\agy.exe`, version 1.6.4. It required interactive Google authentication for model discovery and print mode. Four role-separated audit attempts were recorded in `GEMINI_AUDIT.md` for innovation, mechanism/causal, experiment design, and strongest-opposition review. All stopped before model execution, so no Gemini result changed the weights, gates, statuses, or 14-item evaluation.
+
+## Queue artifacts
+
+- `CURRENT_QUEUE_EVALUATION.md` contains the 14-direction report with dimension evidence, gates, decisions, next minimum validation, and merge groups.
+- `examples/current_queue_cards.json` is the input card set.
+- `examples/current_queue_scores.json` is the deterministic batch output.
+- `examples/current_queue_pairwise.json` is the pairwise audit output.
+- `examples/current_queue_evaluation.json` is the structured report index.
+
