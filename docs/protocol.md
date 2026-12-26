@@ -117,6 +117,10 @@ CLI 输出的 `status_layers` 会显式记录 `failed_gates`、`unknown_gates`�
 
 未能从 ledger 明确分类时记为 `unclassified`。转换器只报告 token overlap 的 alias/merge 候选，不自动删除或合并任何方向。候选卡的分数保持 `missing`，门槛保持 `unknown`，直到有明确证据写回卡片。
 
+### v0.2 revision note
+
+`closest_prior.minItems = 3` 是结构约束，不等于已经找到三条证据充分的近邻工作。ledger 转换器会记录真实的 `closest_prior_source_count` 和占位数量。建议增加 `evaluation_surface` 字段，显式记录模型家族、任务家族和第三独立维度。字段缺失时保持 `status: missing`。
+
 ## 评审流程
 
 1. **结构化 idea 卡片**。固定问题、机制、最接近工作、可证伪预测、最小实验和停止条件。

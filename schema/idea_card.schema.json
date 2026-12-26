@@ -38,6 +38,17 @@
         "draft"
       ]
     },
+    "evaluation_surface": {
+      "type": "object",
+      "properties": {
+        "status": {"enum": ["missing", "provided"]},
+        "description": {"type": ["string", "null"]},
+        "model_families": {"type": "array", "items": {"type": "string"}},
+        "task_families": {"type": "array", "items": {"type": "string"}},
+        "independent_dimensions": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
     "closest_prior": {
       "type": "array",
       "minItems": 3,

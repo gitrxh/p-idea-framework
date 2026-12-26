@@ -2,19 +2,25 @@
   "protocol": "P-Idea central ledger audit v0.2",
   "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
   "snapshot_frozen": true,
-  "checked_at_utc": "2026-12-26T17:39:25.898320+00:00",
-  "source_sha256": "fed3d1e8a36805bb783306ee0847d8ef069c67a1a897bf4b39932c96e2686dd5",
-  "source_lines": 802,
-  "n_cards": 632,
-  "duplicate_candidates": 113,
+  "checked_at_utc": "2026-12-26T17:50:13.817280+00:00",
+  "source_sha256": "3d1fbed86a1bd88ec2034770fc35fc9535fee6ad0f4c8630e2fbf156ffd5c97b",
+  "source_lines": 848,
+  "n_cards": 654,
+  "duplicate_candidates": 129,
   "confirmed_automatic_merges": 0,
   "evidence_level_counts": {
     "cross_model": 0,
-    "missing": 477,
+    "missing": 499,
     "mock_only": 15,
     "real_task": 0,
     "single_model": 0,
     "unclassified": 140
+  },
+  "closest_prior_audit": {
+    "schema_minItems": 3,
+    "rows_with_padding": 654,
+    "rows_with_missing_evaluation_surface": 654,
+    "interpretation": "Structural placeholders do not count as verified nearest-prior evidence."
   },
   "field_consistency": {
     "invalid_card_count": 0,
@@ -25,7 +31,7 @@
     "diagnostics_preserved": true,
     "all_scores_missing": true,
     "status_counts": {
-      "STOP_OR_MERGE": 632
+      "STOP_OR_MERGE": 654
     }
   },
   "score_report_card_consistency": {
@@ -35,11 +41,12 @@
     "policy": "machine idea_score is authoritative; legacy P-Idea score is separate"
   },
   "score_status_counts": {
-    "STOP_OR_MERGE": 632
+    "STOP_OR_MERGE": 654
   },
   "score_coverage_counts": {
-    "0.0": 632
+    "0.0": 654
   },
   "missing_policy": "All ledger-derived dimensions remain missing and gates remain unknown unless explicitly mapped from evidence.",
+  "evaluation_surface_recommendation": "Add evaluation_surface with model_families, task_families and independent_dimensions. Keep status missing until auditable.",
   "diagnostic_only": true
 }

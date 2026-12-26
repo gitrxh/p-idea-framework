@@ -163,6 +163,8 @@ def row_to_card(row: dict[str, str], source: str) -> dict[str, Any]:
     missing = sorted(set(explicit_missing) | set(unmapped_score_fields))
     blocking = _list_value(_first(row, "blocking_gates", "blocking_gate", "blockers"))
     evidence_level = infer_evidence_level(row)
+    evaluation_surface_raw = _first(row, "evaluation_surface", "evaluation", "surface")
+    closest_prior_source_count = 1 if overlap else 0
     prior_text = overlap or "nearest prior map not supplied in ledger"
     return {
         "id": row.get("id", "ledger_candidate"),
@@ -170,6 +172,13 @@ def row_to_card(row: dict[str, str], source: str) -> dict[str, Any]:
         "domain": "LLM/VLM research",
         "claim": simple_value or f"Ledger claim for {idea}",
         "stage": "idea",
+        "evaluation_surface": {
+            "status": "provided" if evaluation_surface_raw else "missing",
+            "description": evaluation_surface_raw or None,
+            "model_families": [],
+            "task_families": [],
+            "independent_dimensions": [],
+        },
         "closest_prior": [
             {"citation": prior_text, "delta": "ledger overlap; exact comparison pending", "evidence": source},
             {"citation": "unresolved nearest prior", "delta": "missing", "evidence": source},
@@ -195,6 +204,9 @@ def row_to_card(row: dict[str, str], source: str) -> dict[str, Any]:
             "unmapped_score_fields": unmapped_score_fields,
             "ledger_coverage_is_claimed": coverage is not None,
             "blocking_gates": blocking,
+            "closest_prior_source_count": closest_prior_source_count,
+            "closest_prior_padding_count": max(0, 3 - closest_prior_source_count),
+            "evaluation_surface": evaluation_surface_raw or None,
             "evidence_level": evidence_level,
             "evidence_text": evidence or None,
             "nearest_overlap": overlap or None,
@@ -215,6 +227,8 @@ def convert(text: str, source: str = "ledger") -> dict[str, Any]:
     missing_ids = [card["id"] for card in cards if card["ledger_diagnostics"]["missing"]]
     coverage_missing_ids = [card["id"] for card in cards if card["ledger_diagnostics"]["coverage"] is None]
     blocking = {card["id"]: card["ledger_diagnostics"]["blocking_gates"] for card in cards if card["ledger_diagnostics"]["blocking_gates"]}
+    prior_padding = sum(card["ledger_diagnostics"]["closest_prior_padding_count"] > 0 for card in cards)
+    missing_surfaces = sum(card["evaluation_surface"]["status"] == "missing" for card in cards)
     return {
         "protocol": "P-Idea ledger adapter v0.1",
         "source": source,
@@ -227,6 +241,8 @@ def convert(text: str, source: str = "ledger") -> dict[str, Any]:
             "blocking_gates": blocking,
             "duplicate_candidates": duplicate_rows,
             "duplicate_threshold": duplicate_threshold,
+            "closest_prior_padding_rows": prior_padding,
+            "evaluation_surface_missing_rows": missing_surfaces,
             "evidence_level_counts": {level: sum(card["ledger_diagnostics"]["evidence_level"] == level for card in cards) for level in sorted(EVIDENCE_LEVELS)},
             "score_policy": "all scores and gates remain missing/unknown unless explicitly supplied in a later card edit",
         },

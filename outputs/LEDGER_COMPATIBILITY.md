@@ -61,3 +61,14 @@ coverage in the compact check. Read outputs/OVERNIGHT_LEDGER_CHECK_2026-12-27.js
 for the latest checked snapshot instead of copying counts from an earlier run.
 The check also records whether all converted scores remain missing and whether
 ledger_diagnostics survived batch scoring.
+
+## P-Idea v0.2 revision note
+
+The card schema keeps closest_prior.minItems = 3. Current ledger rows often
+contain only one or two evidence-backed nearest overlaps. The adapter therefore
+uses explicit unresolved placeholders to satisfy the structural schema, while
+recording closest_prior_source_count and closest_prior_padding_count so
+placeholder rows cannot be mistaken for prior-work evidence. In the next card
+revision, add an valuation_surface object with model families, task families,
+and independent dimensions. It remains status: missing until those surfaces
+are explicitly specified and auditable.

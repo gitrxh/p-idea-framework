@@ -31,6 +31,9 @@ class LedgerAdapterTests(unittest.TestCase):
         self.assertTrue(first["ledger_diagnostics"]["missing"])
         self.assertIsNone(first["ledger_diagnostics"]["coverage"])
         self.assertEqual(first["ledger_diagnostics"]["evidence_level"], "missing")
+        self.assertEqual(first["evaluation_surface"]["status"], "missing")
+        self.assertEqual(first["ledger_diagnostics"]["closest_prior_source_count"], 1)
+        self.assertEqual(first["ledger_diagnostics"]["closest_prior_padding_count"], 2)
 
     def test_preserves_coverage_and_evidence_level(self) -> None:
         payload = MODULE.convert(TABLE, "fixture.md")
@@ -39,6 +42,8 @@ class LedgerAdapterTests(unittest.TestCase):
         self.assertEqual(second["evidence_level"], "mock_only")
         self.assertIn("mechanism", second["missing"])
         self.assertTrue(second["ledger_coverage_is_claimed"])
+        self.assertEqual(payload["ledger_diagnostics"]["closest_prior_padding_rows"], 2)
+        self.assertEqual(payload["ledger_diagnostics"]["evaluation_surface_missing_rows"], 2)
 
     def test_ledger_score_claim_is_provenance_only(self) -> None:
         table = TABLE.replace("| A-02 |", "| A-02 |", 1).replace("| PILOT | 0.40 |", "| IDEA; score 62.00 | 0.40 |", 1)

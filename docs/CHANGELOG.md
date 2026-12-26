@@ -78,3 +78,12 @@ bodies are compared and mismatches return a blocking result. A legacy
 P-Idea score label is kept separate and reported as a warning, because it is
 not directly comparable to machine idea_score. The fast-pretrain report
 check found no same-field blocking mismatch and 20 legacy-label warnings.
+
+## 2026-12-27 — v0.2 ledger surface audit
+
+The ledger adapter now records how many nearest-prior entries came from the
+source and how many are structural placeholders. The card schema minimum of
+three closest priors is treated as a shape constraint, not evidence of three
+verified priors. The audit recommends an valuation_surface field for model
+families, task families and independent dimensions, with missing status until
+those surfaces are auditable.
