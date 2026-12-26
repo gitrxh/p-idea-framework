@@ -2,7 +2,7 @@
 
 ## 目标与边界
 
-本轮实验检验 P-Idea 对大模型研究 idea 的前置筛选能力。评分阶段只使用标题、摘要、关键词和研究领域。公开 reviewer score、review text、meta-review 与最终决定保存在独立目标文件，CLI 完成后才连接。所有结果都是 reviewer-average 一致性或诊断性标签分析，绝不输出论文 `P(Accept)`。
+本轮实验检验 P-Idea 对大模型研究 idea 的前置筛选能力。评分阶段只使用标题、摘要、关键词和研究领域。公开 reviewer score、review text、meta-review 与最终决定保存在独立目标文件，CLI 完成后才连接。所有结果都是 reviewer-average 一致性或诊断性标签分析。ICLR 2026 reviewer average 使用 1–10 量表，ICLR 2027 公开 review rating 使用 1–4 量表，两年均值不直接横向比较。绝不输出论文 P(Accept)。
 
 本轮采用了学术研究与同行评审工作流，并固定了数据快照、抽样规则和防泄漏步骤。ICLR 2026 与 ICLR 2027 使用了不同公开来源，避免把中期快照误当成最终标签。
 
@@ -39,7 +39,7 @@ PRISM 子集有 200 条 ICLR 2026 记录。标题、摘要和关键词过滤出 
 
 ### 解释
 
-ICLR 2026 的结果支持 P-Idea 具有有限的排序诊断能力。它不能只靠创新性轴复原 reviewer 排序。17/20 条目仍被硬门槛阻断，说明摘要中出现强主张和丰富实验描述时，独立留出、因果干预、伪影控制和可复现性仍需要单独证据。
+ICLR 2026 的结果支持 P-Idea 具有有限的排序诊断能力。其 reviewer average 量表与 ICLR 2027 不同，相关系数可以比较方向，均值不能直接横向比较。它不能只靠创新性轴复原 reviewer 排序。17/20 条目仍被硬门槛阻断，说明摘要中出现强主张和丰富实验描述时，独立留出、因果干预、伪影控制和可复现性仍需要单独证据。
 
 ## 实验 B：ICLR 2027
 
@@ -108,3 +108,6 @@ ICLR 2027 的相关性弱于 ICLR 2026。这个差异不能归因于单一机制
 ```
 
 ICLR 2024 和 ICLR 2025 的原始摘要盲评仍保留在 [`outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md`](ICLR_PUBLIC_REVIEW_VALIDATION.md)。
+
+
+
