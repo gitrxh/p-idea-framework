@@ -1,11 +1,11 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Idea-Benchmark public review alignment result",
+  "title": "评测Idea public review alignment result",
   "type": "object",
   "required": ["protocol", "review_alignment_status", "candidate_rows", "score_coverage", "review_target_coverage", "gate_checks", "by_year_test", "p_accept_emitted"],
   "properties": {
     "protocol": {"type": "string"},
-    "product_name": {"const": "Idea-Benchmark"},
+    "product_name": {"const": "评测Idea"},
     "review_alignment_status": {"enum": ["review_alignment_calibrated", "review_alignment_incomplete"]},
     "candidate_rows": {"type": "integer", "minimum": 0},
     "score_coverage": {"type": "number", "minimum": 0, "maximum": 1},
@@ -17,3 +17,4 @@
     "by_area_test": {"type": "object"}
   }
 }
+

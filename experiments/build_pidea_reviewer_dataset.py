@@ -61,12 +61,13 @@ def main() -> int:
                 "provenance": {"input_fields": ["title", "abstract", "keywords"], "review_text_in_input": False, "decision_in_input": False, "source_revision": target.get("source_revision"), "source_sha256": target.get("source_sha256")},
             }
             out.write(json.dumps(record, ensure_ascii=False) + "\n"); counts["joined"] += 1
-    summary = {"dataset": "P-Idea ICLR 2026/2027 Codex reviewer calibration", "counts": counts, "split_counts": split_counts, "score_model": score_models[0] if len(score_models) == 1 else score_models, "calibration_target": "public_iclr_review_alignment", "input_filter": {"iclr2026": "track == main, 19,814 rows", "iclr2026_excluded_non_main": 2934, "iclr2027": "public paperlist rows, 42,762 rows"}, "target_warning": "reviewer_average is an overall-rating proxy, not a human innovation ground truth", "decision_warning": "decision_label is held-out categorical metadata and must not be converted to P(Accept)", "output": str(args.output)}
+    summary = {"dataset": "评测Idea ICLR 2026/2027 Codex reviewer calibration", "counts": counts, "split_counts": split_counts, "score_model": score_models[0] if len(score_models) == 1 else score_models, "calibration_target": "public_iclr_review_alignment", "input_filter": {"iclr2026": "track == main, 19,814 rows", "iclr2026_excluded_non_main": 2934, "iclr2027": "public paperlist rows, 42,762 rows"}, "target_warning": "reviewer_average is an overall-rating proxy, not a human innovation ground truth", "decision_warning": "decision_label is held-out categorical metadata and must not be converted to P(Accept)", "output": str(args.output)}
     args.summary.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False, indent=2)); return 0
 
 
 if __name__ == "__main__": raise SystemExit(main())
+
 
 
 

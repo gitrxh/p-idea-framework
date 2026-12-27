@@ -1,6 +1,6 @@
 {
-  "protocol": "Idea-Benchmark v0.4 two-model Codex calibration",
-  "product_name": "Idea-Benchmark",
+  "protocol": "评测Idea v0.5 two-model Codex calibration",
+  "product_name": "评测Idea",
   "compatibility_name": "P-Idea",
   "models": {
     "model_a": {
@@ -263,3 +263,4 @@
     }
   }
 }
+

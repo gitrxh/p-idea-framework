@@ -1,4 +1,4 @@
-# Idea-Benchmark public review alignment / 公开评审对齐
+# 评测Idea public review alignment / 公开评审对齐
 
 The scorer sees title, abstract, and keywords only. Public review targets are joined after scoring. Missing and blocked rows remain missing.
 
@@ -13,3 +13,4 @@ Candidates: **62,576**; score coverage: **99.99%**; review-target coverage: **96
 Reviewer average is an overall-rating proxy. It is not a direct originality/contribution label. This report does not emit P(Accept).
 
 Gate checks: `{"blind_input_fields_fixed": true, "missing_preserved": true, "deterministic_test_split": true, "test_rows_minimum": true, "score_coverage_minimum": true, "target_coverage_minimum": true}`
+

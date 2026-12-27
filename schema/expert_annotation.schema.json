@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Idea-Benchmark independent expert annotation",
+  "title": "评测Idea independent expert annotation",
   "type": "object",
   "required": ["id", "year", "blind_input", "annotation"],
   "properties": {
@@ -24,3 +24,4 @@
     "held_out_targets": {"type": "null"}
   }
 }
+

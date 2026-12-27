@@ -160,7 +160,7 @@ def model_metadata(rows: dict[str, dict[str, Any]]) -> dict[str, Any]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Idea-Benchmark two-model Codex calibration")
+    parser = argparse.ArgumentParser(description="评测Idea two-model Codex calibration")
     parser.add_argument("--scores-a", type=Path, required=True)
     parser.add_argument("--scores-b", type=Path, required=True)
     parser.add_argument("--inputs", nargs="+", type=Path, required=True)
@@ -204,8 +204,8 @@ def main() -> int:
     a_n0, b_n0 = paired("a_n0", "b_n0")
     a_q, b_q = paired("a_quality", "b_quality")
     result: dict[str, Any] = {
-        "protocol": "Idea-Benchmark v0.4 two-model Codex calibration",
-        "product_name": "Idea-Benchmark",
+        "protocol": "评测Idea v0.5 two-model Codex calibration",
+        "product_name": "评测Idea",
         "compatibility_name": "P-Idea",
         "models": {"model_a": model_metadata(scores_a), "model_b": model_metadata(scores_b)},
         "blind_input_fields": ["title", "abstract", "keywords"],
@@ -254,7 +254,7 @@ def main() -> int:
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     lines = [
-        "# Idea-Benchmark multi-model Codex calibration",
+        "# 评测Idea multi-model Codex calibration",
         "",
         "This report uses two direct Codex model runs on title, abstract, and keywords only. Public reviewer averages and decisions are merged after scoring. Scores are abstract-only diagnostics and this report never emits P(Accept).",
         "",
@@ -284,6 +284,8 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+
 
 
 

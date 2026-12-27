@@ -1,10 +1,10 @@
-# P-Idea reviewer training dataset
+# 评测Idea reviewer training dataset
 
 The Codex-scored ICLR records are exported as JSONL for calibration and later
 reviewer-model training. Each record has three independent sections.
 
 - `blind_input` contains only title, abstract, and keywords.
-- `p_idea` contains the Codex P-Idea abstract-only score. Evidence completion
+- `p_idea` contains the Codex 评测Idea abstract-only score. Evidence completion
   remains `null` and primary ranking eligibility is `false`.
 - `held_out_target` contains reviewer average, reviewer disagreement metadata,
   and a categorical decision label after scoring.
@@ -32,3 +32,4 @@ Build command
 
 
 Public-review alignment is the primary external calibration route. Human double annotation is optional and is reserved for direct originality/contribution construct validity.
+

@@ -1,4 +1,4 @@
-# Idea-Benchmark multi-model Codex calibration
+# 评测Idea multi-model Codex calibration
 
 This report uses two direct Codex model runs on title, abstract, and keywords only. Public reviewer averages and decisions are merged after scoring. Scores are abstract-only diagnostics and this report never emits P(Accept).
 
@@ -24,4 +24,5 @@ Pooled complete-case N0 Spearman **-0.069858** (n=60,041), IdeaQuality Spearman 
 Year-stratified metrics are primary. The pooled statistic is descriptive because the 2026 and 2027 reviewer-score distributions differ, so it can be affected by between-year distribution shift.
 
 The ensemble improves robustness only when both model scores exist. It does not establish human originality validity. The public-review protocol is the primary external calibration layer. Human-expert annotation remains optional for direct originality validity, and missing rows stay missing.
+
 

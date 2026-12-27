@@ -1,12 +1,12 @@
-# Idea-Benchmark 全量盲评校准报告 / Full Blind Calibration Report
+# 评测Idea 全量盲评校准报告 / Full Blind Calibration Report
 
-**Product / 产品**: Idea-Benchmark v0.4. `p-idea` is retained as a compatibility command.
+**Product / 产品**: 评测Idea v0.5. `p-idea` is retained as a compatibility command.
 
 ## Executive conclusion / 核心结论
 
-Two local Codex models agree strongly on abstract-only scoring, but their agreement with the public reviewer-average proxy is modest for ICLR 2026 and weak for ICLR 2027. Idea-Benchmark is therefore a screening and calibration instrument. It is not a human originality label and it does not emit P(Accept).
+Two local Codex models agree strongly on abstract-only scoring, but their agreement with the public reviewer-average proxy is modest for ICLR 2026 and weak for ICLR 2027. 评测Idea is therefore a screening and calibration instrument. It is not a human originality label and it does not emit P(Accept).
 
-两个本地 Codex 模型对摘要盲评排序高度一致，但与公开 reviewer-average 代理标签的相关性在 ICLR 2026 只有中等偏弱信号，在 ICLR 2027 很弱。Idea-Benchmark 当前适合前置筛选和校准，不能当作人类 originality/contribution 真值，也不输出 P(Accept)。
+两个本地 Codex 模型对摘要盲评排序高度一致，但与公开 reviewer-average 代理标签的相关性在 ICLR 2026 只有中等偏弱信号，在 ICLR 2027 很弱。评测Idea 当前适合前置筛选和校准，不能当作人类 originality/contribution 真值，也不输出 P(Accept)。
 
 ## Results / 结果
 
@@ -40,7 +40,7 @@ The two proxy models agree at Spearman 0.867723 for originality, 0.817437 for co
 
 ## Workflow / 工作流
 
-![Idea-Benchmark workflow](IDEA_BENCHMARK_WORKFLOW.png)
+![评测Idea workflow](IDEA_BENCHMARK_WORKFLOW.png)
 
 1. Blind input / 摘要盲输入
 2. Idea scoring / idea quality and N0 scoring
@@ -64,5 +64,7 @@ Abstract-only inputs cannot verify nearest-prior novelty, causal intervention, i
 - Expert protocol: `docs/expert_annotation_protocol.md`
 - Training dataset: `F:/pidea_iclr_outputs/pidea_iclr_reviewer_dataset.jsonl`
 - Public source audit: `outputs/ICLR_2026_2027_PUBLIC_DATA_AUDIT.md`
+
+
 
 

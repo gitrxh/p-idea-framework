@@ -1,6 +1,6 @@
-# Idea-Benchmark v0.4
+# 评测Idea v0.5
 
-Idea-Benchmark 是面向大模型研究 idea 的离线前置筛选器。它保留 P-Idea 作为兼容协议名称，把 P-Accept 4.2 的创新性部分拆成 `p_accept_innovation.score_0_10`，再结合机制、可证伪性、证据准备度、跨任务有效性、强基线和可复现性给出资源决策分数。
+评测Idea 是面向大模型研究 idea 的离线前置筛选器。它保留 P-Idea 作为兼容协议名称，把 P-Accept 4.2 的创新性部分拆成 `p_accept_innovation.score_0_10`，再结合机制、可证伪性、证据准备度、跨任务有效性、强基线和可复现性给出资源决策分数。
 
 P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备好目标 venue 后，才单独运行 P-Accept。
 
@@ -23,7 +23,7 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 
 `score` 接受一个对象或对象数组。`batch` 明确要求批量输入。`compare` 会先评分，再输出每一对 idea 的分差和诊断性胜者。所有命令均只读本地 JSON，不调用模型或网络。
 
-产品名是 **Idea-Benchmark**。命令 `p-idea` 和字段中的 `P-Idea` 名称继续保留，以兼容已有评分卡和脚本。
+中文产品名是 **评测Idea**。`idea-benchmark` 是英文兼容命令，`p-idea` 和字段中的 `P-Idea` 名称继续保留，以兼容已有评分卡和脚本。
 
 ## 评分卡约定
 
@@ -77,7 +77,7 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
   --metrics experiments\prism_iclr2026_validation_metrics.json experiments\iclr2027_validation_metrics.json
 ```
 
-当前协议是内部 provisional triage 量表。当前 14 个方向的评测见 [`CURRENT_QUEUE_EVALUATION.md`](CURRENT_QUEUE_EVALUATION.md)。公开 ICLR 2024/2025 reviewer-score 外部实验见 [`outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md)。ICLR 2026/2027 扩展验证见 [`outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md)。固定 seed 的 bootstrap 诊断结果见 [`outputs/ICLR_2026_2027_BOOTSTRAP_DIAGNOSTICS.json`](outputs/ICLR_2026_2027_BOOTSTRAP_DIAGNOSTICS.json)。后续应使用人工双评、已完成 pilot 的结果和留出任务做权重校准，不把单次模型或单次评审当作真值。
+当前协议是内部 provisional triage 量表。当前 14 个方向的评测见 [`CURRENT_QUEUE_EVALUATION.md`](CURRENT_QUEUE_EVALUATION.md)。公开 ICLR 2024/2025 reviewer-score 外部实验见 [`outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_PUBLIC_REVIEW_VALIDATION.md)。ICLR 2026/2027 扩展验证见 [`outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md`](outputs/ICLR_2026_2027_PUBLIC_REVIEW_VALIDATION.md)。固定 seed 的 bootstrap 诊断结果见 [`outputs/ICLR_2026_2027_BOOTSTRAP_DIAGNOSTICS.json`](outputs/ICLR_2026_2027_BOOTSTRAP_DIAGNOSTICS.json)。公开 ICLR review alignment 是当前主要外部校准路线。人工双评属于可选的 originality/contribution 构念验证层。不把单次模型或单次评审当作真值。
 
 当前 overnight ledger 的兼容性快照见 [`outputs/OVERNIGHT_LEDGER_CHECK_2026-12-27.json`](outputs/OVERNIGHT_LEDGER_CHECK_2026-12-27.json)。这是转换诊断，不是对 237 个候选的质量结论。
 
@@ -87,4 +87,6 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 See outputs/IDEA_BENCHMARK_MULTIMODEL_CALIBRATION.md for the two-model Codex calibration and docs/public_review_calibration_protocol.md for the public ICLR review-alignment protocol. Human originality/contribution annotation is an optional construct-validity layer.
 
 The runnable public-review evaluator is `experiments/evaluate_public_review_alignment.py`; its latest snapshot result is `outputs/IDEA_BENCHMARK_PUBLIC_REVIEW_ALIGNMENT.json`.
+
+
 

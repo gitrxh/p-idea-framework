@@ -1,6 +1,6 @@
 {
-  "protocol": "Idea-Benchmark public-review alignment v0.5",
-  "product_name": "Idea-Benchmark",
+  "protocol": "评测Idea public-review alignment v0.5",
+  "product_name": "评测Idea",
   "compatibility_name": "P-Idea",
   "blind_input_fields": [
     "title",

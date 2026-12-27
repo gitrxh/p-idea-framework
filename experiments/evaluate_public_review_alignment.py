@@ -157,8 +157,8 @@ def evaluate(rows: list[dict[str, Any]], n_boot: int, seed: int) -> dict[str, An
         "target_coverage_minimum": target_coverage >= 0.70,
     }
     return {
-        "protocol": "Idea-Benchmark public-review alignment v0.5",
-        "product_name": "Idea-Benchmark",
+        "protocol": "评测Idea public-review alignment v0.5",
+        "product_name": "评测Idea",
         "compatibility_name": "P-Idea",
         "blind_input_fields": ["title", "abstract", "keywords"],
         "held_out_fields": ["review_average", "review_n", "review_sd", "review_text", "decision_label"],
@@ -183,7 +183,7 @@ def evaluate(rows: list[dict[str, Any]], n_boot: int, seed: int) -> dict[str, An
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Idea-Benchmark public ICLR review-alignment evaluator")
+    parser = argparse.ArgumentParser(description="评测Idea public ICLR review-alignment evaluator")
     parser.add_argument("--scores", nargs="+", type=Path, required=True)
     parser.add_argument("--inputs", nargs="+", type=Path, required=True)
     parser.add_argument("--targets", nargs="+", type=Path, required=True)
@@ -220,7 +220,7 @@ def main() -> int:
     result["source_files"] = {"scores": [str(p) for p in args.scores], "inputs": [str(p) for p in args.inputs], "targets": [str(p) for p in args.targets]}
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    lines = ["# Idea-Benchmark public review alignment / 公开评审对齐", "", "The scorer sees title, abstract, and keywords only. Public review targets are joined after scoring. Missing and blocked rows remain missing.", "", f"Status: **{result['review_alignment_status']}**", f"Candidates: **{result['candidate_rows']:,}**; score coverage: **{result['score_coverage']:.2%}**; review-target coverage: **{result['review_target_coverage']:.2%}**.", "", "| Year | Test n | N0 Spearman | IdeaQuality Spearman | N0 decision AUC | Quality decision AUC |", "|---|---:|---:|---:|---:|---:|"]
+    lines = ["# 评测Idea public review alignment / 公开评审对齐", "", "The scorer sees title, abstract, and keywords only. Public review targets are joined after scoring. Missing and blocked rows remain missing.", "", f"Status: **{result['review_alignment_status']}**", f"Candidates: **{result['candidate_rows']:,}**; score coverage: **{result['score_coverage']:.2%}**; review-target coverage: **{result['review_target_coverage']:.2%}**.", "", "| Year | Test n | N0 Spearman | IdeaQuality Spearman | N0 decision AUC | Quality decision AUC |", "|---|---:|---:|---:|---:|---:|"]
     for year, item in result["by_year_test"].items():
         lines.append(f"| ICLR {year} | {item['n_test']:,} | {item['n0']['correlation']['spearman']} | {item['idea_quality']['correlation']['spearman']} | {item['n0']['descriptive_decision_auc']} | {item['idea_quality']['descriptive_decision_auc']} |")
     lines += ["", "Reviewer average is an overall-rating proxy. It is not a direct originality/contribution label. This report does not emit P(Accept).", "", f"Gate checks: `{json.dumps(result['gate_checks'], ensure_ascii=False)}`"]
@@ -231,3 +231,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

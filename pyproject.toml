@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "idea-benchmark"
-version = "0.4.0"
-description = "Evidence-grounded triage for LLM research ideas"
+version = "0.5.0"
+description = "评测Idea, evidence-grounded triage for LLM research ideas"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENSE"}
@@ -18,3 +18,4 @@ p-idea = "p_idea:main"
 
 [tool.setuptools]
 py-modules = ["p_idea"]
+
