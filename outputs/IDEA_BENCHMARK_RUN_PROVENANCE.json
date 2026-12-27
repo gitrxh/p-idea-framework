@@ -1,0 +1,57 @@
+{
+  "product_name": "Idea-Benchmark",
+  "compatibility_name": "P-Idea",
+  "protocol_version": "0.4",
+  "provider": "local Codex provider via Lingjing Responses API",
+  "blind_input_fields": [
+    "title",
+    "abstract",
+    "keywords"
+  ],
+  "held_out_fields": [
+    "review_average",
+    "review_text",
+    "decision_label"
+  ],
+  "corpus": {
+    "iclr2026": "main-track public snapshot, 19814",
+    "iclr2027": "public paper-list snapshot, 42762",
+    "candidate_ids": 62576
+  },
+  "models": [
+    {
+      "model": "gpt-6.3-astra",
+      "score_file": "F:\\pidea_iclr_outputs\\iclr_full_codex_scores.jsonl",
+      "parser_status_counts": {
+        "ok": 62484,
+        "split_after_error": 88,
+        "blocked_or_error": 4
+      }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "score_file": "F:\\pidea_iclr_outputs\\iclr_full_codex62_only_scores.jsonl",
+      "parser_status_counts": {
+        "ok": 62355,
+        "blocked_or_error": 7
+      }
+    }
+  ],
+  "third_model_attempt": {
+    "model": "gpt-6-sol",
+    "status": "blocked",
+    "http_status": 403,
+    "reason": "insufficient_user_quota",
+    "used_in_metrics": false
+  },
+  "ensemble": {
+    "complete_case_n0": 62354,
+    "complete_case_idea_quality": 62354,
+    "inter_model_n0_spearman": 0.907978,
+    "inter_model_idea_quality_spearman": 0.936805
+  },
+  "p_accept_emitted": false,
+  "evidence_completion": "missing for abstract-only scores",
+  "human_expert_labels_present": false,
+  "generated_utc": "2026-12-27T11:55:26.1874892Z"
+}

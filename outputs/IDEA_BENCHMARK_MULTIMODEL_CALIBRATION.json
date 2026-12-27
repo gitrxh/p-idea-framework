@@ -1,0 +1,265 @@
+{
+  "protocol": "Idea-Benchmark v0.4 two-model Codex calibration",
+  "product_name": "Idea-Benchmark",
+  "compatibility_name": "P-Idea",
+  "models": {
+    "model_a": {
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "score_rows": 62576,
+      "parser_status_counts": {
+        "ok": 62484,
+        "split_after_error": 88,
+        "blocked_or_error": 4
+      }
+    },
+    "model_b": {
+      "models": [
+        "gpt-6.2-astra"
+      ],
+      "score_rows": 62362,
+      "parser_status_counts": {
+        "ok": 62355,
+        "blocked_or_error": 7
+      }
+    }
+  },
+  "blind_input_fields": [
+    "title",
+    "abstract",
+    "keywords"
+  ],
+  "held_out_fields": [
+    "review_average",
+    "review_text",
+    "decision_label"
+  ],
+  "p_accept_emitted": false,
+  "candidate_ids_after_main_track_filter": 62576,
+  "joined_rows_with_any_model_score": 62576,
+  "complete_case_rows": {
+    "n0": 62354,
+    "idea_quality": 62354
+  },
+  "inter_model_agreement": {
+    "n0": {
+      "n": 62354,
+      "spearman": 0.907978,
+      "kendall": 0.812506,
+      "pearson": 0.909843
+    },
+    "idea_quality": {
+      "n": 62354,
+      "spearman": 0.936805,
+      "kendall": 0.791675,
+      "pearson": 0.938668
+    }
+  },
+  "by_year": {
+    "2026": {
+      "rows_with_any_model_score": 19814,
+      "n0_complete_case": {
+        "n": 19355,
+        "correlation": {
+          "n": 19355,
+          "spearman": 0.188052,
+          "kendall": 0.136499,
+          "pearson": 0.208406
+        },
+        "bootstrap": {
+          "n": 19355,
+          "bootstrap_sample_n": 5000,
+          "spearman_95ci": [
+            0.175382,
+            0.226095
+          ],
+          "seed": 20263254,
+          "n_boot": 50
+        },
+        "descriptive_decision_auc": 0.580201
+      },
+      "idea_quality_complete_case": {
+        "n": 19355,
+        "correlation": {
+          "n": 19355,
+          "spearman": 0.120632,
+          "kendall": 0.084456,
+          "pearson": 0.130175
+        },
+        "bootstrap": {
+          "n": 19355,
+          "bootstrap_sample_n": 5000,
+          "spearman_95ci": [
+            0.098738,
+            0.15137
+          ],
+          "seed": 20263254,
+          "n_boot": 50
+        },
+        "descriptive_decision_auc": 0.55286
+      },
+      "model_a_n0": {
+        "n": 19471,
+        "correlation": {
+          "n": 19471,
+          "spearman": 0.189941,
+          "kendall": 0.141087,
+          "pearson": 0.211435
+        },
+        "bootstrap": {
+          "n": 19471,
+          "spearman_95ci": null,
+          "seed": 20263254,
+          "n_boot": 0
+        },
+        "descriptive_decision_auc": 0.57868
+      },
+      "model_b_n0": {
+        "n": 19355,
+        "correlation": {
+          "n": 19355,
+          "spearman": 0.178387,
+          "kendall": 0.135695,
+          "pearson": 0.195534
+        },
+        "bootstrap": {
+          "n": 19355,
+          "spearman_95ci": null,
+          "seed": 20263254,
+          "n_boot": 0
+        },
+        "descriptive_decision_auc": 0.577008
+      },
+      "complete_case_coverage": {
+        "n0": 0.993893,
+        "idea_quality": 0.993893
+      }
+    },
+    "2027": {
+      "rows_with_any_model_score": 42762,
+      "n0_complete_case": {
+        "n": 40686,
+        "correlation": {
+          "n": 40686,
+          "spearman": 0.062553,
+          "kendall": 0.046177,
+          "pearson": 0.07353
+        },
+        "bootstrap": {
+          "n": 40686,
+          "bootstrap_sample_n": 5000,
+          "spearman_95ci": [
+            0.036629,
+            0.088675
+          ],
+          "seed": 20263255,
+          "n_boot": 50
+        },
+        "descriptive_decision_auc": 0.526383
+      },
+      "idea_quality_complete_case": {
+        "n": 40686,
+        "correlation": {
+          "n": 40686,
+          "spearman": -0.021962,
+          "kendall": -0.015397,
+          "pearson": -0.011306
+        },
+        "bootstrap": {
+          "n": 40686,
+          "bootstrap_sample_n": 5000,
+          "spearman_95ci": [
+            -0.061961,
+            -0.00776
+          ],
+          "seed": 20263255,
+          "n_boot": 50
+        },
+        "descriptive_decision_auc": 0.488007
+      },
+      "model_a_n0": {
+        "n": 40776,
+        "correlation": {
+          "n": 40776,
+          "spearman": 0.064304,
+          "kendall": 0.048478,
+          "pearson": 0.07656
+        },
+        "bootstrap": {
+          "n": 40776,
+          "spearman_95ci": null,
+          "seed": 20263255,
+          "n_boot": 0
+        },
+        "descriptive_decision_auc": 0.526822
+      },
+      "model_b_n0": {
+        "n": 40687,
+        "correlation": {
+          "n": 40687,
+          "spearman": 0.059105,
+          "kendall": 0.045642,
+          "pearson": 0.067321
+        },
+        "bootstrap": {
+          "n": 40687,
+          "spearman_95ci": null,
+          "seed": 20263255,
+          "n_boot": 0
+        },
+        "descriptive_decision_auc": 0.524913
+      },
+      "complete_case_coverage": {
+        "n0": 0.997638,
+        "idea_quality": 0.997638
+      }
+    }
+  },
+  "coverage_note": "The ensemble is complete-case only. A blocked or missing model score is retained as missing and excluded from the ensemble correlation.",
+  "construct_warning": "review_average is an overall-rating proxy, not a direct human originality/contribution label",
+  "evidence_completion": "missing for all abstract-only scores",
+  "calibration_status": "two_model_codex_proxy; independent human originality/contribution holdout still required",
+  "all_years": {
+    "n0_complete_case": {
+      "n": 60041,
+      "correlation": {
+        "n": 60041,
+        "spearman": -0.069858,
+        "kendall": -0.049835,
+        "pearson": -0.058238
+      },
+      "bootstrap": {
+        "n": 60041,
+        "bootstrap_sample_n": 5000,
+        "spearman_95ci": [
+          -0.089492,
+          -0.041161
+        ],
+        "seed": 20261301,
+        "n_boot": 50
+      },
+      "descriptive_decision_auc": 0.536782
+    },
+    "idea_quality_complete_case": {
+      "n": 60041,
+      "correlation": {
+        "n": 60041,
+        "spearman": -0.139289,
+        "kendall": -0.097119,
+        "pearson": -0.122144
+      },
+      "bootstrap": {
+        "n": 60041,
+        "bootstrap_sample_n": 5000,
+        "spearman_95ci": [
+          -0.170961,
+          -0.120934
+        ],
+        "seed": 20261301,
+        "n_boot": 50
+      },
+      "descriptive_decision_auc": 0.501225
+    }
+  }
+}

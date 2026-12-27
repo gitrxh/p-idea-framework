@@ -81,3 +81,8 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 
 当前 overnight ledger 的兼容性快照见 [`outputs/OVERNIGHT_LEDGER_CHECK_2026-12-27.json`](outputs/OVERNIGHT_LEDGER_CHECK_2026-12-27.json)。这是转换诊断，不是对 237 个候选的质量结论。
 
+
+## Multi-model calibration
+
+See outputs/IDEA_BENCHMARK_MULTIMODEL_CALIBRATION.md for the two-model Codex calibration and docs/expert_annotation_protocol.md for independent human originality/contribution annotation.
+

@@ -1,0 +1,106 @@
+{
+  "protocol": "P-Idea v0.3 Codex abstract-only blind consistency",
+  "model": "gpt-6.2-astra",
+  "blind_input_fields": [
+    "title",
+    "abstract",
+    "keywords"
+  ],
+  "held_out_fields": [
+    "reviewer_average",
+    "review_text",
+    "decision_label"
+  ],
+  "score_role": "diagnostic_until_originality_calibration",
+  "p_accept_emitted": false,
+  "score_rows": 65277,
+  "valid_joined_rows": 62355,
+  "parser_status_counts": {
+    "ok": 65270,
+    "blocked_or_error": 7
+  },
+  "by_year": {
+    "2026": {
+      "n_scored": 19693,
+      "n_reviewer_average": 19355,
+      "n_primary_decision_subset": 13616,
+      "n0_vs_reviewer_average": {
+        "n": 19355,
+        "spearman": 0.178387,
+        "kendall": 0.135695,
+        "pearson": 0.195534
+      },
+      "idea_quality_vs_reviewer_average": {
+        "n": 19355,
+        "spearman": 0.110506,
+        "kendall": 0.07781,
+        "pearson": 0.119425
+      },
+      "n0_bootstrap": {
+        "n": 19355,
+        "spearman_95ci": [
+          0.164919,
+          0.192128
+        ],
+        "seed": 20263254,
+        "n_boot": 1000
+      },
+      "idea_quality_bootstrap": {
+        "n": 19355,
+        "spearman_95ci": [
+          0.097285,
+          0.124592
+        ],
+        "seed": 20263254,
+        "n_boot": 1000
+      },
+      "decision_counts": {
+        "Accept": 5319,
+        "Reject": 8297
+      },
+      "descriptive_decision_auc": 0.549856
+    },
+    "2027": {
+      "n_scored": 42662,
+      "n_reviewer_average": 40687,
+      "n_primary_decision_subset": 32855,
+      "n0_vs_reviewer_average": {
+        "n": 40687,
+        "spearman": 0.059105,
+        "kendall": 0.045642,
+        "pearson": 0.067321
+      },
+      "idea_quality_vs_reviewer_average": {
+        "n": 40687,
+        "spearman": -0.024604,
+        "kendall": -0.017397,
+        "pearson": -0.014538
+      },
+      "n0_bootstrap": {
+        "n": 40687,
+        "spearman_95ci": [
+          0.049684,
+          0.068738
+        ],
+        "seed": 20263255,
+        "n_boot": 1000
+      },
+      "idea_quality_bootstrap": {
+        "n": 40687,
+        "spearman_95ci": [
+          -0.033826,
+          -0.015476
+        ],
+        "seed": 20263255,
+        "n_boot": 1000
+      },
+      "decision_counts": {
+        "Accept": 10853,
+        "Reject": 22002
+      },
+      "descriptive_decision_auc": 0.487302
+    }
+  },
+  "construct_warning": "reviewer_average is an overall rating proxy, not a direct human innovation label",
+  "evidence_completion": "missing for all abstract-only scores"
+}
