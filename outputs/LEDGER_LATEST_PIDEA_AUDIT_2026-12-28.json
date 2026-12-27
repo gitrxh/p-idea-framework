@@ -3,10 +3,10 @@
   "product_name": "评测Idea",
   "snapshot": {
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-    "source_sha256": "5a53a104a489c020a48ae7135efbc01986284e152345ce625c69d6e9bb4f0b3b",
-    "source_last_write_utc": "2026-12-27T17:06:09.576227+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:08:12.532485+00:00",
-    "scope": "newest ledger additions through CHRONO-KEY dedup and PARAM-PRESENCE independent adapter mock",
+    "source_sha256": "ab2aceaf30331b7e5045b9a0c2e5f0b259ce4ffb28686629a29cca3f6f1ec188",
+    "source_last_write_utc": "2026-12-27T17:10:43.312930+00:00",
+    "snapshot_generated_utc": "2026-12-27T17:12:26.359717+00:00",
+    "scope": "newest ledger additions through PARAM-PRESENCE cross-schema/trace gate",
     "n_rows": 29,
     "n_scored": 11,
     "n_strict_merged": 18
@@ -32,7 +32,7 @@
       "evidence_completion_score": {
         "min": 23.5,
         "median": 35.0,
-        "max": 72.5
+        "max": 71.0
       }
     },
     "strict_merge_ids": [
@@ -105,7 +105,7 @@
       "id": "PARAM-PRESENCE-NEW",
       "title": "Adapter-boundary parameter presence loss",
       "idea_quality_score": 61.0,
-      "evidence_completion_score": 72.5,
+      "evidence_completion_score": 71.0,
       "status": "OBSERVE",
       "blocking_gates": [
         "cross_task_external_validity"
@@ -113,7 +113,7 @@
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
       "next_minimal_validation": "Replay real/API traces with typed presence, zero/false/empty controls and a second independent adapter. Stop if the effect is ordinary serialization loss or disappears outside the mock.",
-      "evidence_update": "Independent adapter mock: 30 seeds × 10 values × 100 cases; truthiness accuracy .600 versus typed-presence/JSON-preserving 1.0. This increases completion but is still not LLM/API evidence."
+      "evidence_update": "Cross-schema/trace gate complete: 30 seeds across JSON-RPC, flat, nested and recorded-trace schemas. Truthiness accuracy .556, presence-preserving 1.0 across all schemas. Still adapter evidence, not LLM/API task evidence."
     },
     {
       "id": "CHRONO-KEY",
