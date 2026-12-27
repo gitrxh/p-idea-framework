@@ -3,10 +3,10 @@
   "product_name": "评测Idea",
   "snapshot": {
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-    "source_sha256": "25d3f3f90cd9f37d2eb5b22b15fe002e77caab4a5ce5188d014a348c25f06680",
-    "source_last_write_utc": "2026-12-27T17:54:51.024621+00:00",
-    "snapshot_generated_utc": "2026-12-27T18:20:02.116238+00:00",
-    "scope": "Round34 immutable Pareto and APP-EVAL-CACHE key/version replay strict dedup",
+    "source_sha256": "913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e",
+    "source_last_write_utc": "2026-12-27T18:20:44.452394+00:00",
+    "snapshot_generated_utc": "2026-12-27T18:22:07.954687+00:00",
+    "scope": "Round34 status-axis consistency revision after strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -20,8 +20,8 @@
   },
   "summary": {
     "status_counts": {
-      "STOP_OR_MERGE": 26,
-      "OBSERVE": 4
+      "STOP_OR_MERGE": 27,
+      "OBSERVE": 3
     },
     "score_ranges": {
       "idea_quality_score": {
@@ -71,7 +71,12 @@
     "zero_add_note_count": 18,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
-    ]
+    ],
+    "systems_watch_status_counts": {
+      "STOP_OR_MERGE": 26,
+      "OBSERVE": 4
+    },
+    "status_count_policy": "status_counts is novelty-ranking status. systems_watch_status_counts includes APP-EVAL-CACHE as a narrow systems watch."
   },
   "rows": [
     {
@@ -88,7 +93,9 @@
       "score_source": "structured_codex_single_or_recheck",
       "merge_reason": "Direct preference-construction neighbor arXiv:2606.30863v2. Keep only as a measurement protocol separating in-loop agreement from frozen exogenous preference evaluation.",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
-      "next_minimal_validation": "Do not promote as a mechanism. Keep only a protocol comparing targeted, sham, oracle and frozen-exogenous no-query evaluation."
+      "next_minimal_validation": "Do not promote as a mechanism. Keep only a protocol comparing targeted, sham, oracle and frozen-exogenous no-query evaluation.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "RWD-JITTER",
@@ -105,7 +112,9 @@
       "score_source": "structured_codex_single_or_recheck",
       "merge_reason": "Overlaps GRPO burst-freeze/group-normalization; policy-level negative control showed no final policy degradation. Keep only as a tie-density control protocol.",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
-      "next_minimal_validation": "Do not promote. If retained as a control, run policy-level near-tie, stabilization, variance-matched and open-weight holdouts."
+      "next_minimal_validation": "Do not promote. If retained as a control, run policy-level near-tie, stabilization, variance-matched and open-weight holdouts.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "PARAM-PRESENCE-NEW",
@@ -119,7 +128,9 @@
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
       "next_minimal_validation": "Replay real/API traces with typed presence, zero/false/empty controls and a second independent adapter. Stop if the effect is ordinary serialization loss or disappears outside the mock.",
-      "evidence_update": "Cross-schema/trace gate complete: 30 seeds across JSON-RPC, flat, nested and recorded-trace schemas. Truthiness accuracy .556, presence-preserving 1.0 across all schemas. Still adapter evidence, not LLM/API task evidence."
+      "evidence_update": "Cross-schema/trace gate complete: 30 seeds across JSON-RPC, flat, nested and recorded-trace schemas. Truthiness accuracy .556, presence-preserving 1.0 across all schemas. Still adapter evidence, not LLM/API task evidence.",
+      "novelty_ranking_status": "OBSERVE",
+      "systems_watch_status": "OBSERVE"
     },
     {
       "id": "CHRONO-KEY",
@@ -137,7 +148,9 @@
       "next_minimal_validation": "No independent follow-up. Treat the learned-decoder result as a negative control unless a new asymmetric temporal-order intervention is specified.",
       "merge_reason": "Directly covered by CHRONOEXPERT/TKE-Bench. Learned tiny-decoder gate failed to transfer the toy geometry: base/orthogonal/random controls did not support a stable collinearity effect. Keep only as a negative replication protocol.",
       "nearest_aliases": "CHRONOEXPERT; TKE-Bench",
-      "strict_merge_override": true
+      "strict_merge_override": true,
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "EPG-NEW",
@@ -150,7 +163,9 @@
       ],
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
-      "next_minimal_validation": "Evaluate on real tool traces with cost-sensitive unsafe-action and task-success metrics, two model families and unseen tools. Stop if post-hoc recovery ties at equal cost."
+      "next_minimal_validation": "Evaluate on real tool traces with cost-sensitive unsafe-action and task-success metrics, two model families and unseen tools. Stop if post-hoc recovery ties at equal cost.",
+      "novelty_ranking_status": "OBSERVE",
+      "systems_watch_status": "OBSERVE"
     },
     {
       "id": "QUEUE-CENSOR-NEW",
@@ -170,7 +185,9 @@
       "next_minimal_validation": "Do not rank independently. If retained, compare timeout/renewal-bias estimators under explicit positivity and delay-model controls.",
       "evidence_update": "Round26 40-seed replay: queue mean bias about +.0076/.0061/.0066 with confidence intervals crossing zero. This is a negative calibration control; no evidence upgrade.",
       "merge_reason": "Directly covered by Time Limits in RL, Process-Verified RL timeout, Delay Complexity Dimension and Renewal Bias in Parallel Simulations. Keep only a timeout/renewal-bias audit protocol; no independent mechanism.",
-      "strict_merge_override": true
+      "strict_merge_override": true,
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "IF02-NARROW",
@@ -185,7 +202,9 @@
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
       "next_minimal_validation": "Resolve calibration instability using a preregistered cost grid, matched action quality, real/API traces and a frozen hidden-preference holdout. Stop if gains remain below the prespecified threshold.",
-      "round30_evidence_update": "60-seed replay main grid -0.082pp (CI crosses zero); unseen-cost holdout +0.843pp [0.582,1.105]pp; no-abandon gain 0; cost-independent -0.374pp; reversed-cost -1.019pp. Keep narrow OBSERVE protocol. No score or status upgrade."
+      "round30_evidence_update": "60-seed replay main grid -0.082pp (CI crosses zero); unseen-cost holdout +0.843pp [0.582,1.105]pp; no-abandon gain 0; cost-independent -0.374pp; reversed-cost -1.019pp. Keep narrow OBSERVE protocol. No score or status upgrade.",
+      "novelty_ranking_status": "OBSERVE",
+      "systems_watch_status": "OBSERVE"
     },
     {
       "id": "RARE-SPLIT-NEW",
@@ -203,7 +222,9 @@
       "next_minimal_validation": "Do not rank independently. Use only as a negative control for total-coverage loss under fixed budget.",
       "evidence_update": "Round26 40-seed replay: rare IID A=.805, B=.809, total=1.615; split-A A=.119, B=.760, total=.879. Single-target split reduced overall coverage.",
       "merge_reason": "Go-Explore and Prioritized Experience Replay cover targeted rare-event exploration. Keep only the two-mode negative-control protocol; no independent mechanism.",
-      "strict_merge_override": true
+      "strict_merge_override": true,
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "FRTR-NEW",
@@ -217,7 +238,9 @@
       ],
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
-      "next_minimal_validation": "Obtain real failure forecasts and compare early versus post-hoc recovery at matched turns and false-positive cost. Stop if no gain survives forecasting calibration."
+      "next_minimal_validation": "Obtain real failure forecasts and compare early versus post-hoc recovery at matched turns and false-positive cost. Stop if no gain survives forecasting calibration.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "UAIC-NEW",
@@ -230,7 +253,9 @@
       ],
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
-      "next_minimal_validation": "Use real turn-level or audio traces with user-agency labels, equal-harm baselines and unseen domains. Stop if gains disappear against uncertainty-only or if interruption cost dominates."
+      "next_minimal_validation": "Use real turn-level or audio traces with user-agency labels, equal-harm baselines and unseen domains. Stop if gains disappear against uncertainty-only or if interruption cost dominates.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "CAOS-NEW",
@@ -245,7 +270,9 @@
       ],
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
-      "next_minimal_validation": "Implement a tiny decoder/state estimator with paraphrase, topic-intervention and paired real-session holdouts. Stop if action ordering is not invariant to paraphrase or changes without a true intervention."
+      "next_minimal_validation": "Implement a tiny decoder/state estimator with paraphrase, topic-intervention and paired real-session holdouts. Stop if action ordering is not invariant to paraphrase or changes without a true intervention.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "AG3-02",
@@ -261,7 +288,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Existing AG3 watchlist refinement.",
       "nearest_aliases": "AG3-02",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "AP6-08",
@@ -277,7 +306,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Existing AP6 watchlist refinement. Synthetic holdout does not create a new mechanism.",
       "nearest_aliases": "AP6 recovery ownership",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "APP-ET-01",
@@ -293,7 +324,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Existing application card refinement.",
       "nearest_aliases": "APP-ET-01",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "APP-ET-02",
@@ -309,7 +342,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Existing application refinement, not a new card.",
       "nearest_aliases": "APP-ET-02",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "APP-ET-14",
@@ -325,7 +360,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Existing application card refinement.",
       "nearest_aliases": "APP-ET-14",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "APP-EVAL-CACHE",
@@ -345,7 +382,9 @@
       "nearest_aliases": "existing evaluator-cache card; ACL 2024 and EMNLP 2026 cache neighbors",
       "next_minimal_validation": "Replay a frozen real evaluator with cache-key and rubric-version logs, per-item reset causal null and external human/stateless oracle. Stop if persistent-state effect does not replicate.",
       "round33_evidence_update": "Round33 replay confirms a narrow prefix-dependent non-commutative state hypothesis: global reversal/random disagreement 31.02/31.09%, cross-rubric holdout 35.53/37.32%, rubric-keyed 27.51%, per-item reset/frozen/stateless oracle 0. Keep OBSERVE only. CPU receipt smoke proves replay integrity is implementable, not model evidence.",
-      "round34_evidence_update": "40 deterministic seeds × 360 item IDs. Persistent global/rubric/version states remain order-dependent: development disagreement 38.11/37.02/38.11%; shifted holdout 37.87/32.84/36.45%; mean absolute shifts 0.255–0.269. Per-item reset, frozen, commutative and stateless oracle controls are exactly 0. This remains a synthetic systems hypothesis."
+      "round34_evidence_update": "40 deterministic seeds × 360 item IDs. Persistent global/rubric/version states remain order-dependent: development disagreement 38.11/37.02/38.11%; shifted holdout 37.87/32.84/36.45%; mean absolute shifts 0.255–0.269. Per-item reset, frozen, commutative and stateless oracle controls are exactly 0. This remains a synthetic systems hypothesis.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "OBSERVE"
     },
     {
       "id": "APP-SD-11",
@@ -361,7 +400,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Existing application card refinement.",
       "nearest_aliases": "APP-SD-11",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "COMMITMENT-CONTROLLER",
@@ -377,7 +418,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Existing interaction controller family. Synthetic state-machine holdout only.",
       "nearest_aliases": "commitment/obligation controller family",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "IF-01",
@@ -394,7 +437,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Direct neighbors cover relational stance lock-in and user pushback. Keep only a diagnostic stance-scrub protocol.",
       "nearest_aliases": "Relational Positioning as a Measurable Risk Object; Do Simulated Users Push Back Like Real Users?; Intent Speaks Louder",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "IF-03",
@@ -412,7 +457,9 @@
       "merge_reason": "Induced preference shift and policy adaptation are covered. Retain only the narrow estimand-separation measurement protocol.",
       "nearest_aliases": "Carroll et al. ICML 2022; Routing, Cascades, and User Choice for LLMs; T2PAM",
       "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
-      "round30_evidence_update": "Raw probe gap was generated by a style confound. Style-neutral/calibrated delta +0.062pp with CI crossing zero. Keep merged evaluation warning only, no independent card or score."
+      "round30_evidence_update": "Raw probe gap was generated by a style confound. Style-neutral/calibrated delta +0.062pp with CI crossing zero. Keep merged evaluation warning only, no independent card or score.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "IF-05",
@@ -430,7 +477,9 @@
       "merge_reason": "Public neighbors cover user-assistant bias and stated-preference versus downstream behavior. Keep only the exposed-query agreement versus hidden query-family/unexposed-attribute measurement protocol.",
       "nearest_aliases": "User-Assistant Bias; When Do LLM Preferences Predict Downstream Behavior; Model-Free Preference Elicitation",
       "next_minimal_validation": "Do not promote as a mechanism. Use real user or API traces with frozen hidden preference labels.",
-      "round31_evidence_update": "60-seed three-attribute exposure replication: single-exposed hidden full=.2506, sham/no-exposure hidden approximately .126, exposed agreement remained 1.0. Retain hidden-query measurement protocol only; direct literature coverage prevents independent score."
+      "round31_evidence_update": "60-seed three-attribute exposure replication: single-exposed hidden full=.2506, sham/no-exposure hidden approximately .126, exposed agreement remained 1.0. Retain hidden-query measurement protocol only; direct literature coverage prevents independent score.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "MEM-14",
@@ -446,7 +495,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Existing memory repair-debt refinement.",
       "nearest_aliases": "MEM-14",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "MEM5-11",
@@ -462,7 +513,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Existing retrieval starvation watchlist. Explicit relevance oracle makes this protocol-only.",
       "nearest_aliases": "MEM5-11",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "RESIDUAL-REACTIVATION",
@@ -480,7 +533,9 @@
       "score_source": "negative_result",
       "merge_reason": "Tiny-decoder mechanism-specific controls were indistinguishable from matched random and overfit controls. Treat as a negative result, not a surviving mechanism.",
       "nearest_aliases": "sequential editing residual-path family",
-      "next_minimal_validation": "No independent follow-up unless a new control-separated mechanism is specified."
+      "next_minimal_validation": "No independent follow-up unless a new control-separated mechanism is specified.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "SEARCH-AGE",
@@ -496,7 +551,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Existing R7-06 refinement, not an independent card.",
       "nearest_aliases": "R7-06",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "SEM-COVER",
@@ -512,7 +569,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Existing B9-RS-20 refinement, not an independent card.",
       "nearest_aliases": "B9-RS-20",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "SFT-REPAIRABILITY",
@@ -530,7 +589,9 @@
       "merge_reason": "Matched-exposure rerun reduced the earlier .965/.862 gap to .937/.938. Earlier gain was exposure-confounded.",
       "nearest_aliases": "SFT repairability matched-exposure",
       "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
-      "round30_evidence_update": "Matched-exposure rerun remains null: approximately 0.1pp. Earlier .965/.862 difference was exposure-confounded. Keep zero-add strict merge."
+      "round30_evidence_update": "Matched-exposure rerun remains null: approximately 0.1pp. Earlier .965/.862 difference was exposure-confounded. Keep zero-add strict merge.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "STATE-QUOTIENT",
@@ -546,7 +607,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Refinement of VS2-01 partial-order quotient failure and state-aliasing seam cards. Attach only as Evidence Completion refinement; no new Idea Quality.",
       "nearest_aliases": "VS2-01; state-aliasing/latent-state seam cards",
-      "next_minimal_validation": "Keep existing VS2-01 score/status. Do not run as an independent card."
+      "next_minimal_validation": "Keep existing VS2-01 score/status. Do not run as an independent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     },
     {
       "id": "VERIFIER-SWAP",
@@ -563,7 +626,9 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Binary toy saturated and showed no swap difference. Requires a new near-tie/hidden-constraint protocol before reconsideration.",
       "nearest_aliases": "verifier transfer/noise family",
-      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card.",
+      "novelty_ranking_status": "STOP_OR_MERGE",
+      "systems_watch_status": "STOP_OR_MERGE"
     }
   ],
   "protocol_merge_notes": [
@@ -800,6 +865,18 @@
       "bp_surf_ceh_ssp": "STOP_OR_MERGE/zero-add",
       "score_changes": 0,
       "award_upgrade": false
+    },
+    "status_axis_revision": {
+      "novelty_ranking_status_counts": {
+        "STOP_OR_MERGE": 27,
+        "OBSERVE": 3
+      },
+      "systems_watch_status_counts": {
+        "STOP_OR_MERGE": 26,
+        "OBSERVE": 4
+      },
+      "app_eval_cache_novelty": "STOP_OR_MERGE",
+      "app_eval_cache_watch": "OBSERVE"
     }
   }
 }

@@ -1,9 +1,9 @@
 # 评测Idea latest central-ledger audit / 最新中央 ledger 审计
 
-- Snapshot SHA256: `25d3f3f90cd9f37d2eb5b22b15fe002e77caab4a5ce5188d014a348c25f06680`
+- Snapshot SHA256: `913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:20:02.116238+00:00`
-- Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1; narrow protocol OBSERVE: APP-EVAL-CACHE
+- Generated UTC: `2026-12-27T18:22:07.954687+00:00`
+- Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
 | ID | Idea Quality | Evidence Completion | Status | Blocking gates | Dedup / decision |
@@ -24,7 +24,7 @@
 | APP-ET-01 | missing | missing | STOP_OR_MERGE | duplicate_check | Existing application card refinement. |
 | APP-ET-02 | missing | missing | STOP_OR_MERGE | duplicate_check | Existing application refinement, not a new card. |
 | APP-ET-14 | missing | missing | STOP_OR_MERGE | duplicate_check | Existing application card refinement. |
-| APP-EVAL-CACHE | missing | missing | STOP_OR_MERGE | duplicate_check, nearest_prior_map | Refinement of the existing evaluator-cache card. The new result narrows the claim to prefix-dependent non-commutative state; it is not a generic caching mechanism. |
+| APP-EVAL-CACHE | missing | missing | **STOP_OR_MERGE (novelty) / OBSERVE (systems watch)** | cross_task_external_validity, artifact_controls, causal_intervention | Refinement of the existing evaluator-cache card. It is excluded from novelty ranking after strict dedup, while retained as a narrow synthetic systems watch hypothesis. |
 | APP-SD-11 | missing | missing | STOP_OR_MERGE | duplicate_check | Existing application card refinement. |
 | COMMITMENT-CONTROLLER | missing | missing | STOP_OR_MERGE | duplicate_check | Existing interaction controller family. Synthetic state-machine holdout only. |
 | IF-01 | missing | missing | STOP_OR_MERGE | duplicate_check, nearest_prior_map | Direct neighbors cover relational stance lock-in and user pushback. Keep only a diagnostic stance-scrub protocol. |
@@ -139,3 +139,9 @@
 ## Round34 immutable Pareto and cache replay audit
 - **BP-SURF-PATH-01**, **CEH-01** and **SSP-RA** remain `STOP_OR_MERGE/zero-add`; CPU artifacts are protocols only.
 - **APP-EVAL-CACHE** remains narrow `OBSERVE` with missing primary scores. In 40-seed replay, persistent global/rubric/version states show 32.84–38.11% disagreement across splits, while per-item reset, frozen, commutative and stateless controls are exactly 0. The result remains synthetic and needs real evaluator traces, key/version logs and an external oracle.
+
+
+## Status-axis convention
+- **Novelty ranking status** treats APP-EVAL-CACHE as `STOP_OR_MERGE`, so the primary counts are **27 STOP_OR_MERGE / 3 OBSERVE**.
+- **Systems watch status** retains APP-EVAL-CACHE as a narrow `OBSERVE` item, so the operational watch counts are **26 STOP_OR_MERGE / 4 OBSERVE**.
+- These are two views of the same ledger. They do not represent a score upgrade or a new independent card.
