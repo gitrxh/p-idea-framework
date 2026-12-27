@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "7b341431d39ce0af2a73d28d71495d932d5fa0d5298033c3613121c2e2fee59f",
     "source_last_write_utc": "2026-12-27T18:42:06.169994+00:00",
-    "snapshot_generated_utc": "2026-12-27T18:48:38.464167+00:00",
-    "scope": "Round45 strict dedup and global consistency audit",
+    "snapshot_generated_utc": "2026-12-27T18:50:57.068636+00:00",
+    "scope": "Round46 partial-fix regression strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 39,
+    "zero_add_note_count": 40,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -934,6 +934,12 @@
       "id": "ROUND40_44_GLOBAL-AUDIT",
       "decision": "CONSISTENCY_AUDIT_PASS",
       "reason": "Ten reports across Rounds 40–44 have consistent links, numbers and citations. all_pass=true and failed_checks=0. No independent card is created."
+    },
+    {
+      "round": "Round46",
+      "id": "PARTIAL-FIX-REGRESSION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Under a 20% regression race, peak partial progress is .796 while cumulative all-tests success is .399, with 97.93 regressions per seed on average. Do Modifications Made by Coding Agents..., RepoClean and SWE-EVO directly cover coding-agent regression and repair evaluation. Merge into visible-hidden, no-op/action-bias and cumulative replay audits."
     }
   ],
   "latest_update": {
@@ -1088,6 +1094,16 @@
       "all_pass": true,
       "failed_checks": 0,
       "reports_checked": "Round40-44, 10 reports",
+      "score_changes": 0
+    },
+    "round46": {
+      "new_independent_cards": 0,
+      "partial_fix_regression": "STOP_OR_MERGE/zero-add",
+      "merge_targets": [
+        "visible-hidden",
+        "no-op/action-bias",
+        "cumulative replay"
+      ],
       "score_changes": 0
     }
   }
