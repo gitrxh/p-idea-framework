@@ -259,3 +259,8 @@
 - Intersectional subgroup aggregation is `STOP_OR_MERGE/zero-add`: prevalence-specialist overall=.9315 but equal-intersection holdout=.8198 and worst=.404, while balanced control worst=.855.
 - OCR meta-reasoning is `STOP_OR_MERGE/zero-add`: forward policy overall is about .446, with deduction=1.0, induction=0 and abduction about .333.
 - All three remain regression controls. No Idea Quality, Evidence Completion, status or award field changed.
+
+
+## Round82 task-cluster confidence intervals
+- Task-cluster confidence intervals are `STOP_OR_MERGE/zero-add`: row-IID coverage is .60 on development and .4833 on holdout, while task-cluster resampling reaches .9333/.8333.
+- HTTP redirect remains `pending strict dedup` and is not scored. No Idea Quality, Evidence Completion, status or award field changed.
