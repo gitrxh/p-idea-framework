@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:25:36.424618+00:00`
+- Generated UTC: `2026-12-27T18:28:00.744740+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -155,3 +155,8 @@
 ## Round36 strict dedup
 - State-alias/stale-snapshot replay is `STOP_OR_MERGE/zero-add`. Observation-only and stale accuracies are approximately .499/.501; epoch guarding reaches 1.0 only by rejecting .499 of cases.
 - Tool provenance/cross-agent handoff dual-witness replay is `STOP_OR_MERGE/zero-add`. Independent witness, owner-substitution and sandbox-escape controls detect all 100/100 rewrites, while the mechanism family is directly covered by public provenance work.
+
+
+## Round37 revocation-race and consistency audit
+- Authorization revocation race is `STOP_OR_MERGE/zero-add`. The CPU control shows 406.8 stale check-use unauthorized effects, while commit-time/epoch guards reach zero. Public authorization-closure work directly covers the mechanism family.
+- Global consistency audit passed with 44 links, 40 targets and 23 reports. Every report has a decision and URL, and the prior all-pass assertions remain unchanged.

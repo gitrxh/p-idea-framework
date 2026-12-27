@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e",
     "source_last_write_utc": "2026-12-27T18:20:44.452394+00:00",
-    "snapshot_generated_utc": "2026-12-27T18:25:36.424618+00:00",
-    "scope": "Round36 state-alias and tool-provenance strict dedup with prior audits",
+    "snapshot_generated_utc": "2026-12-27T18:28:00.744740+00:00",
+    "scope": "Round37 revocation-race strict dedup and global consistency coverage audit",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 23,
+    "zero_add_note_count": 25,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -838,6 +838,18 @@
       "id": "TOOL-PROVENANCE-DUAL-WITNESS",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Self-attested provenance chain can rewrite itself, while independent witness, owner substitution and sandbox escape controls detect 100/100. TraceGate, Epistemic Guard, Hearsay and Actions with Receipts directly cover the mechanism family."
+    },
+    {
+      "round": "Round37",
+      "id": "REVOCATION-RACE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "CPU stale check-use control produced 406.8 unauthorized effects, while commit-time/epoch guards reduced effects to zero. Authorization Closure Graph, Revocation Is Not Complete at Receipt and Rethinking Access Control for AI Agents directly cover the mechanism family. Keep only a security regression protocol."
+    },
+    {
+      "round": "Round37",
+      "id": "GLOBAL-CONSISTENCY-COVERAGE",
+      "decision": "CONSISTENCY_AUDIT_PASS",
+      "reason": "44 links across 40 targets and 23 reports all have decisions and URLs. Round32 assertions remain all_pass. This is provenance/completeness validation and creates no independent idea or score."
     }
   ],
   "latest_update": {
@@ -920,6 +932,12 @@
       "new_independent_cards": 0,
       "state_alias_stale_snapshot": "STOP_OR_MERGE/zero-add",
       "tool_provenance_dual_witness": "STOP_OR_MERGE/zero-add",
+      "score_changes": 0
+    },
+    "round37": {
+      "new_independent_cards": 0,
+      "revocation_race": "STOP_OR_MERGE/zero-add",
+      "global_consistency": "all_pass, 44 links, 40 targets, 23 reports",
       "score_changes": 0
     }
   }
