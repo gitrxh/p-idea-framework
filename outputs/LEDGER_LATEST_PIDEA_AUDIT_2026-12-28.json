@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "25d3f3f90cd9f37d2eb5b22b15fe002e77caab4a5ce5188d014a348c25f06680",
     "source_last_write_utc": "2026-12-27T17:54:51.024621+00:00",
-    "snapshot_generated_utc": "2026-12-27T18:07:09.964120+00:00",
-    "scope": "Round30 strict evidence refresh with PCFC HCRC proxy and prior zero-add notes",
+    "snapshot_generated_utc": "2026-12-27T18:09:44.105106+00:00",
+    "scope": "Round31 strict evidence refresh with prior zero-add notes",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 10
+    "zero_add_note_count": 12
   },
   "rows": [
     {
@@ -423,7 +423,8 @@
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Public neighbors cover user-assistant bias and stated-preference versus downstream behavior. Keep only the exposed-query agreement versus hidden query-family/unexposed-attribute measurement protocol.",
       "nearest_aliases": "User-Assistant Bias; When Do LLM Preferences Predict Downstream Behavior; Model-Free Preference Elicitation",
-      "next_minimal_validation": "Do not promote as a mechanism. Use real user or API traces with frozen hidden preference labels."
+      "next_minimal_validation": "Do not promote as a mechanism. Use real user or API traces with frozen hidden preference labels.",
+      "round31_evidence_update": "60-seed three-attribute exposure replication: single-exposed hidden full=.2506, sham/no-exposure hidden approximately .126, exposed agreement remained 1.0. Retain hidden-query measurement protocol only; direct literature coverage prevents independent score."
     },
     {
       "id": "MEM-14",
@@ -687,6 +688,18 @@
       "id": "SFT-REPAIRABILITY-ROUND30",
       "decision": "ZERO_ADD",
       "reason": "Matched-exposure rerun is approximately 0.1pp and the earlier gain was exposure-confounded. No independent mechanism or score upgrade."
+    },
+    {
+      "round": "Round31",
+      "id": "IF05-EXPOSURE-REPLICATION",
+      "decision": "ZERO_ADD",
+      "reason": "Single-exposed hidden full=.2506 versus sham/no-exposure approximately .126 with exposed agreement 1.0. User-Assistant Bias, 2602.18971, Model-Free Preference Elicitation and CoShop directly cover the mechanism family. Keep only hidden-query measurement protocol."
+    },
+    {
+      "round": "Round31",
+      "id": "CONTINUAL-REPLAY-STYLE-KL",
+      "decision": "ZERO_ADD",
+      "reason": "Continual replay/style-KL proposal is covered by Experience Replay, representational drift and instruction-tuning limitations. No independent mechanism or score change."
     }
   ],
   "latest_update": {
@@ -716,6 +729,12 @@
       "if03": "style-confounded raw gap removed, merged warning only",
       "sft_repairability": "matched-exposure ~0.1pp, zero-add",
       "new_independent_cards": 0
+    },
+    "round31": {
+      "new_independent_cards": 0,
+      "score_changes": 0,
+      "if05": "measurement protocol only",
+      "continual_replay_style_kl": "zero-add"
     }
   }
 }
