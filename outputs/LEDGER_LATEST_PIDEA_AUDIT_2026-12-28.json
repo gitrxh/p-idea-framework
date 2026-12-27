@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:33:38.252751+00:00",
-    "scope": "Round60 compaction reference shadowing strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:36:46.418748+00:00",
+    "scope": "Round61 evolving requirements cumulative-state strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 75,
+    "zero_add_note_count": 76,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1152,6 +1152,12 @@
       "id": "COMPACTION-REFERENCE-SHADOWING",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Naive summary continuation success=.6029, state retention=.7188 and stale=.1946; state-anchor success=.9178 and stale=.0418, with 56.6% token reduction but 39.7pp success loss versus full history. Compact-Bench, MemTrace, AutoCompact and CompactionBench directly cover the family. Merge into existing NEW-R7-02 compaction reference shadowing card."
+    },
+    {
+      "round": "Round61",
+      "id": "EVOLVING-REQUIREMENTS-CUMULATIVE-STATE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Latest-only rate=.9517 and cumulative=.9516, but prior preservation is .4213 versus .9390, cumulative success=.4132 versus .8947 and regressions=.9281 versus .0628. FeatureLoop and SWE-RPG directly cover evolving coding requirements. Merge into evolving coding requirements regression."
     }
   ],
   "latest_update": {
@@ -1468,6 +1474,11 @@
     "round60": {
       "new_independent_cards": 0,
       "compaction_reference_shadowing": "merged into NEW-R7-02, STOP_OR_MERGE/zero-add",
+      "score_changes": 0
+    },
+    "round61": {
+      "new_independent_cards": 0,
+      "evolving_requirements": "STOP_OR_MERGE/zero-add",
       "score_changes": 0
     }
   },
