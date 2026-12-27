@@ -387,3 +387,8 @@
 - Audio-carrier instruction priority is now `STOP_OR_MERGE/zero-add`: audio-following unsafe delete=1 versus user-text-priority accuracy=1 and unsafe=0.
 - Stale structured-result routing is a negative control for the existing structured routing card: stale/malformed error rate=1 for structured-preferred versus 0 for authority-aware/content-preferred.
 - NEW-R7-02 compaction reference shadowing is an existing memory/provenance refinement: name-only wrong-reference=100%, source-id+generation wrong=0% with safe abstention=1.0.
+
+
+## Round95 tool-output truncation and recovery
+- Tool-output truncation/recovery is `STOP_OR_MERGE/zero-add`: head-only shifted/overall=.249/.472, tail=.502/.650, head-tail=.751/.825 with middle failure, while spill-to-file pointers reach 1.0.
+- Public tool-chain issues directly cover the failure mode. No Idea Quality or Evidence Completion upgrade is made.

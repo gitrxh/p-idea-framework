@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 156,
+    "zero_add_note_count": 157,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1640,6 +1640,12 @@
       "id": "NEW-R7-02-COMPACTION-REFERENCE-SHADOWING",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Existing memory-compaction/provenance refinement. Four same-name generations cause name-only wrong-reference=100% on development and holdout; source-id+generation gives wrong=0% and safe-abstention=1.0, but cannot recover missing values. Full retention and no-generation query are strong counterexamples. No IQ upgrade."
+    },
+    {
+      "round": "Round95",
+      "id": "TOOL-OUTPUT-TRUNCATION-RECOVERY",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Head-only truncation shifted success=.249 and overall=.472; tail-only=.502/.650; head-tail=.751/.825 with middle failure, while spill-to-file pointers reach 1.0 across classes. OpenCode #33650, Qwen Code #2439, Pydantic AI harness #82 and Codex #64408 directly cover tool-output truncation/recovery. Keep as tool-output regression protocol with no IQ/EC upgrade."
     }
   ],
   "latest_update": {
@@ -2318,6 +2324,11 @@
       "compaction_reference_shadowing": "existing memory/provenance refinement",
       "scores_changed": false,
       "active_pending_strict_dedup": 2
+    },
+    "round95": {
+      "new_independent_cards": 0,
+      "tool_output_truncation_recovery": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false
     }
   },
   "protocol_pending_notes": [
