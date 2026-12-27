@@ -339,3 +339,8 @@
 - Reference-frame perspective is `STOP_OR_MERGE/zero-add`: camera development=1, allocentric/hypothetical holdout=0, requested-frame=1 and shuffled-frame=.2498.
 - Copy-on-Write Branch Isolation is an existing-card evidence refinement: shallow contamination=100% versus 0% for copy-on-write/deep copy, with no IQ/EC upgrade.
 - BATCH016 block-alternating is `STOP_OR_MERGE/zero-add`. Provisional IQ=63 and EC=18 are excluded from the main table and cannot support BP/Oral.
+
+
+## NEW-R6-E04 handoff canonicalization
+- NEW-R6-E04 is an existing-card evidence refinement and remains `STOP_OR_MERGE/zero-add`. Naive handoff is wrong=100%, explicit canonical mapping reaches success=1, while duplicate-alias conflict holdout leaves canonical success=.80.
+- The map is provided rather than inferred. No new IQ/EC score or independent card is created.

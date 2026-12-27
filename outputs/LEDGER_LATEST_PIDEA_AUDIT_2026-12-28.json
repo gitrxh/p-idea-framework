@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 143,
+    "zero_add_note_count": 144,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1561,6 +1561,12 @@
       "id": "BLOCK-ALTERNATING",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Coupled target+1 final loss is 1.0 with simultaneous updates versus .0975 alternating; target-1 is .0975 for both, and uncoupled cases converge. Nakamura BCSC 2021, SAMT 2026 and ALBERT/layer-sharing directly cover the mechanism. Provisional IQ=63 and EC=18 are protocol-only, excluded from the main table and not eligible for BP/Oral."
+    },
+    {
+      "round": "NEW-R6-E04",
+      "id": "NEW-R6-E04-HANDOFF-CANONICALIZATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "CPU sanity and existing-card evidence refinement. With disjoint/random parameter orders, naive handoff is wrong=100%; explicit canonical mapping has dev/hold wrong=0 and success=1. Duplicate-alias conflict holdout remains canonical wrong=20%, success=.80, while oracle slot mapping=1.0. The canonical map is provided rather than inferred, and shared naming/schema work directly covers the family. No IQ upgrade or independent card."
     }
   ],
   "latest_update": {
@@ -2153,6 +2159,16 @@
       "block_alternating_provisional_ec": 18,
       "scores_changed": false,
       "major_or_oral": false
+    },
+    "new_r6_e04": {
+      "new_independent_cards": 0,
+      "decision": "STOP_OR_MERGE/zero-add",
+      "evidence_update": "existing schema canonicalization card only",
+      "duplicate_alias_conflict_holdout": {
+        "canonical_wrong": 0.2,
+        "canonical_success": 0.8
+      },
+      "scores_changed": false
     }
   },
   "protocol_pending_notes": [
