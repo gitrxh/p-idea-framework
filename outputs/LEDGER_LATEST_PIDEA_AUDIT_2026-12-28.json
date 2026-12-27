@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "2bae3f09bafe71388a0f0bd2aaa3f3847dd1a62b09cab237d291628350882bd7",
     "source_last_write_utc": "2026-12-27T17:36:32.056607+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:38:16.786711+00:00",
-    "scope": "30 independent cards plus PCFC negative controls, protocol merges and zero-add notes",
+    "snapshot_generated_utc": "2026-12-27T17:40:45.470998+00:00",
+    "scope": "30 independent cards plus Round26 queue/rare negative controls, protocol merge and zero-add notes",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -30,8 +30,8 @@
         "max": 68.0
       },
       "evidence_completion_score": {
-        "min": 23.5,
-        "median": 35.0,
+        "min": 20.0,
+        "median": 30.0,
         "max": 71.0
       }
     },
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 1,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 4
+    "zero_add_note_count": 5
   },
   "rows": [
     {
@@ -153,7 +153,7 @@
       "id": "QUEUE-CENSOR-NEW",
       "title": "Informative verifier-queue censoring",
       "idea_quality_score": 58.0,
-      "evidence_completion_score": 27.0,
+      "evidence_completion_score": 20.0,
       "status": "OBSERVE",
       "blocking_gates": [
         "cross_task_external_validity",
@@ -162,8 +162,8 @@
       ],
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
-      "next_minimal_validation": "Do not upgrade. Re-run with explicit positivity diagnostics, a correctly specified delay model, a strong censoring baseline and an independent implementation; stop if correction remains ineffective.",
-      "evidence_update": "Round8 age/length correction failed to reduce FIFO bias: W=80 -0.01571 to -0.01549 versus random -0.00053; W=20 -0.08875 to -0.08803 with support-set failure. Simple propensity correction is valid only with positive inclusion probability in every length stratum and a correct delay model."
+      "next_minimal_validation": "Keep low evidence. Require a correctly specified delay model, positivity diagnostics and real/open-weight replay before revisiting.",
+      "evidence_update": "Round26 40-seed replay: queue mean bias about +.0076/.0061/.0066 with confidence intervals crossing zero. This is a negative calibration control; no evidence upgrade."
     },
     {
       "id": "IF02-NARROW",
@@ -183,14 +183,15 @@
       "id": "RARE-SPLIT-NEW",
       "title": "Rare-event milestone splitting",
       "idea_quality_score": 56.5,
-      "evidence_completion_score": 40.0,
+      "evidence_completion_score": 25.0,
       "status": "OBSERVE",
       "blocking_gates": [
         "cross_task_external_validity"
       ],
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
-      "next_minimal_validation": "Add single-mode and two-mode negative controls under equal token budget, then test a tiny decoder with unseen rare-event modes. Stop if total coverage drops or gains vanish without a known target."
+      "next_minimal_validation": "Keep only as a negative-control protocol. Stop general claims unless multi-mode coverage improves under equal budget.",
+      "evidence_update": "Round26 40-seed replay: rare IID A=.805, B=.809, total=1.615; split-A A=.119, B=.760, total=.879. Single-target split reduced overall coverage."
     },
     {
       "id": "FRTR-NEW",
@@ -608,6 +609,11 @@
       "id": "ROUND25-INTERACTION",
       "decision": "ZERO_ADD",
       "reason": "PSIT/private working memory, user-turn generation, dynamic user-state, adaptive planning, multi-turn tool dialogue and participant perspective all have direct public coverage or existing local protocol families. No independent interaction mechanism admitted."
+    },
+    {
+      "id": "INTERACTION_REFERENCE_GROUNDING",
+      "decision": "ZERO_ADD",
+      "reason": "Paired-world interaction reference grounding is directly covered by CoRG, benchmark/common-ground, TurnFlow and State-Grounded Conditioning. No independent mechanism admitted."
     }
   ]
 }
