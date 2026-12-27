@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `25d3f3f90cd9f37d2eb5b22b15fe002e77caab4a5ce5188d014a348c25f06680`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:09:44.105106+00:00`
+- Generated UTC: `2026-12-27T18:13:59.084588+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -123,3 +123,8 @@
 ## Round31 evidence refresh
 - **IF-05** remains a measurement protocol only. Across 60 seeds, single-exposed hidden full=.2506 versus sham/no-exposure approximately .126, while exposed agreement stayed 1.0. Public neighbors directly cover the mechanism family.
 - **Continual replay/style-KL** is `ZERO_ADD` under Experience Replay, representational drift and instruction-tuning limitations coverage.
+
+
+## Round32 consistency audit
+- **27/27 numeric and text assertions passed.** IF02, IF03, QUEUE, authority, GRPO and SFT records are consistent, with direct literature links completed.
+- Ledger completeness found no missed upgradeable independent card. BP-00..BP-04, BP-SURF-PATH, CEH and SSP-RA remain zero-add or replication protocols. APP-EVAL-CACHE remains a narrow `OBSERVE` item. External evidence gates still block Best Paper/Oral status.
