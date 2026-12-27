@@ -86,6 +86,31 @@ def validate_card(card: Any) -> list[str]:
     scope = card.get("scope")
     if "scope" in card and not isinstance(scope, dict):
         errors.append("scope must be an object")
+    idea_type = card.get("idea_type")
+    execution_mode = card.get("execution_mode")
+    if idea_type is not None and idea_type not in {"research", "application"}:
+        errors.append("idea_type must be research or application")
+    if execution_mode is not None and execution_mode not in {"code_only", "interactive_demo", "mixed"}:
+        errors.append("execution_mode must be code_only, interactive_demo, or mixed")
+    # Application ideas have a code-only execution contract. A live or
+    # hardware demonstration is deliberately excluded from evidence gates.
+    if idea_type == "application" or execution_mode == "code_only":
+        if execution_mode != "code_only":
+            errors.append("application cards require execution_mode=code_only")
+        audit = card.get("application_audit")
+        required_audit = ("runnable_script", "inputs", "metrics", "baselines", "negative_controls", "stop_conditions")
+        if not isinstance(audit, dict):
+            errors.append("application cards require application_audit")
+        else:
+            for field in required_audit:
+                value = audit.get(field)
+                if field == "runnable_script":
+                    if not isinstance(value, dict) or not isinstance(value.get("path"), str) or not value.get("path") or not isinstance(value.get("command"), str) or not value.get("command"):
+                        errors.append("application_audit.runnable_script requires path and command")
+                elif not isinstance(value, list) or not value or not all(isinstance(item, str) and item.strip() for item in value):
+                    errors.append(f"application_audit.{field} must be a non-empty string array")
+            if audit.get("hardware_demo_required", False) is not False:
+                errors.append("application_audit.hardware_demo_required must be false")
     return errors
 
 
@@ -309,6 +334,8 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
         "gates": gates, "scope": card.get("scope", {}) or {},
         "reviewer_disagreement": _reviewer_disagreement(card),
         "input_validation": {"valid": not input_errors, "errors": input_errors},
+        "execution_mode": card.get("execution_mode"),
+        "application_audit": card.get("application_audit") if card.get("idea_type") == "application" or card.get("execution_mode") == "code_only" else None,
         "score_is_not_p_accept": True,
     }
     # Preserve provenance from batch ledger adapters so missingness, claimed
@@ -363,7 +390,7 @@ def template() -> dict[str, Any]:
         "dimensions": {name: {"status": "missing", "score": None, "evidence": []} for name in WEIGHTS if name != "novelty"},
         "gates": {gate: "unknown" for gate in GATES},
         "scope": {"model_families": 0, "task_families": 0, "independent_dimensions": 0, "independent_holdout": False, "causal_intervention": False, "strong_baseline": False},
-        "reviewers": [],
+        "reviewers": [], "idea_type": "research",
     }
 
 

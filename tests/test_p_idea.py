@@ -62,6 +62,32 @@ class PIdeaTests(unittest.TestCase):
         result = p_idea.score_card(value)
         self.assertEqual(result["status_layers"]["score_quality"], "novelty_only_unvalidated")
 
+    def test_application_card_requires_code_only_audit_contract(self):
+        value = card(idea_type="application", execution_mode="code_only")
+        result = p_idea.score_card(value)
+        self.assertFalse(result["input_validation"]["valid"])
+        self.assertIn("application cards require application_audit", result["input_validation"]["errors"])
+        self.assertEqual(result["status"], "STOP_OR_MERGE")
+
+    def test_application_card_accepts_code_only_contract_without_hardware_demo(self):
+        value = card(
+            idea_type="application",
+            execution_mode="code_only",
+            application_audit={
+                "runnable_script": {"path": "scripts/run.py", "command": "python scripts/run.py --input fixture.json"},
+                "inputs": ["fixture.json"],
+                "metrics": ["macro_f1"],
+                "baselines": ["majority baseline"],
+                "negative_controls": ["shuffled labels"],
+                "stop_conditions": ["stop if baseline is not exceeded"],
+                "hardware_demo_required": False,
+            },
+        )
+        result = p_idea.score_card(value)
+        self.assertTrue(result["input_validation"]["valid"])
+        self.assertEqual(result["execution_mode"], "code_only")
+        self.assertEqual(result["application_audit"]["runnable_script"]["path"], "scripts/run.py")
+
     def test_alias_causal_intervention_keeps_old_cards_usable(self):
         value = card(gates={"causal_intervention": "pass"})
         result = p_idea.score_card(value)

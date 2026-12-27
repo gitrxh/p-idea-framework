@@ -40,6 +40,7 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 - ledger 转换只做 alias/merge 候选提示，不自动合并。重复机制必须人工复核后再决定是否合并。
 - `check_report_score_consistency.py` 只把明确标为 `IdeaScore` 的值与 machine `idea_score` 比较。旧版 `P-Idea score` 单独记录为 warning，不与 `idea_score` 混算。
 - fast-pretrain 报告的实际检查结果保存在 `outputs/FAST_PRETRAIN_SCORE_CONSISTENCY.json`，其中 20 个旧版 `P-Idea score` 只作为 warning。
+- 应用型卡片可设置 `idea_type: application`。这类卡片必须使用 `execution_mode: code_only`，并填写 `application_audit` 中的 `runnable_script`、`inputs`、`metrics`、`baselines`、`negative_controls` 和 `stop_conditions`。`hardware_demo_required` 必须为 `false`。实机演示不是 evidence gate。
 
 ## 硬门槛和状态
 

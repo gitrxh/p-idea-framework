@@ -240,6 +240,105 @@
       "items": {
         "type": "object"
       }
+    },
+    "idea_type": {
+      "type": "string",
+      "enum": [
+        "research",
+        "application"
+      ],
+      "description": "Application cards must use execution_mode=code_only and application_audit."
+    },
+    "execution_mode": {
+      "type": "string",
+      "enum": [
+        "code_only",
+        "interactive_demo",
+        "mixed"
+      ],
+      "description": "Execution contract. Application cards use code_only. Interactive demonstration is not an evidence gate."
+    },
+    "application_audit": {
+      "type": "object",
+      "description": "Required audit contract for application cards. It must be runnable entirely in code. It is not a scientific evidence gate by itself.",
+      "required": [
+        "runnable_script",
+        "inputs",
+        "metrics",
+        "baselines",
+        "negative_controls",
+        "stop_conditions"
+      ],
+      "properties": {
+        "runnable_script": {
+          "type": "object",
+          "required": [
+            "path",
+            "command"
+          ],
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "command": {
+              "type": "string",
+              "minLength": 1
+            },
+            "expected_outputs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "inputs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "metrics": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "baselines": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "negative_controls": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "stop_conditions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "hardware_demo_required": {
+          "type": "boolean",
+          "const": false,
+          "description": "Hardware or live demonstration is never required for this audit contract."
+        }
+      }
     }
   },
   "$defs": {

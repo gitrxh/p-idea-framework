@@ -1,0 +1,128 @@
+{
+  "id": "APP-CODE-001",
+  "title": "Code-only workflow regression detector",
+  "domain": "LLM application workflow",
+  "claim": "A deterministic script can detect workflow regressions under fixed input fixtures before deployment.",
+  "stage": "idea",
+  "closest_prior": [
+    {
+      "citation": "workflow regression testing",
+      "delta": "Adds explicit negative controls and a code-only stop contract",
+      "evidence": "local reference placeholder"
+    },
+    {
+      "citation": "workflow regression testing",
+      "delta": "Adds explicit negative controls and a code-only stop contract",
+      "evidence": "local reference placeholder"
+    },
+    {
+      "citation": "workflow regression testing",
+      "delta": "Adds explicit negative controls and a code-only stop contract",
+      "evidence": "local reference placeholder"
+    }
+  ],
+  "novelty": {
+    "routing_mode": "strict_novelty_ruler",
+    "core": {
+      "new_problem": 0,
+      "new_paradigm": 0,
+      "insight": 0,
+      "new_scenario": 0,
+      "new_algorithm": 0,
+      "field_impact": 0
+    },
+    "pioneer_bonus": 0,
+    "penalties": {
+      "textbook_assembly_exercise": 0,
+      "artificial_closed_assumption_tautology": 0,
+      "zero_gain_overcomplexity": 0
+    }
+  },
+  "dimensions": {
+    "mechanism": {
+      "status": "missing",
+      "score": null,
+      "evidence": []
+    },
+    "falsifiability": {
+      "status": "missing",
+      "score": null,
+      "evidence": []
+    },
+    "evidence_readiness": {
+      "status": "missing",
+      "score": null,
+      "evidence": []
+    },
+    "breadth": {
+      "status": "missing",
+      "score": null,
+      "evidence": []
+    },
+    "baseline_separation": {
+      "status": "missing",
+      "score": null,
+      "evidence": []
+    },
+    "feasibility": {
+      "status": "missing",
+      "score": null,
+      "evidence": []
+    }
+  },
+  "gates": {
+    "duplicate_check": "unknown",
+    "nearest_prior_map": "unknown",
+    "mechanism_causality": "unknown",
+    "causal_intervention": "unknown",
+    "falsifiability": "unknown",
+    "negative_control": "unknown",
+    "independent_holdout": "unknown",
+    "cross_task_external_validity": "unknown",
+    "strong_baseline": "unknown",
+    "artifact_controls": "unknown",
+    "reproducibility": "unknown"
+  },
+  "scope": {
+    "model_families": 0,
+    "task_families": 0,
+    "independent_dimensions": 0,
+    "independent_holdout": false,
+    "causal_intervention": false,
+    "strong_baseline": false
+  },
+  "reviewers": [],
+  "idea_type": "application",
+  "execution_mode": "code_only",
+  "application_audit": {
+    "runnable_script": {
+      "path": "scripts/run_regression.py",
+      "command": "python scripts/run_regression.py --input fixtures/ --output outputs/metrics.json",
+      "expected_outputs": [
+        "outputs/metrics.json"
+      ]
+    },
+    "inputs": [
+      "versioned JSON fixtures",
+      "frozen model-response fixtures"
+    ],
+    "metrics": [
+      "regression recall",
+      "false-positive rate",
+      "runtime"
+    ],
+    "baselines": [
+      "majority decision",
+      "existing rule-based checker"
+    ],
+    "negative_controls": [
+      "shuffled labels",
+      "irrelevant input perturbation"
+    ],
+    "stop_conditions": [
+      "stop if recall does not exceed the strongest baseline",
+      "stop if false-positive rate exceeds the preset limit"
+    ],
+    "hardware_demo_required": false
+  }
+}

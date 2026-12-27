@@ -117,6 +117,10 @@ CLI 输出的 `status_layers` 会显式记录 `failed_gates`、`unknown_gates`�
 
 未能从 ledger 明确分类时记为 `unclassified`。转换器只报告 token overlap 的 alias/merge 候选，不自动删除或合并任何方向。候选卡的分数保持 `missing`，门槛保持 `unknown`，直到有明确证据写回卡片。
 
+### 应用型 idea 的 code-only 执行合同
+
+应用型卡片使用 `idea_type: application` 和 `execution_mode: code_only`。卡片必须提供 `application_audit`，其中包含可运行脚本的路径与命令、输入、指标、baseline、负对照和停止条件。这个合同用于确保 idea 可以用脚本和固定输入完成离线验证。`hardware_demo_required` 必须为 `false`，实机演示不属于 evidence gate，也不会因为没有演示而自动降低证据等级。应用价值和安全/评测价值仍在不同字段中分别记录。
+
 ### v0.2 revision note
 
 `closest_prior.minItems = 3` 是结构约束，不等于已经找到三条证据充分的近邻工作。ledger 转换器会记录真实的 `closest_prior_source_count` 和占位数量。建议增加 `evaluation_surface` 字段，显式记录模型家族、任务家族和第三独立维度。字段缺失时保持 `status: missing`。
