@@ -1,6 +1,6 @@
-# P-Idea v0.3
+# Idea-Benchmark v0.4
 
-P-Idea 是面向大模型研究 idea 的离线前置筛选器。它把 P-Accept 4.2 的创新性部分拆成 `p_accept_innovation.score_0_10`，再结合机制、可证伪性、证据准备度、跨任务有效性、强基线和可复现性给出资源决策分数。
+Idea-Benchmark 是面向大模型研究 idea 的离线前置筛选器。它保留 P-Idea 作为兼容协议名称，把 P-Accept 4.2 的创新性部分拆成 `p_accept_innovation.score_0_10`，再结合机制、可证伪性、证据准备度、跨任务有效性、强基线和可复现性给出资源决策分数。
 
 P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备好目标 venue 后，才单独运行 P-Accept。
 
@@ -22,6 +22,8 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 ```
 
 `score` 接受一个对象或对象数组。`batch` 明确要求批量输入。`compare` 会先评分，再输出每一对 idea 的分差和诊断性胜者。所有命令均只读本地 JSON，不调用模型或网络。
+
+产品名是 **Idea-Benchmark**。命令 `p-idea` 和字段中的 `P-Idea` 名称继续保留，以兼容已有评分卡和脚本。
 
 ## 评分卡约定
 

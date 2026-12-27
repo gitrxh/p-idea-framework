@@ -14,7 +14,8 @@ import statistics
 from pathlib import Path
 from typing import Any, Iterable
 
-VERSION = "P-Idea v0.3"
+PRODUCT_NAME = "Idea-Benchmark"
+VERSION = "Idea-Benchmark v0.4 (P-Idea compatible)"
 MAX_DIMENSION_SCORE = 5.0
 WEIGHTS: dict[str, float] = {
     "novelty": 25.0,
@@ -742,7 +743,7 @@ def template() -> dict[str, Any]:
 
 
 def main(argv: Iterable[str] | None = None) -> None:
-    parser = argparse.ArgumentParser(prog="p-idea", description="Offline LLM research-idea triage. Never outputs P(Accept).")
+    parser = argparse.ArgumentParser(prog="idea-benchmark", description="Idea-Benchmark offline LLM research-idea triage. Never outputs P(Accept).")
     sub = parser.add_subparsers(dest="command", required=True)
     for name, help_text in (("score", "score one card or a JSON array"), ("batch", "score a JSON array of cards"), ("compare", "score cards and emit all pairwise comparisons")):
         cmd = sub.add_parser(name, help=help_text); cmd.add_argument("--input", required=True); cmd.add_argument("--output", required=True); cmd.add_argument("--no-sensitivity", action="store_true")

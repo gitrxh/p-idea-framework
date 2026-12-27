@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Idea-Benchmark independent expert annotation",
+  "type": "object",
+  "required": ["id", "year", "blind_input", "annotation"],
+  "properties": {
+    "id": {"type": "string"},
+    "year": {"type": "integer", "enum": [2026, 2027]},
+    "blind_input": {"type": "object", "required": ["title", "abstract", "keywords"]},
+    "annotation": {
+      "type": "object",
+      "required": ["annotator_type", "originality", "contribution", "confidence"],
+      "properties": {
+        "annotator_type": {"type": "string", "enum": ["human_expert", "codex_expert_proxy"]},
+        "annotator_id": {"type": ["string", "null"]},
+        "originality": {"type": ["number", "null"], "minimum": 0, "maximum": 5},
+        "contribution": {"type": ["number", "null"], "minimum": 0, "maximum": 5},
+        "mechanism_specificity": {"type": ["number", "null"], "minimum": 0, "maximum": 5},
+        "confidence": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "rationale": {"type": ["string", "null"]},
+        "evidence_refs": {"type": "array"}
+      }
+    },
+    "held_out_targets": {"type": "null"}
+  }
+}

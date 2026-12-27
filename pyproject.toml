@@ -3,8 +3,8 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "p-idea"
-version = "0.2.0"
+name = "idea-benchmark"
+version = "0.4.0"
 description = "Evidence-grounded triage for LLM research ideas"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -13,6 +13,7 @@ authors = [{name = "Zhang Ranxu"}]
 dependencies = []
 
 [project.scripts]
+idea-benchmark = "p_idea:main"
 p-idea = "p_idea:main"
 
 [tool.setuptools]
