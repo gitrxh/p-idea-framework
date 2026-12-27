@@ -1,6 +1,6 @@
 # P-Idea v0.3 dual-axis re-evaluation
 
-Snapshot date 2026-12-27. This report re-scores the richest available card representation per ID from the four idea-factory output roots plus the current ledger envelope.
+Snapshot date 2026-12-27. This report re-scores the richest available card representation per ID from the four idea-factory output roots, the batch7 pretrain work envelope, and the current ledger envelope.
 
 ## Why the axes changed
 
@@ -12,31 +12,34 @@ The legacy composite mixed idea quality and evidence completion. A promising ide
 
 ## Unified re-evaluation
 
-- Card occurrences: 1,662
-- Unique IDs after selection: 1,221
+- Card occurrences: 1,767
+- Unique IDs after selection: 1,271
 - Selection rule: prefer the representation with the most rated dimensions, then explicit novelty and required provenance fields
 - Invalid selected cards: 166
-- Application cards: 100
-- Application cards with `execution_mode=code_only`: 100
+- Application cards included: 150
+- Application cards with `execution_mode=code_only`: 150
 - Hardware demonstration requirement: not used as an evidence gate
+- Batch7 application cards: included through `fast-pretrain-idea-factory/work/batch7_apps.json` after normalization from the legacy application envelope
+- VLM application expansion: 48-card manifest is pending input because it has no complete P-Idea cards. No scores were fabricated for it
+- VLM manifest status: pending input only, excluded from the 1,271 scored IDs
 
 ### Axis distributions
 
 | Axis | Min | Median | Mean | Max |
 |---|---:|---:|---:|---:|
-| Idea quality | 0 | 0 | 30.605 | 90 |
-| Evidence completion | 0 | 0 | 3.137 | 17.5 |
+| Idea quality | 0 | 43.53 | 32.34 | 90 |
+| Evidence completion | 0 | 0 | 3.013 | 17.5 |
 
 ### Status distribution
 
 | Status | Count |
 |---|---:|
-| `IDEA_PROMISING_EVIDENCE_MISSING` | 231 |
+| `IDEA_PROMISING_EVIDENCE_MISSING` | 281 |
 | `STOP_OR_MERGE` | 990 |
 
 ### Useful strata
 
-- Top quality with evidence missing: 339 cards
+- Top quality with evidence missing: 389 cards
 - Evidence high with ordinary idea quality: 0 cards
 - Both axes high but blocked: 0 cards in the unified collection
 - Novelty-only unvalidated: 313 cards

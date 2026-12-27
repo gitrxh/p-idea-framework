@@ -22,7 +22,43 @@ def load(path: Path) -> list[dict]:
         return payload
     if isinstance(payload, dict) and isinstance(payload.get("cards"), list):
         return payload["cards"]
+    if isinstance(payload, dict) and isinstance(payload.get("ideas"), list):
+        return [_normalize_application_legacy(row) for row in payload["ideas"]]
     raise ValueError("input must be a list or cards envelope")
+
+
+def _normalize_application_legacy(row: dict) -> dict:
+    """Map the batch7 application envelope without inventing evidence."""
+    if isinstance(row.get("dimensions"), dict):
+        return row
+    legacy = row.get("local_idea_score_v1", {}) or {}
+    details = legacy.get("dimension_details", {}) or {}
+    dims = {}
+    for name in ("mechanism", "falsifiability", "evidence_readiness", "breadth", "baseline_separation", "feasibility"):
+        cell = details.get(name, {}) or {}
+        dims[name] = {"status": cell.get("status", "missing"), "score": cell.get("score"), "evidence": []}
+    novelty_score = legacy.get("novelty")
+    novelty = {"routing_mode": "fallback_default", "benchmark_axes": {"legacy_novelty_score": novelty_score} if isinstance(novelty_score, (int, float)) else {}, "pioneer_bonus": 0, "penalties": {}}
+    audit = {
+        "runnable_script": {"path": row.get("code_entry", "batch7/application_runner.py"), "command": row.get("code_entry", "python application_runner.py")},
+        "inputs": [str(row.get("input_data", "input fixture"))],
+        "metrics": [str(row.get("output_metrics", "output metrics"))],
+        "baselines": [str(row.get("baseline", "baseline"))],
+        "negative_controls": [str(row.get("negative_control", "negative control"))],
+        "stop_conditions": [str(row.get("stop_condition", "stop condition"))],
+        "hardware_demo_required": False,
+    }
+    neighbors = row.get("nearest_neighbors") or ["legacy batch7 prior"]
+    if isinstance(neighbors, str):
+        neighbors = [neighbors]
+    return {
+        "id": row.get("id"), "title": row.get("title", ""), "domain": row.get("application_domain", "LLM application"),
+        "claim": row.get("counterintuitive_prediction") or row.get("simple_value") or row.get("title", ""),
+        "stage": "idea", "idea_type": "application", "execution_mode": "code_only", "application_audit": audit,
+        "closest_prior": [{"citation": str(x), "delta": "legacy batch7 prior map", "evidence": "batch7 envelope"} for x in neighbors][:3],
+        "novelty": novelty, "dimensions": dims, "gates": legacy.get("gates", row.get("hard_gate", {})) or {}, "scope": {},
+        "_source_normalization": "batch7_application_envelope",
+    }
 
 
 def card_completeness(card: dict) -> tuple[int, int, int]:
@@ -38,7 +74,8 @@ def load_collection(roots: list[Path], ledger: Path | None) -> tuple[list[dict],
     paths: list[str] = []
     for root in roots:
         for filename in sorted(root.glob("*.json")):
-            if "card" not in filename.name.lower() or "score" in filename.name.lower():
+            name = filename.name.lower()
+            if not any(token in name for token in ("card", "ideas", "apps")) or "score" in name:
                 continue
             try:
                 rows = load(filename)
