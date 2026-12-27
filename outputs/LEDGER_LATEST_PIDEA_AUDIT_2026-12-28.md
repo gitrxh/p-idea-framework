@@ -424,3 +424,8 @@
 ## APP-SD09 alternate-key cardinality
 - APP-SD09 is an existing identifier-semantics evidence refinement. Normalized shadow census detects drift/duplicates=1.0 but raises false alarm=1.0 on legitimate case-sensitive control.
 - Identifier-semantics gating is required. No new IQ/EC score or independent card is created.
+
+
+## APP-SD11 missingness-state replay
+- APP-SD11 is an existing missingness-state evidence refinement. Missing-as-zero fails MNAR safe action, while state-unknown preserves safe_action across MCAR/MAR/MNAR.
+- Results are code-only CPU evidence with no LLM evidence or award implication.

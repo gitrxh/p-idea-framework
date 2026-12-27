@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 167,
+    "zero_add_note_count": 168,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1706,6 +1706,12 @@
       "id": "APP-SD09-ALTERNATE-KEY-CARDINALITY",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Existing identifier-semantics evidence refinement. Normalized shadow census detects format drift/normalization duplicates=1.0, while a legitimate case-sensitive control also has false alarm=1.0; declared-only and blind over-normalization detection are 0. Identifier-semantics gating is required, but no independent IQ upgrade is justified."
+    },
+    {
+      "round": "APP-SD11",
+      "id": "APP-SD11-MISSINGNESS-STATE-REPLAY",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing missingness-state evidence refinement. Missing-as-zero yields MNAR safe_action=0; mean-impute normal treatment=1 but safe=0; state-unknown yields safe_action=1 and normal treatment=0 under MCAR/MAR/MNAR. Prior 100×1000 smoke showed MCAR naive/IPW≈1.007 and MAR naive=.906 versus mechanism-aware=1.014 with no sign flip. Code-only CPU evidence has no LLM or award implication."
     }
   ],
   "latest_update": {
@@ -2430,6 +2436,13 @@
       "decision": "STOP_OR_MERGE/zero-add",
       "evidence_update": "identifier-semantics gating required",
       "scores_changed": false
+    },
+    "app_sd11_missingness": {
+      "new_independent_cards": 0,
+      "decision": "STOP_OR_MERGE/zero-add",
+      "evidence_update": "existing missingness-state card",
+      "scores_changed": false,
+      "llm_evidence": false
     }
   },
   "protocol_pending_notes": [
