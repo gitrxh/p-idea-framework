@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:36:46.418748+00:00",
-    "scope": "Round61 evolving requirements cumulative-state strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:38:59.599822+00:00",
+    "scope": "Round61/62 review constraint and physical symmetry strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 76,
+    "zero_add_note_count": 78,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1158,6 +1158,18 @@
       "id": "EVOLVING-REQUIREMENTS-CUMULATIVE-STATE",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Latest-only rate=.9517 and cumulative=.9516, but prior preservation is .4213 versus .9390, cumulative success=.4132 versus .8947 and regressions=.9281 versus .0628. FeatureLoop and SWE-RPG directly cover evolving coding requirements. Merge into evolving coding requirements regression."
+    },
+    {
+      "round": "Round62",
+      "id": "REVIEW-CONSTRAINT",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Test-only functional=.9808 while review compliance=.6360 and complete=.6239; constraint-aware complete=.9179. SWE-Gate, ReviewBench-M and GoodCodeBench directly cover constrained review compliance."
+    },
+    {
+      "round": "Round61",
+      "id": "PHYSICAL-SYMMETRY-CONSERVATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Noisy guarded MSE=.3228 versus naive=.6027; unseen-noise naive explodes to 1.193e9 versus guarded 1.41. KeplerAgent, DiscoverPhysics, CausalGame, CausaLab, PhysClosureBench and AlienLab directly cover the family, while shuffled labels show invariance alone cannot prove mechanism."
     }
   ],
   "latest_update": {
@@ -1479,6 +1491,12 @@
     "round61": {
       "new_independent_cards": 0,
       "evolving_requirements": "STOP_OR_MERGE/zero-add",
+      "score_changes": 0
+    },
+    "round61_62": {
+      "new_independent_cards": 0,
+      "review_constraint": "STOP_OR_MERGE/zero-add",
+      "physical_symmetry_conservation": "STOP_OR_MERGE/zero-add",
       "score_changes": 0
     }
   },
