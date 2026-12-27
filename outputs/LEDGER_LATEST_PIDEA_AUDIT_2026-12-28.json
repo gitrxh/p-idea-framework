@@ -3,10 +3,10 @@
   "product_name": "评测Idea",
   "snapshot": {
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-    "source_sha256": "9056088e5cc4eaf55031228bd5f1c41955ae20144a75ab19936a079369739d85",
-    "source_last_write_utc": "2026-12-27T17:29:18.842706+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:33:38.886826+00:00",
-    "scope": "30 independent cards plus protocol merge and zero-add notes through RPAI-01",
+    "source_sha256": "2bae3f09bafe71388a0f0bd2aaa3f3847dd1a62b09cab237d291628350882bd7",
+    "source_last_write_utc": "2026-12-27T17:36:32.056607+00:00",
+    "snapshot_generated_utc": "2026-12-27T17:37:09.251520+00:00",
+    "scope": "30 independent cards plus protocol merge and Round25 zero-add notes",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 1,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 3
+    "zero_add_note_count": 4
   },
   "rows": [
     {
@@ -601,6 +601,11 @@
       "id": "RPAI-01",
       "decision": "ZERO_ADD",
       "reason": "Round25 independent tiny-policy deltas were near zero and far below the earlier hand-crafted 33.3pp result. ReCo/TGRL cover rollout concentration and gradient imbalance. Keep only as protocol/negative replication, with no new Idea Quality."
+    },
+    {
+      "id": "ROUND25-INTERACTION",
+      "decision": "ZERO_ADD",
+      "reason": "PSIT/private working memory, user-turn generation, dynamic user-state, adaptive planning, multi-turn tool dialogue and participant perspective all have direct public coverage or existing local protocol families. No independent interaction mechanism admitted."
     }
   ]
 }
