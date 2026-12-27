@@ -542,6 +542,12 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
     ]
     if novelty_grounding_blocked and high_signal and "nearest_prior_map" not in blocking_gates:
         blocking_gates.append("nearest_prior_map")
+    # A high-quality card can be blocked by partial gates even when there are
+    # no explicit fail/unknown values. Surface those partial gates as the
+    # actionable completion list instead of returning an unexplained
+    # HIGH_SCORE_BLOCKED status.
+    if status == "HIGH_SCORE_BLOCKED" and not blocking_gates and partial_gates:
+        blocking_gates.extend(partial_gates)
     return status, {
         "score_band": "low" if conservative < 55 else "moderate" if conservative < 70 else "high" if conservative < 85 else "very_high",
         "evidence_band": "sparse" if not flags["independent_holdout"] else "complete" if all_pass else "developing",

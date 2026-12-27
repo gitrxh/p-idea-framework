@@ -210,6 +210,20 @@ class PIdeaTests(unittest.TestCase):
         self.assertIn("cross_task_external_validity", result["status_layers"]["blocking_gates"])
         self.assertGreater(result["status_layers"]["blocking_gate_count"], 0)
 
+    def test_partial_gates_are_actionable_for_high_score_block(self):
+        value = card()
+        value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 2}
+        for key in p_idea.WEIGHTS:
+            if key != "novelty":
+                value["dimensions"][key] = {"status": "rated", "score": 5, "evidence": ["e"]}
+        value["gates"] = {gate: "pass" for gate in p_idea.GATES}
+        value["gates"]["independent_holdout"] = "partial"
+        value["gates"]["strong_baseline"] = "partial"
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertEqual(result["status"], "HIGH_SCORE_BLOCKED")
+        self.assertIn("independent_holdout", result["status_layers"]["blocking_gates"])
+        self.assertIn("strong_baseline", result["status_layers"]["blocking_gates"])
+
     def test_gate_audit_separates_unknown_partial_and_failed(self):
         value = card()
         value["gates"] = {gate: "pass" for gate in p_idea.GATES}
