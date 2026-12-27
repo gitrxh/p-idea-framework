@@ -1,6 +1,6 @@
 {
   "protocol": "P-Idea public-review loader v1",
-  "generated_at_utc": "2026-12-27T07:59:00.294783+00:00",
+  "generated_at_utc": "2026-12-27T08:02:44.439258+00:00",
   "score_is_not_p_accept": true,
   "scoring_input_allowlist": [
     "title",
@@ -194,6 +194,10 @@
         "decision": {
           "present": 22748,
           "missing": 0
+        },
+        "decision_label": {
+          "present": 13696,
+          "missing": 9052
         }
       }
     },
@@ -242,6 +246,10 @@
         "decision": {
           "present": 32951,
           "missing": 9811
+        },
+        "decision_label": {
+          "present": 32951,
+          "missing": 9811
         }
       }
     }
@@ -277,6 +285,10 @@
       "decision": {
         "present": 55699,
         "missing": 9811
+      },
+      "decision_label": {
+        "present": 46647,
+        "missing": 18863
       }
     }
   }

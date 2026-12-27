@@ -38,7 +38,11 @@ For each available edition, three JSONL files are written.
 - `*_score_inputs.jsonl` contains only `id`, `year`, `title`, `abstract`,
   `keywords`, `stage` and the allow-list declaration. Primary area remains in
   normalized metadata for post-score stratification.
-- `*_targets.jsonl` contains reviewer mean, spread, count and final decision.
+- `*_targets.jsonl` contains reviewer mean, spread, count, the raw final
+  decision and a normalized `decision_label`. The binary label is `Accept` for
+  ICLR 2026 Poster/Oral and ICLR 2027 Accept, `Reject` for the corresponding
+  rejection values. Conditional Accept, withdrawn and desk-rejected rows keep
+  their raw outcome and have a missing binary label.
 
 The scorer must read only `*_score_inputs.jsonl`. Targets are joined after the
 blind score is frozen. A missing reviewer score remains `null` with count zero.

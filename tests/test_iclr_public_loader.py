@@ -23,6 +23,9 @@ class PublicLoaderTests(unittest.TestCase):
         self.assertTrue(normalized[0]["primary_benchmark_eligible"])
         self.assertFalse(normalized[1]["primary_benchmark_eligible"])
         self.assertFalse(normalized[2]["primary_benchmark_eligible"])
+        self.assertEqual(normalized[0]["decision_label"], "Accept")
+        self.assertIsNone(normalized[1]["decision_label"])
+        self.assertIsNone(normalized[2]["decision_label"])
         self.assertEqual(audit["primary_benchmark_n"], 1)
         self.assertIsNone(normalized[1]["review_average"])
 
@@ -44,6 +47,9 @@ class PublicLoaderTests(unittest.TestCase):
         self.assertEqual(loader._content_decision('{"decision":"Accept"}'), "Accept")
         self.assertEqual(loader._content_decision('{"decision":"Conditional Accept"}'), "Conditional Accept")
         self.assertIsNone(loader._content_decision(""))
+        self.assertEqual(loader._decision_label(2026, "Poster"), "Accept")
+        self.assertEqual(loader._decision_label(2026, "Reject"), "Reject")
+        self.assertEqual(loader._decision_label(2027, "Conditional Accept"), "Conditional Accept")
 
 
 if __name__ == "__main__":

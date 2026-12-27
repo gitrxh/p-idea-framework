@@ -200,6 +200,7 @@ def _target(record: dict[str, Any]) -> dict[str, Any]:
         "review_sd": record.get("review_sd"),
         "review_n": record.get("review_n", 0),
         "decision": record.get("decision"),
+        "decision_label": record.get("decision_label"),
         "decision_source": record.get("decision_source"),
         "primary_benchmark_eligible": record.get("primary_benchmark_eligible", False),
         "source_revision": record.get("source_revision"),
@@ -217,6 +218,24 @@ def _load_json_rows(path: Path) -> list[dict[str, Any]]:
     if not isinstance(data, list):
         raise ValueError(f"expected JSON array in {path}")
     return [row for row in data if isinstance(row, dict)]
+
+
+def _decision_label(year: int, value: Any) -> str | None:
+    """Map source-specific outcome strings to a documented binary target."""
+    text = (_clean_text(value) or "").lower()
+    if year == 2026:
+        if text in {"poster", "oral"}:
+            return "Accept"
+        if text == "reject":
+            return "Reject"
+        return None
+    if text.startswith("accept") and "conditional" not in text:
+        return "Accept"
+    if text.startswith("reject"):
+        return "Reject"
+    if "conditional" in text and "accept" in text:
+        return "Conditional Accept"
+    return None
 
 
 def _normalize_2026(rows: list[dict[str, Any]], source_meta: dict[str, Any], sha256: str) -> tuple[list[dict[str, Any]], dict[str, Any]]:
@@ -240,7 +259,8 @@ def _normalize_2026(rows: list[dict[str, Any]], source_meta: dict[str, Any], sha
                 missing[name] += 1
         aggregate = _aggregate([row.get("rating") or row.get("ratings")])
         decision = status
-        eligible = track.lower() == "main" and (decision or "").lower() not in {"withdraw", "withdrawn", "desk reject", "desk_reject"}
+        decision_label = _decision_label(2026, decision) if track.lower() == "main" else None
+        eligible = track.lower() == "main" and decision_label in {"Accept", "Reject"}
         normalized.append(
             {
                 "id": _record_id(row, f"iclr2026-row-{index + 1}"),
@@ -251,6 +271,7 @@ def _normalize_2026(rows: list[dict[str, Any]], source_meta: dict[str, Any], sha
                 "primary_area": area,
                 "track": track,
                 "decision": decision,
+                "decision_label": decision_label,
                 "decision_source": "papercopilot.status",
                 **aggregate,
                 "primary_benchmark_eligible": eligible,
@@ -342,9 +363,10 @@ def _normalize_2027(submissions: Iterable[dict[str, Any]], reviews: Iterable[dic
             # Preserve an explicit zero-review target as missing average.
             aggregate["review_n"] = review_counts.get(forum, 0)
         decision = decisions.get(forum)
+        decision_label = _decision_label(2027, decision)
         workflow_status = _clean_text(raw.get("status"))
         primary_status = (decision or "").lower()
-        eligible = bool(decision) and primary_status.startswith(("accept", "reject")) and "conditional" not in primary_status
+        eligible = decision_label in {"Accept", "Reject"}
         normalized.append(
             {
                 "id": forum,
@@ -356,6 +378,7 @@ def _normalize_2027(submissions: Iterable[dict[str, Any]], reviews: Iterable[dic
                 "track": "main",
                 "workflow_status": workflow_status,
                 "decision": decision,
+                "decision_label": decision_label,
                 "decision_source": "nielsr.notes[kind=decision].content",
                 **aggregate,
                 "primary_benchmark_eligible": eligible,
@@ -392,7 +415,7 @@ def _write_jsonl(path: Path, rows: Iterable[dict[str, Any]]) -> int:
 
 
 def _field_audit(records: list[dict[str, Any]]) -> dict[str, Any]:
-    fields = ("title", "abstract", "keywords", "primary_area", "review_average", "decision")
+    fields = ("title", "abstract", "keywords", "primary_area", "review_average", "decision", "decision_label")
     return {field: {"present": sum(r.get(field) not in (None, "", []) for r in records), "missing": sum(r.get(field) in (None, "", []) for r in records)} for field in fields}
 
 
