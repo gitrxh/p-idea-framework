@@ -15,6 +15,10 @@ The blind scorer uses only `title`, `abstract`, and `keywords`. `primary_area` i
 
 ## 全量 structural baseline 结果 / Full structural baseline
 
+![P-Idea consistency comparison](ICLR_PIDEA_CONSISTENCY_COMPARISON.png)
+
+图中蓝色是已有 20+20 card pilot，橙色是 62,576 篇的全量 structural proxy。The blue bars are the existing 20+20 card pilot, and the orange bars are the 62,576-paper structural proxy.
+
 | 年份 / Year | N0–reviewer Spearman | Kendall | Pearson | bootstrap 95% CI | Idea-quality proxy Spearman | descriptive decision AUC |
 |---|---:|---:|---:|---|---:|---:|
 | ICLR 2026 | -0.009861 | -0.006928 | -0.012855 | [-0.024415, 0.005703] | -0.010229 | 0.504365 |
