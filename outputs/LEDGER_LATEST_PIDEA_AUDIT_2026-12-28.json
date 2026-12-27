@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:48:20.837371+00:00",
-    "scope": "Round66 downstream maintenance strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:52:41.136919+00:00",
+    "scope": "Round65-68 strict protocol refresh",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 85,
+    "zero_add_note_count": 90,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1212,6 +1212,36 @@
       "id": "DOWNSTREAM-MAINTENANCE",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Reference initial/future/token-tax/inherited-regression=.9616/.8958/1.0/.0293; disciplined=.9598/.8237/1.28/.0471; spaghetti=.9597/.5568/2.096/.1713. Initial pass is nearly equal while future maintenance diverges. SpaghettiCodeBench (arXiv:2612.25624), CodeThread (arXiv:2606.21804) and SWE-Maintain/Agent-History (arXiv:2610.14768) directly cover maintenance and history effects. Keep as regression protocol."
+    },
+    {
+      "round": "Round65",
+      "id": "SCIENTIFIC-IO-EFFICIENCY",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Correctness is 1.0 across policies, but reopen_each read amplification is 5–51×. Correct Is Not I/O Efficient, AgentStage, EarthDataBench, ST-Bench and ScienceAgentBench directly cover correctness/I/O separation. Keep as I/O regression protocol."
+    },
+    {
+      "round": "Round65",
+      "id": "REPOSITORY-POLICY-COMPLIANCE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Native/consolidated/no-policy functional pass is about .949, while policy compliance is .6935/.8478/.5549 and violations .3080/.1593/.4233. SWE-CC directly covers repository governance compliance. Keep as policy regression protocol."
+    },
+    {
+      "round": "Round67",
+      "id": "PRNG-PORTABILITY",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Same implementation exact replay is 1.0, while cross-implementation/version/unseen seed-only exact replay is 0 with MAE .3308/.3331/.3349. Registry-aware mismatch detection prevents silent replay. Reproducible AI Requires Reproducible Randomness and ReproBoundary directly cover the family."
+    },
+    {
+      "round": "Round68",
+      "id": "SEMANTIC-QUERY-AVALANCHE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Fault-chain/unseen-branch naive reuse is .299 correct with propagation 0, while naive propagation/reuse-fault is .701; direct literature arXiv:2605.24183 and 2607.01647 cover the semantic query avalanche family. Keep as regression control."
+    },
+    {
+      "round": "Round68",
+      "id": "JOIN-CARDINALITY",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Entity-aware join has exact accuracy 1.0; skewed naive MAE=.0939 and unseen skew MAE=.0704 with threshold accuracy 0. Data Agent Benchmark, Agents Propose Code Verifies Humans Decide, LongDA, ScienceAgentBench, ST-Bench and EarthDataBench directly cover joins and reconciliation. Keep as relational-cardinality regression control."
     }
   ],
   "latest_update": {
@@ -1564,6 +1594,15 @@
     "round66": {
       "new_independent_cards": 0,
       "downstream_maintenance": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false
+    },
+    "round65_68": {
+      "new_independent_cards": 0,
+      "scientific_io": "STOP_OR_MERGE/zero-add",
+      "repo_policy": "STOP_OR_MERGE/zero-add",
+      "prng_portability": "STOP_OR_MERGE/zero-add",
+      "semantic_query_avalanche": "STOP_OR_MERGE/zero-add",
+      "join_cardinality": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
     }
   },

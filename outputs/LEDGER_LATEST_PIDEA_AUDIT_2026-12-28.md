@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T19:48:20.837371+00:00`
+- Generated UTC: `2026-12-27T19:52:41.136919+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -195,7 +195,7 @@
 - Test-order early-exit is `STOP_OR_MERGE/zero-add`. Visible-first hidden correctness is .6657/.6678 regression-free versus 1.0 for hidden-first. Merge into Round42–47 and BP-00 regression audits.
 
 
-## Round66 downstream maintenance audit audit
+## Round65-68 strict protocol refresh audit
 - Manual gradient CPU v2 anti-aligned average is +33.3pp, same/orthogonal are 0pp and label shuffle is +1.7pp with norm error below 1e-16. ReCo/TGRL/gradient surgery are direct neighbors. Tiny-decoder and real-RLVR gates remain unpassed, so this stays protocol-only with no new card or Idea Quality upgrade.
 
 
@@ -210,3 +210,10 @@
 - **Round64 observability-aware code** remains `STOP_OR_MERGE/zero-add`. Generic artifact presence=.9595 but runtime fault recall=.2201 and complete=.4143; fault-specific recall=.8370 and complete=.7697.
 - **Round65 repository governance policy compliance** remains `STOP_OR_MERGE/zero-add`. Native/consolidated/no-policy policy compliance is .6935/.8478/.5549, with violations .3080/.1593/.4233.
 - No Idea Quality, Evidence Completion, status count or award field changed. CPU/synthetic results remain regression protocol evidence only.
+
+
+## Round65–68 strict protocol refresh
+- **Scientific I/O efficiency** and **repository policy compliance** remain `STOP_OR_MERGE/zero-add`. Correctness can stay near 1.0 while read amplification or policy violations diverge.
+- **PRNG portability** is `STOP_OR_MERGE/zero-add`: same-implementation exact replay is 1.0, but cross-implementation/version/unseen seed-only exact replay is 0.
+- **Semantic-query avalanche** and **join-cardinality** are `STOP_OR_MERGE/zero-add`. They remain synthetic regression controls for propagation and hidden denominator drift.
+- No Idea Quality, Evidence Completion, status count or award field changed.
