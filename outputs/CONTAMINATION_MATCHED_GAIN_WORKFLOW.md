@@ -67,7 +67,35 @@ The current blockers are auditable evidence for an independent holdout, a second
 - **重新评分应留下历史**。RISE 的版本化重评分适合当前队列。新实验只更新当前快照，并保留旧分数和证据变化。
 - **最终状态由门槛决定**。当前 idea 的 72.9% 质量分和 77.0% 证据完成度说明它值得做最小验证，但不能越过 `HIGH_SCORE_BLOCKED`。
 
-## 5. 运行位置 / Files
+## 5. 当前不完美之处 / Current limitations
+
+这些公开项目提供了可迁移的流程部件。它们的评分结果、数据集和验证结论不能直接证明 P-Idea 已经具备跨项目的量表有效性。
+
+1. **构念有效性尚未建立 / Construct validity is not established**
+   - `idea_quality_score` 和 `evidence_completion_score` 是内部开发量表，尚未经过足够的人类专家标注、认知访谈和跨领域验证。
+2. **双轴仍可能重复计分 / The two axes can still be correlated**
+   - 机制、可证伪性、因果干预和负对照之间存在关联。分开报告减少了混淆，但不保证统计独立。
+3. **硬门槛有阶段偏差 / Hard gates can be phase-dependent**
+   - idea 阶段通常没有完整实验。过早要求独立留出和强基线可能压低资源有限但值得探索的方向，过松又会放行没有机制证据的高分卡片。
+4. **指标可能被优化 / Metrics can be gamed**
+   - 研究者可以针对 matched-gain、负控或 coverage 字段设计输入。下一轮需要盲法审计、隐藏对照和预先锁定的停止规则。
+5. **最近邻检索不是新颖性证明 / Prior-search coverage is not proof of novelty**
+   - 搜索范围、术语、语言和数据库访问会影响近邻结果。`nearest_prior_map` 应保留来源范围和搜索日期。
+6. **百分比不是概率 / Percentages are descriptive**
+   - 72.9% 和 77.0% 是当前证据快照下的有界序数量表，不代表论文接收概率、成功概率或跨项目可比的绝对量。
+7. **外部验证仍然有限 / External validation is limited**
+   - ICLR 公开评审对照只能做诊断，不能替代真实 pilot 结果和专家判断。公开评审本身也受到年份、主题、评审噪声和选择偏差影响。
+
+## 6. 建议的校准计划 / Calibration plan
+
+1. 由不同背景的专家对同一批 idea 进行盲法双评，记录逐维分数、证据引用和分歧原因。
+2. 对已经完成 pilot 的 idea 建立 outcome label，包括机制是否成立、反例是否出现、是否需要合并或停止。
+3. 在看到 outcome 之前冻结一版权重和门槛，随后做一次预注册的权重敏感性分析。
+4. 使用跨项目留出评估排序稳定性和状态校准，避免只在当前 1000+ 卡片上自我验证。
+5. 每次从 `idea` 到 `pilot` 或 `draft` 重新评分，同时保留旧快照和证据变更日志。
+6. 只在校准报告显示一致性和决策有用性后，才考虑调整权重。调整必须记录原因、代码版本和受影响卡片。
+
+## 7. 运行位置 / Files
 
 - 图像 / PNG: `output/figures/contamination_matched_gain_controls_workflow.png`
 - 矢量图 / SVG: `output/figures/contamination_matched_gain_controls_workflow.svg`
