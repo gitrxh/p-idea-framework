@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:22:12.348060+00:00",
-    "scope": "Round54 error-message and Round55 parallel semantic coordination strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:22:53.731872+00:00",
+    "scope": "Round56 explore confirm allocation strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 64,
+    "zero_add_note_count": 65,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1085,6 +1085,12 @@
       "id": "PARALLEL-SEMANTIC-COORDINATION",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Coupled-only solo patches pass=1, blind merge success=.0290, message merge=.8216 and informed=1, with disjoint nulls=1. arXiv 2609.25396 and ISSTA 2026 Passes Alone, Fails Together directly cover parallel semantic coordination. Keep only a coordination regression protocol."
+    },
+    {
+      "round": "Round56",
+      "id": "EXPLORE-CONFIRM-NOISY-MEASUREMENTS",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Overconfirm is .9354/.9598/.8404 for low-noise balanced/random, .6392/.7314/.6272 for noisy and .5366/.6363/.5538 for unseen-noise. The result is a useful counterexample, but Wellocate, MaD Physics and Stargazer directly cover experiment budget and noisy measurement allocation. Keep only a regression protocol."
     }
   ],
   "latest_update": {
@@ -1358,6 +1364,11 @@
       "error_message_affordance": "STOP_OR_MERGE/zero-add",
       "parallel_semantic_coordination": "STOP_OR_MERGE/zero-add",
       "round56": "pending JSON/report, not scored",
+      "score_changes": 0
+    },
+    "round56": {
+      "new_independent_cards": 0,
+      "explore_confirm": "STOP_OR_MERGE/zero-add",
       "score_changes": 0
     }
   },

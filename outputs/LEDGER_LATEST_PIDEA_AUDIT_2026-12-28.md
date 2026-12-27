@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T19:22:12.348060+00:00`
+- Generated UTC: `2026-12-27T19:22:53.731872+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -195,5 +195,5 @@
 - Test-order early-exit is `STOP_OR_MERGE/zero-add`. Visible-first hidden correctness is .6657/.6678 regression-free versus 1.0 for hidden-first. Merge into Round42–47 and BP-00 regression audits.
 
 
-## Round54 error-message and Round55 semantic coordination audit
+## Round56 explore-confirm noisy measurement audit
 - Manual gradient CPU v2 anti-aligned average is +33.3pp, same/orthogonal are 0pp and label shuffle is +1.7pp with norm error below 1e-16. ReCo/TGRL/gradient surgery are direct neighbors. Tiny-decoder and real-RLVR gates remain unpassed, so this stays protocol-only with no new card or Idea Quality upgrade.
