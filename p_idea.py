@@ -14,7 +14,7 @@ import statistics
 from pathlib import Path
 from typing import Any, Iterable
 
-VERSION = "P-Idea v0.2"
+VERSION = "P-Idea v0.3"
 MAX_DIMENSION_SCORE = 5.0
 WEIGHTS: dict[str, float] = {
     "novelty": 25.0,
@@ -165,7 +165,21 @@ def _valid_dimension(cell: Any) -> tuple[bool, float | None, str]:
     status = str(cell.get("status", "missing"))
     value = cell.get("score")
     valid = status == "rated" and isinstance(value, (int, float)) and not isinstance(value, bool) and 0 <= float(value) <= MAX_DIMENSION_SCORE
+    # A cell that claims to be rated but has an invalid value is neither a
+    # measured zero nor missing evidence. Keep that distinction explicit so
+    # dual-axis coverage and diagnostics cannot treat malformed input as rated.
+    if status == "rated" and not valid:
+        status = "invalid"
     return valid, float(value) if valid else None, status
+
+
+def _novelty_present(novelty_obj: Any) -> bool:
+    """Whether the novelty object contains an explicit assessable result."""
+    return (
+        isinstance(novelty_obj, dict)
+        and novelty_obj.get("status", "rated") != "missing"
+        and bool(novelty_obj.get("core") or novelty_obj.get("benchmark_axes"))
+    )
 
 
 def _gate_summary(card: dict[str, Any]) -> dict[str, str]:
@@ -195,7 +209,7 @@ def _scope_flags(scope: dict[str, Any]) -> dict[str, bool]:
 def _weighted_score(card: dict[str, Any], weights: dict[str, float]) -> tuple[float, float, dict[str, Any]]:
     novelty, _ = innovation_index(card.get("novelty", {}))
     novelty_obj = card.get("novelty")
-    novelty_present = isinstance(novelty_obj, dict) and novelty_obj.get("status", "rated") != "missing" and bool(novelty_obj.get("core") or novelty_obj.get("benchmark_axes"))
+    novelty_present = _novelty_present(novelty_obj)
     dimensions = card.get("dimensions", {}) or {}
     weighted = 0.0
     rated_weight = 0.0
@@ -262,8 +276,12 @@ def _dual_axis_scores(card: dict[str, Any], novelty: int, gates: dict[str, str])
     def dimension(name: str) -> tuple[str, float | None, float]:
         valid, score, status = _valid_dimension(dimensions.get(name, {}))
         return ("rated", score, MAX_DIMENSION_SCORE) if valid else (status, None, MAX_DIMENSION_SCORE)
+    novelty_obj = card.get("novelty")
+    novelty_status = "rated" if _novelty_present(novelty_obj) else "missing"
     quality_components = {
-        "novelty": ("rated", float(novelty), 10.0),
+        # Do not manufacture a rated zero when a ledger/card explicitly marks
+        # novelty as missing. This keeps quality coverage honest.
+        "novelty": (novelty_status, float(novelty) if novelty_status == "rated" else None, 10.0),
         "mechanism": dimension("mechanism"),
         "falsifiability": dimension("falsifiability"),
         "value": dimension("value"),
@@ -348,7 +366,9 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
     critical_unknown = any(gates[g] == "unknown" for g in CRITICAL_GATES)
     all_pass = all(gates[g] == "pass" for g in GATES)
     broad_scope = all(flags[k] for k in ("two_model_families", "two_task_families", "third_independent_dimension"))
-    oral_requirements = novelty >= 7 and conservative >= 85 and (idea_quality is None or idea_quality >= 85) and (evidence_completion is None or evidence_completion >= 85) and all_pass and broad_scope and all(flags[k] for k in ("independent_holdout", "causal_intervention", "strong_baseline"))
+    # The v0.3 primary axes govern the oral gate. The legacy composite is
+    # retained as a diagnostic and must not silently veto a two-axis decision.
+    oral_requirements = novelty >= 7 and (idea_quality is None or idea_quality >= 85) and (evidence_completion is None or evidence_completion >= 85) and all_pass and broad_scope and all(flags[k] for k in ("independent_holdout", "causal_intervention", "strong_baseline"))
     if gates["duplicate_check"] == "fail":
         status = "STOP_OR_MERGE"
     elif idea_quality is not None and idea_quality >= 70 and evidence_completion is not None and evidence_completion < 55:

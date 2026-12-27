@@ -62,6 +62,22 @@ class PIdeaTests(unittest.TestCase):
         result = p_idea.score_card(value)
         self.assertEqual(result["status_layers"]["score_quality"], "novelty_only_unvalidated")
 
+    def test_missing_novelty_does_not_inflate_quality_coverage(self):
+        value = p_idea.template()
+        value["novelty"] = {"status": "missing"}
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertEqual(result["idea_quality_details"]["novelty"]["status"], "missing")
+        self.assertEqual(result["idea_quality_coverage"], 0.0)
+        self.assertEqual(result["idea_quality_score"], 0.0)
+
+    def test_invalid_dimension_is_not_reported_as_rated_on_dual_axis(self):
+        value = card()
+        value["dimensions"]["mechanism"] = {"status": "rated", "score": 9, "evidence": ["invalid"]}
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertEqual(result["dimensions"]["mechanism"]["status"], "invalid")
+        self.assertEqual(result["idea_quality_details"]["mechanism"]["status"], "invalid")
+        self.assertNotIn("mechanism", [k for k, v in result["idea_quality_details"].items() if v["status"] == "rated"])
+
     def test_application_card_requires_code_only_audit_contract(self):
         value = card(idea_type="application", execution_mode="code_only")
         result = p_idea.score_card(value)

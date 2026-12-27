@@ -1,4 +1,4 @@
-# P-Idea v0.2
+# P-Idea v0.3
 
 P-Idea 是面向大模型研究 idea 的离线前置筛选器。它把 P-Accept 4.2 的创新性部分拆成 `p_accept_innovation.score_0_10`，再结合机制、可证伪性、证据准备度、跨任务有效性、强基线和可复现性给出资源决策分数。
 
@@ -31,6 +31,8 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 - 当前主报告使用双轴。`idea_quality_score` 衡量 novelty、机制、可证伪性、理论/应用价值和可行性，使用已评分质量维度的 raw 轴，不因为实验尚未完成而自动压低。`idea_quality_coverage` 和 `idea_quality_conservative_score` 记录质量字段缺失。`evidence_completion_score` 衡量 evidence readiness、breadth、baseline、因果干预、独立留出、负控、伪影控制和可复现性。
 - `idea_score/raw_score/conservative_score/coverage` 保留为 `legacy_composite` 兼容字段，不能作为唯一主排序。
 - 双轴状态会区分 `IDEA_PROMISING_EVIDENCE_MISSING`、`EVIDENCE_READY`、`HIGH_SCORE_BLOCKED` 和 `STOP_OR_MERGE`。
+- 如果 novelty 明确为 `missing`，它不会被双轴质量分数伪造为 0 分的 rated 项。`idea_quality_coverage` 会保留真实缺口。
+- `ORAL_BP_CANDIDATE` 由 v0.3 双轴和硬门槛决定，旧版 `legacy_composite` 只保留为诊断字段。
 - `status: missing` 与 `status: rated, score: 0` 含义不同。前者不计入 `raw_score` 的分母，后者是有证据的零分并计入覆盖率。
 - 越界或非数值的 `status: rated` 会在输出中标成 `invalid`，不计入 `coverage`，便于修复输入卡片。
 - 每个非零分数应附 `evidence`。没有证据时保留 `missing`，不要用零分掩盖缺失。
