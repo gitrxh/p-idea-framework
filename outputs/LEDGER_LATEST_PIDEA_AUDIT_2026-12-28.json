@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "2bae3f09bafe71388a0f0bd2aaa3f3847dd1a62b09cab237d291628350882bd7",
     "source_last_write_utc": "2026-12-27T17:36:32.056607+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:37:09.251520+00:00",
-    "scope": "30 independent cards plus protocol merge and Round25 zero-add notes",
+    "snapshot_generated_utc": "2026-12-27T17:38:16.786711+00:00",
+    "scope": "30 independent cards plus PCFC negative controls, protocol merges and zero-add notes",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -560,7 +560,9 @@
       ],
       "reason": "Participant information-horizon mismatch is a narrow do(horizon mismatch) variable inside PCFC. It is not an independent mechanism or new quality score. Require real HCRC/MapTask session-level leaveout.",
       "evidence_refinement": "10 seeds × 1000 seen/holdout: continue-silent divergence=.407/success=.922; generic clarify success=1.0/clarification=.605/unnecessary=.198; PCFC success=1.0/clarification=.407/unnecessary=0. Synthetic only; no new Idea Quality.",
-      "dedup_update": "Real-data/neighbor audit found direct coverage in MapTask perspectivist expressions (~13k), Seeing Is Not Sharing, and From Propositional to Perceptual Asymmetry. Keep PCFC only as protocol refinement; do not upgrade independent Idea Quality."
+      "dedup_update": "Real-data/neighbor audit found direct coverage in MapTask perspectivist expressions (~13k), Seeing Is Not Sharing, and From Propositional to Perceptual Asymmetry. Keep PCFC only as protocol refinement; do not upgrade independent Idea Quality.",
+      "multiplicity_negative_control": "3 seeds × 1000: omniscient/lexical silent divergence=.084, success=.916, extra=0; perspective gate divergence=0, success=1.0, extra=.334, unnecessary clarification=.250. Negative control only; no new Idea Quality.",
+      "limitations": "Formal experiment must estimate mismatch from real MapTask sessions and use layout-family leaveout."
     },
     {
       "id": "REVERSIBILITY-INITIATIVE",

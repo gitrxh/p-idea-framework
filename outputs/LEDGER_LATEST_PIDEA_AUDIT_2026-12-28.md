@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `2bae3f09bafe71388a0f0bd2aaa3f3847dd1a62b09cab237d291628350882bd7`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T17:37:09.251520+00:00`
+- Generated UTC: `2026-12-27T17:38:16.786711+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -101,3 +101,4 @@
 ## Additional zero-add note
 - **RPAI-01** — Round25 tiny-policy replication is near-zero and direct ReCo/TGRL neighbors cover the broad mechanism. Record as zero-add protocol/negative replication only.
 - **ROUND25-INTERACTION** — all scanned interaction mechanisms had direct public coverage or existing local protocol families. Zero independent cards.
+- PCFC multiplicity negative control: perspective gate removes silent divergence but adds .334 extra turns and .250 unnecessary clarification in the synthetic setting; real MapTask mismatch estimation and layout-family leaveout remain mandatory.
