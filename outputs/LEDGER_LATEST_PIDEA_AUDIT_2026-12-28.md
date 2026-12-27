@@ -323,3 +323,8 @@
 - Cross-sensor spatial registration is `STOP_OR_MERGE/zero-add`: unseen translation=1.0, rotation/scale=.820759, local non-affine=.524788 and shuffled-anchor=.470036.
 - Unicode confusable identifier binding remains `STOP_OR_MERGE/zero-add`, with Trojan Source and Unicode TR39 as direct coverage.
 - No Idea Quality, Evidence Completion, status or award field changed.
+
+
+## Round90 tool-schema alias mapping
+- Tool-schema alias mapping remains `pending strict dedup` and is not scored. CPU symbolic replay shows forward wire-name success=.30096667 and shifted success=0, while alias-aware mapping=1.0.
+- Initial review places it near schema-drift, adapter-mapping and contract-evolution audits. No new card or score is created before strict dedup.
