@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e",
     "source_last_write_utc": "2026-12-27T18:20:44.452394+00:00",
-    "snapshot_generated_utc": "2026-12-27T18:22:07.954687+00:00",
-    "scope": "Round34 status-axis consistency revision after strict dedup",
+    "snapshot_generated_utc": "2026-12-27T18:23:18.800942+00:00",
+    "scope": "Round35 strict dedup plus Round9 length-normalization family audit",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 18,
+    "zero_add_note_count": 21,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -187,7 +187,8 @@
       "merge_reason": "Directly covered by Time Limits in RL, Process-Verified RL timeout, Delay Complexity Dimension and Renewal Bias in Parallel Simulations. Keep only a timeout/renewal-bias audit protocol; no independent mechanism.",
       "strict_merge_override": true,
       "novelty_ranking_status": "STOP_OR_MERGE",
-      "systems_watch_status": "STOP_OR_MERGE"
+      "systems_watch_status": "STOP_OR_MERGE",
+      "round9_evidence_update": "Length normalization toy is absorbed into the existing queue-censor/score-normalization family. Async FIFO with quality-length coefficient .02 gives raw regret .05396 and score/L .60201; coefficient 0 gives raw .03447 and normalized .08275; coefficient -.01 gives raw .03690 and normalized .04924. Normalization is justified only when the target is per-token quality and does not generally repair latency censoring. No score upgrade."
     },
     {
       "id": "IF02-NARROW",
@@ -807,6 +808,24 @@
       "id": "BP-SURF-CEH-SSP-STRICT-DEDUP",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Immutable trace, CEH timing and SSP utility-safety Pareto audits remain protocol-only. No synthetic result supports a new model mechanism or Best Paper/Oral/Major upgrade."
+    },
+    {
+      "round": "Round35",
+      "id": "SHARED-STATE-CONCURRENCY",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Shared-state stale-write contention is directly covered by Atomix, S-Bus and concurrency-control work. CPU replay is a regression harness only, with no LLM policy or deployment evidence."
+    },
+    {
+      "round": "Round35",
+      "id": "DUAL-WITNESS-TRACE-PROVENANCE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Trace provenance and independent witness checking are directly covered by TraceGate, Epistemic Guard, Hearsay and Actions with Receipts. CPU smoke is infrastructure only and merges into trace-replay audits."
+    },
+    {
+      "round": "Round9",
+      "id": "QUEUE-LENGTH-NORMALIZATION",
+      "decision": "ZERO_ADD",
+      "reason": "Length normalization is a refinement of QUEUE-CENSOR/score normalization, not an independent mechanism. It can be justified for per-token targets but does not generally correct latency censoring."
     }
   ],
   "latest_update": {
@@ -877,6 +896,13 @@
       },
       "app_eval_cache_novelty": "STOP_OR_MERGE",
       "app_eval_cache_watch": "OBSERVE"
+    },
+    "round35_round9": {
+      "new_independent_cards": 0,
+      "shared_state_concurrency": "STOP_OR_MERGE/zero-add",
+      "trace_provenance": "STOP_OR_MERGE/zero-add",
+      "queue_length_normalization": "merged into QUEUE-CENSOR, no upgrade",
+      "score_changes": 0
     }
   }
 }

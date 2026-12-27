@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:22:07.954687+00:00`
+- Generated UTC: `2026-12-27T18:23:18.800942+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -145,3 +145,8 @@
 - **Novelty ranking status** treats APP-EVAL-CACHE as `STOP_OR_MERGE`, so the primary counts are **27 STOP_OR_MERGE / 3 OBSERVE**.
 - **Systems watch status** retains APP-EVAL-CACHE as a narrow `OBSERVE` item, so the operational watch counts are **26 STOP_OR_MERGE / 4 OBSERVE**.
 - These are two views of the same ledger. They do not represent a score upgrade or a new independent card.
+
+
+## Round35 and Round9 strict dedup
+- Shared-state concurrency control and dual-witness trace provenance are `STOP_OR_MERGE/zero-add`. CPU results remain regression and infrastructure protocols, with no model or deployment evidence.
+- The Round9 length-normalization toy is merged into `QUEUE-CENSOR-NEW`. Normalization is only justified when the target is per-token quality; it is not a general latency-censoring correction. No score upgrade.
