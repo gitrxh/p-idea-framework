@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `25d3f3f90cd9f37d2eb5b22b15fe002e77caab4a5ce5188d014a348c25f06680`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:02:20.348344+00:00`
+- Generated UTC: `2026-12-27T18:07:09.964120+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -112,3 +112,9 @@
 - **CAOS-BRANCH-ELASTICITY** — `ZERO_ADD` in Round28/29. Counterfactual branch elasticity is directly covered by Calibration Is Not Control and Remember the Decision. No independent mechanism admitted and no score change.
 
 - **UAIC-INTERRUPTION** — `ZERO_ADD` in Round28/29. Interruption and user-agency control are directly covered by Proactive Service Agents, When2Talk, Assistance or Disruption and CleanS2S. No independent mechanism admitted and no score change.
+
+
+## Round30 evidence refresh
+- **IF02-NARROW** remains `OBSERVE` at Idea Quality 57.0 and Evidence Completion 36.5. The 60-seed replay main grid is -0.082pp with CI crossing zero; unseen-cost holdout is +0.843pp [0.582, 1.105]pp; no-abandon is 0; cost-independent is -0.374pp; reversed-cost is -1.019pp. This stays a narrow protocol with no upgrade.
+- **IF-03** remains merged. The raw probe gap was a style confound. Style-neutral/calibrated delta is +0.062pp with CI crossing zero.
+- **SFT-REPAIRABILITY** remains `ZERO_ADD`. Matched-exposure evidence is approximately 0.1pp, so the earlier gain remains exposure-confounded.
