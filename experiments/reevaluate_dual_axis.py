@@ -98,12 +98,15 @@ def load_collection(roots: list[Path], ledger: Path | None) -> tuple[list[dict],
 def summarize(results: list[dict]) -> dict:
     quality = [float(x["idea_quality_score"]) for x in results]
     evidence = [float(x["evidence_completion_score"]) for x in results]
+    eligible = [x for x in results if bool(x.get("quality_ranking_eligible"))]
+    eligible_quality = [float(x["idea_quality_score"]) for x in eligible]
+    eligible_evidence = [float(x["evidence_completion_score"]) for x in eligible]
     strata = {
         "top_quality_evidence_missing": [x["id"] for x in results if x["idea_quality_score"] >= 70 and x["evidence_completion_score"] < 55],
         "evidence_high_quality_ordinary": [x["id"] for x in results if x["evidence_completion_score"] >= 70 and x["idea_quality_score"] < 55],
         "both_axes_high_blocked": [x["id"] for x in results if x["idea_quality_score"] >= 70 and x["evidence_completion_score"] >= 70 and x["status"] == "HIGH_SCORE_BLOCKED"],
     }
-    return {
+    summary = {
         "n": len(results),
         "idea_quality": {"min": min(quality, default=0), "median": statistics.median(quality) if quality else 0, "max": max(quality, default=0), "mean": round(statistics.mean(quality), 3) if quality else 0},
         "evidence_completion": {"min": min(evidence, default=0), "median": statistics.median(evidence) if evidence else 0, "max": max(evidence, default=0), "mean": round(statistics.mean(evidence), 3) if evidence else 0},
@@ -113,6 +116,22 @@ def summarize(results: list[dict]) -> dict:
         "strata_examples": {k: v[:20] for k, v in strata.items()},
         "invalid_cards": sum(not x["input_validation"]["valid"] for x in results),
     }
+    summary["primary_ranking_policy"] = {
+        "exclude": ["novelty_only", "quality_coverage_below_0.85"],
+        "minimum_quality_coverage": p_idea.MIN_PRIMARY_QUALITY_COVERAGE,
+        "eligible_count": len(eligible),
+        "excluded_count": len(results) - len(eligible),
+        "excluded_by_reason": dict(Counter(x.get("quality_exclusion_reason") for x in results if not x.get("quality_ranking_eligible"))),
+    }
+    summary["eligible_population"] = {
+        "n": len(eligible),
+        "idea_quality": {"min": min(eligible_quality, default=0), "median": statistics.median(eligible_quality) if eligible_quality else 0, "max": max(eligible_quality, default=0), "mean": round(statistics.mean(eligible_quality), 3) if eligible_quality else 0},
+        "evidence_completion": {"min": min(eligible_evidence, default=0), "median": statistics.median(eligible_evidence) if eligible_evidence else 0, "max": max(eligible_evidence, default=0), "mean": round(statistics.mean(eligible_evidence), 3) if eligible_evidence else 0},
+        "idea_quality_exact_counts": dict(Counter(f"{x:.2f}" for x in eligible_quality)),
+        "evidence_completion_exact_counts": dict(Counter(f"{x:.2f}" for x in eligible_evidence)),
+        "status_counts": dict(Counter(x["status"] for x in eligible)),
+    }
+    return summary
 
 
 def main() -> int:

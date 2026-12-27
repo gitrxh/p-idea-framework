@@ -68,6 +68,8 @@ class PIdeaTests(unittest.TestCase):
         value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 2}
         result = p_idea.score_card(value)
         self.assertEqual(result["status_layers"]["score_quality"], "novelty_only_unvalidated")
+        self.assertFalse(result["quality_ranking_eligible"])
+        self.assertEqual(result["quality_exclusion_reason"], "novelty_only")
 
     def test_missing_novelty_does_not_inflate_quality_coverage(self):
         value = p_idea.template()
@@ -217,6 +219,7 @@ class PIdeaTests(unittest.TestCase):
         value["gates"]["mechanism_causality"] = "fail"
         result = p_idea.score_card(value, include_sensitivity=False)
         self.assertNotEqual(result["status"], "IDEA_PROMISING_EVIDENCE_MISSING")
+        self.assertEqual(result["status"], "HIGH_SCORE_BLOCKED")
         self.assertTrue(result["status_layers"]["mechanism_blocked"])
 
     def test_oral_candidate_requires_every_hard_gate_and_scope(self):
