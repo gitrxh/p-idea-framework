@@ -55,6 +55,8 @@ GATES = [
     "artifact_controls", "reproducibility",
 ]
 GATE_VALUES = {"pass", "partial", "fail", "unknown"}
+CLAIM_CLASSES = {"method", "mechanism", "diagnostic", "benchmark", "application", "theory"}
+GATE_EVIDENCE_MODES = {"diagnostic", "strict"}
 # Novelty grounding is a hard gate. A missing nearest-prior map can otherwise
 # let a high novelty number pass through without traceable comparison evidence.
 CRITICAL_GATES = set(GATES)
@@ -132,11 +134,25 @@ def validate_card(card: Any) -> list[str]:
         for name in ("independent_holdout", "causal_intervention", "strong_baseline"):
             if name in scope and not isinstance(scope[name], bool):
                 errors.append(f"scope.{name} must be boolean")
+        manifest = scope.get("scope_manifest")
+        if manifest is not None:
+            if not isinstance(manifest, dict):
+                errors.append("scope.scope_manifest must be an object")
+            else:
+                for name in ("model_ids", "task_ids", "independent_dimension_ids"):
+                    if name in manifest and (not isinstance(manifest[name], list) or not manifest[name] or not all(isinstance(x, str) and x.strip() for x in manifest[name])):
+                        errors.append(f"scope.scope_manifest.{name} must be a non-empty string array")
     novelty_obj = card.get("novelty")
     if isinstance(novelty_obj, dict) and "status" in novelty_obj and novelty_obj["status"] not in {"missing", "rated"}:
         errors.append("novelty.status must be missing or rated")
     idea_type = card.get("idea_type")
     execution_mode = card.get("execution_mode")
+    if "stage" in card and card.get("stage") not in {"idea", "pilot", "draft"}:
+        errors.append("stage must be idea, pilot, or draft")
+    if "claim_class" in card and card.get("claim_class") not in CLAIM_CLASSES:
+        errors.append(f"claim_class must be one of {sorted(CLAIM_CLASSES)}")
+    if "gate_evidence_mode" in card and card.get("gate_evidence_mode") not in GATE_EVIDENCE_MODES:
+        errors.append("gate_evidence_mode must be diagnostic or strict")
     if idea_type is not None and idea_type not in {"research", "application"}:
         errors.append("idea_type must be research or application")
     if execution_mode is not None and execution_mode not in {"code_only", "interactive_demo", "mixed"}:
@@ -256,11 +272,32 @@ def _gate_evidence_audit(card: dict[str, Any], gates: dict[str, str]) -> dict[st
     return {"status": status, "provided_gates": provided, "missing_gates": missing}
 
 
-def _scope_flags(scope: dict[str, Any]) -> dict[str, bool]:
+def _scope_manifest_audit(scope: dict[str, Any]) -> dict[str, Any]:
+    manifest = scope.get("scope_manifest") if isinstance(scope, dict) else None
+    if not isinstance(manifest, dict):
+        return {"status": "missing", "model_ids": [], "task_ids": [], "independent_dimension_ids": []}
+    values = {
+        "model_ids": list(dict.fromkeys(manifest.get("model_ids", []))) if isinstance(manifest.get("model_ids"), list) else [],
+        "task_ids": list(dict.fromkeys(manifest.get("task_ids", []))) if isinstance(manifest.get("task_ids"), list) else [],
+        "independent_dimension_ids": list(dict.fromkeys(manifest.get("independent_dimension_ids", []))) if isinstance(manifest.get("independent_dimension_ids"), list) else [],
+    }
     return {
-        "two_model_families": int(_number(scope.get("model_families"))) >= 2,
-        "two_task_families": int(_number(scope.get("task_families"))) >= 2,
-        "third_independent_dimension": int(_number(scope.get("independent_dimensions"))) >= 3,
+        "status": "complete" if all(values.values()) else "partial",
+        **values,
+        "counts": {name: len(items) for name, items in values.items()},
+    }
+
+
+def _scope_flags(scope: dict[str, Any]) -> dict[str, bool]:
+    manifest = _scope_manifest_audit(scope)
+    counts = manifest.get("counts", {})
+    model_count = counts.get("model_ids", _number(scope.get("model_families"))) if manifest.get("status") != "missing" else _number(scope.get("model_families"))
+    task_count = counts.get("task_ids", _number(scope.get("task_families"))) if manifest.get("status") != "missing" else _number(scope.get("task_families"))
+    dimension_count = counts.get("independent_dimension_ids", _number(scope.get("independent_dimensions"))) if manifest.get("status") != "missing" else _number(scope.get("independent_dimensions"))
+    return {
+        "two_model_families": int(model_count) >= 2,
+        "two_task_families": int(task_count) >= 2,
+        "third_independent_dimension": int(dimension_count) >= 3,
         "independent_holdout": _strict_bool(scope.get("independent_holdout", False)),
         "causal_intervention": _strict_bool(scope.get("causal_intervention", False)),
         "strong_baseline": _strict_bool(scope.get("strong_baseline", False)),
@@ -449,7 +486,7 @@ def _reviewer_disagreement(card: dict[str, Any]) -> dict[str, Any]:
     return {"n_reviewers": len(reviewers), "status": "recorded", "dimensions": result, "max_dimension_range": max(ranges) if ranges else 0.0, "flag": "REVIEWER_DISAGREEMENT" if any(r > 2 for r in ranges) else "within_2_points"}
 
 
-def _classify_status(conservative: float, novelty: int, gates: dict[str, str], scope: dict[str, Any], idea_quality: float | None = None, evidence_completion: float | None = None) -> tuple[str, dict[str, Any]]:
+def _classify_status(conservative: float, novelty: int, gates: dict[str, str], scope: dict[str, Any], idea_quality: float | None = None, evidence_completion: float | None = None, stage: str = "idea") -> tuple[str, dict[str, Any]]:
     flags = _scope_flags(scope)
     critical_fail = any(gates[g] == "fail" for g in CRITICAL_GATES)
     critical_unknown = any(gates[g] == "unknown" for g in CRITICAL_GATES)
@@ -457,7 +494,7 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
     broad_scope = all(flags[k] for k in ("two_model_families", "two_task_families", "third_independent_dimension"))
     # The v0.3 primary axes govern the oral gate. The legacy composite is
     # retained as a diagnostic and must not silently veto a two-axis decision.
-    oral_requirements = novelty >= 7 and (idea_quality is None or idea_quality >= 85) and (evidence_completion is None or evidence_completion >= 85) and all_pass and broad_scope and all(flags[k] for k in ("independent_holdout", "causal_intervention", "strong_baseline"))
+    oral_requirements = stage == "draft" and novelty >= 7 and (idea_quality is None or idea_quality >= 85) and (evidence_completion is None or evidence_completion >= 85) and all_pass and broad_scope and all(flags[k] for k in ("independent_holdout", "causal_intervention", "strong_baseline"))
     mechanism_blocked = any(gates[g] in {"fail", "unknown"} for g in ("mechanism_causality", "causal_intervention", "falsifiability"))
     if gates["duplicate_check"] == "fail":
         status = "STOP_OR_MERGE"
@@ -515,7 +552,8 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
         "blocking_gate_count": len(blocking_gates),
         "novelty_grounding_status": novelty_grounding_status,
         "novelty_grounding_blocked": novelty_grounding_blocked,
-        "broad_scope": broad_scope, "oral_bp_requirements_met": oral_requirements,
+        "stage": stage, "broad_scope": broad_scope, "oral_bp_requirements_met": oral_requirements,
+        "scope_manifest": _scope_manifest_audit(scope),
         "scope_flags": flags,
     }
 
@@ -529,8 +567,11 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
     rated_weight = sum(float(cell["weight"]) for cell in details.values() if cell.get("status") == "rated")
     coverage = rated_weight / 100.0
     gates = _gate_summary(card)
+    gate_evidence_audit = _gate_evidence_audit(card, gates)
+    strict_gate_evidence = card.get("gate_evidence_mode", "diagnostic") == "strict"
     dual_axis = _dual_axis_scores(card, novelty, gates)
-    status, layers = _classify_status(conservative_score, novelty, gates, card.get("scope", {}) or {}, dual_axis["idea_quality_score"], dual_axis["evidence_completion_score"])
+    stage = card.get("stage", "idea")
+    status, layers = _classify_status(conservative_score, novelty, gates, card.get("scope", {}) or {}, dual_axis["idea_quality_score"], dual_axis["evidence_completion_score"], stage)
     # A malformed card is not eligible for research triage. Keep its numeric
     # diagnostics visible for repair, but force a blocked state so a high
     # novelty component cannot mask missing required fields.
@@ -538,6 +579,10 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
         status = "STOP_OR_MERGE"
         layers["input_validation_blocked"] = True
         layers["input_validation_errors"] = input_errors
+    elif strict_gate_evidence and gate_evidence_audit["missing_gates"]:
+        status = "HIGH_SCORE_BLOCKED"
+        layers["strict_gate_evidence_blocked"] = True
+        layers["strict_gate_evidence_missing_gates"] = gate_evidence_audit["missing_gates"]
     non_novelty = [name for name in dual_axis["idea_quality_details"] if name != "novelty"]
     novelty_only = bool(dual_axis["idea_quality_details"].get("novelty", {}).get("status") == "rated") and all(
         dual_axis["idea_quality_details"][name].get("status") in {"missing", "invalid"} for name in non_novelty
@@ -572,6 +617,7 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
     result: dict[str, Any] = {
         "protocol": VERSION, "id": card.get("id"), "title": card.get("title"),
         "stage": card.get("stage", "idea"),
+        "claim_class": card.get("claim_class"),
         "p_accept_innovation": {"score_0_10": novelty, **novelty_meta},
         "score_scale": {
             "idea_quality": {"min": 0, "max": 100, "unit": "percent", "interpretation": "descriptive ordinal score"},
@@ -597,7 +643,9 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
         "evidence_completion_details": dual_axis["evidence_completion_details"],
         "status": status, "status_layers": layers, "dimensions": details,
         "gates": gates, "scope": card.get("scope", {}) or {},
-        "gate_evidence_audit": _gate_evidence_audit(card, gates),
+        "scope_manifest_audit": _scope_manifest_audit(card.get("scope", {}) or {}),
+        "gate_evidence_audit": gate_evidence_audit,
+        "gate_evidence_mode": card.get("gate_evidence_mode", "diagnostic"),
         "reviewer_disagreement": _reviewer_disagreement(card),
         "input_validation": {"valid": not input_errors, "errors": input_errors},
         "execution_mode": card.get("execution_mode"),
@@ -683,7 +731,7 @@ def compare_cards(results: list[dict[str, Any]]) -> list[dict[str, Any]]:
 def template() -> dict[str, Any]:
     return {
         "id": "example_id", "title": "One-sentence LLM research idea", "domain": "LLM research",
-        "claim": "A falsifiable claim with a predicted direction and boundary", "stage": "idea",
+        "claim": "A falsifiable claim with a predicted direction and boundary", "stage": "idea", "claim_class": "method", "gate_evidence_mode": "diagnostic",
         "closest_prior": [{"citation": f"Primary paper {i}", "delta": "Exact difference", "evidence": "URL or local locator"} for i in range(1, 4)],
         "novelty": {"routing_mode": "strict_novelty_ruler", "core": {"new_problem": 0, "new_paradigm": 0, "insight": 0, "new_scenario": 0, "new_algorithm": 0, "field_impact": 0}, "pioneer_bonus": 0, "penalties": {"textbook_assembly_exercise": 0, "artificial_closed_assumption_tautology": 0, "zero_gain_overcomplexity": 0}},
         "dimensions": {name: {"status": "missing", "score": None, "evidence": []} for name in DIMENSION_FIELDS},

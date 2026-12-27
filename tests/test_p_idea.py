@@ -110,6 +110,32 @@ class PIdeaTests(unittest.TestCase):
         self.assertEqual(result["gate_evidence_audit"]["status"], "partial")
         self.assertIn("negative_control", result["gate_evidence_audit"]["missing_gates"])
 
+    def test_strict_gate_evidence_blocks_unreferenced_gate_pass(self):
+        value = card(gate_evidence_mode="strict")
+        value["gates"]["mechanism_causality"] = "pass"
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertEqual(result["status"], "HIGH_SCORE_BLOCKED")
+        self.assertTrue(result["status_layers"]["strict_gate_evidence_blocked"])
+
+    def test_scope_manifest_overrides_declared_counts(self):
+        value = card()
+        value["scope"] = {
+            "model_families": 99,
+            "task_families": 99,
+            "independent_dimensions": 99,
+            "independent_holdout": True,
+            "causal_intervention": True,
+            "strong_baseline": True,
+            "scope_manifest": {
+                "model_ids": ["qwen3-8b"],
+                "task_ids": ["boolq"],
+                "independent_dimension_ids": ["time"]
+            },
+        }
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertFalse(result["status_layers"]["scope_flags"]["two_model_families"])
+        self.assertEqual(result["scope_manifest_audit"]["counts"]["model_ids"], 1)
+
     def test_high_signal_missing_prior_map_is_a_novelty_grounding_blocker(self):
         value = card()
         value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 2}
@@ -224,6 +250,7 @@ class PIdeaTests(unittest.TestCase):
 
     def test_oral_candidate_requires_every_hard_gate_and_scope(self):
         value = card()
+        value["stage"] = "draft"
         value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 2}
         for key in p_idea.WEIGHTS:
             if key != "novelty":

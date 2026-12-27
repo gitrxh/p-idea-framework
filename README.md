@@ -40,9 +40,12 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 - `idea_quality_score_status` 和 `evidence_completion_score_status` 显式区分 `missing`、`partial` 和 `complete`，避免空轴的数值 0 被误解为有证据的零分。
 - `evidence_gate_status` 单独显示证据门槛是 `complete`、`partial` 还是 `blocked`。证据轴覆盖率完整不等于所有硬门槛通过。
 - `gate_evidence_audit` 报告 `pass/partial/fail` 门槛是否有 evidence locator。v0.3 先做诊断，后续严格模式再把无引用的 `pass` 设为阻断。
+- `gate_evidence_mode: strict` 会把没有 evidence locator 的非 `unknown` 门槛直接标成 `HIGH_SCORE_BLOCKED`。旧卡片默认 `diagnostic` 以保持兼容。
 - `quality_ranking_eligible` 会排除 novelty-only、输入校验失败和质量覆盖率低于 0.85 的卡片。0.85 是当前 provisional policy，尚未经过外部校准。
 - `nearest_prior_map` 是 novelty grounding 的硬门槛。高分卡片缺少近邻证据时会保留 `blocking_gates`，不能直接进入研究就绪状态。
 - `scope` 中的模型/任务数量必须是数字，留出、因果干预和强基线必须是 JSON 布尔值。字符串 `"false"` 不会被当作真值。
+- 可选的 `scope.scope_manifest` 可以列出真实 `model_ids`、`task_ids` 和 `independent_dimension_ids`。提供 manifest 后，scope 计数优先使用去重后的 ID 数量。
+- `ORAL_BP_CANDIDATE` 只允许在 `stage=draft` 且所有 v0.3 条件通过时出现。
 - `weight_sensitivity` 默认对 novelty、mechanism、falsifiability、evidence_readiness 做 ±20% 一因子扰动。
 - `status_layers` 现在同时列出 `failed_gates`、`unknown_gates`、`partial_gates` 和 `blocking_gates`。`blocking_gates` 是关键门槛中导致当前状态不能放行的具体门槛，便于把 `HIGH_SCORE_BLOCKED` 转成下一步补证据清单。
 - `input_validation` 会报告必需字段、维度分数和门槛值的问题。它只提示卡片需要修复，不改变已有分数或状态计算。

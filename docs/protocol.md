@@ -84,6 +84,8 @@ CLI 还会输出 `input_validation`。它检查必需字段、已评分维度的
 
 卡片可以用 `gate_evidence` 将门槛映射到 evidence locator。CLI 会输出 `gate_evidence_audit`，显示哪些 `pass/partial/fail` 缺少引用。v0.3 先保留旧卡片兼容性并做诊断，严格模式会把没有引用的 `pass` 设为不可放行。
 
+设置 `gate_evidence_mode: strict` 后，缺少 evidence locator 的非 `unknown` 门槛会直接进入 `HIGH_SCORE_BLOCKED`。`scope.scope_manifest` 可以提供真实模型、任务和独立维度 ID，评分器会优先使用去重后的 manifest 数量。`ORAL_BP_CANDIDATE` 仅允许在 `stage=draft` 时出现。
+
 1. `duplicate_check`。最近邻工作已经把核心主张做完时直接停止或合并。
 2. `nearest_prior_map`。至少有三条相关的一手工作和逐条差异，不把“没搜到”当成新颖性证明。该门槛的 `fail` 或 `unknown` 会阻断高分 idea 的研究就绪状态。
 3. `causal_intervention`。存在反事实、do-style、matched-gain 或路径干预。

@@ -38,6 +38,15 @@
         "draft"
       ]
     },
+    "claim_class": {
+      "type": "string",
+      "enum": ["method", "mechanism", "diagnostic", "benchmark", "application", "theory"]
+    },
+    "gate_evidence_mode": {
+      "type": "string",
+      "enum": ["diagnostic", "strict"],
+      "default": "diagnostic"
+    },
     "closest_prior": {
       "type": "array",
       "minItems": 3,
@@ -250,6 +259,14 @@
         "third_dimension_type": {
           "type": "string",
           "minLength": 1
+        },
+        "scope_manifest": {
+          "type": "object",
+          "properties": {
+            "model_ids": {"type": "array", "items": {"type": "string", "minLength": 1}},
+            "task_ids": {"type": "array", "items": {"type": "string", "minLength": 1}},
+            "independent_dimension_ids": {"type": "array", "items": {"type": "string", "minLength": 1}}
+          }
         }
       }
     },
