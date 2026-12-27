@@ -450,3 +450,8 @@
 - Ordinal distance-sensitive metrics are `STOP_OR_MERGE/zero-add`: metric choice changes ranking under skew, while balanced/middle holdouts favor distance-aware scoring.
 - Typed tool-result serialization is `STOP_OR_MERGE/zero-add`: blind JSON dump shifted success=.2483 and unexpected failure=.5231, while typed adapter=1.
 - Region-level versus page-level visual retrieval remains `pending strict dedup` and is not scored.
+
+
+## Round97 region retrieval and Round29 negative-space
+- Region/page visual retrieval is now `STOP_OR_MERGE/zero-add`: page fails dilution, unseen-size and shuffled holdouts while region succeeds, with direct RegionRAG/REVIVE/HierDoc coverage and overlap to existing ledger cards.
+- Round29 application/scientific/data negative-space found no independent mechanism across the listed families. Keep protocol-only coverage.
