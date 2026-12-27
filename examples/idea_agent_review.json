@@ -1,0 +1,67 @@
+{
+  "problem": {
+    "statement": "Detect workflow regressions from fixed fixtures before deployment.",
+    "importance": "A repeatable pre-deployment check can reduce silent changes in an LLM workflow."
+  },
+  "novelty": {
+    "routing_mode": "strict_novelty_ruler",
+    "core": {"new_problem": 0.2, "new_paradigm": 0.1, "insight": 0.5, "new_scenario": 0.6, "new_algorithm": 0.2, "field_impact": 0.8},
+    "pioneer_bonus": 0.0,
+    "penalties": {"textbook_assembly_exercise": 0.4, "artificial_closed_assumption_tautology": 0.0, "zero_gain_overcomplexity": 0.0},
+    "rationale": "The code-only contract and negative controls are useful packaging, but the core regression-testing problem has close prior art.",
+    "confidence": 0.78
+  },
+  "nearest_prior_analysis": {
+    "strongest_overlap": "workflow regression testing",
+    "delta": "Explicit frozen fixtures and negative controls",
+    "missing_search": true,
+    "confidence": 0.58
+  },
+  "mechanism_analysis": {
+    "hypothesis": "Fixture perturbations reveal whether a workflow change causes a measurable regression.",
+    "causal_chain": ["workflow change", "fixture response change", "regression metric"],
+    "intervention": "Inject controlled fixture perturbations and compare with shuffled-label controls.",
+    "alternative_explanations": ["metric drift", "fixture leakage"],
+    "confidence": 0.64
+  },
+  "falsifiability": {
+    "prediction": "The detector should exceed the strongest rule-based baseline at a fixed false-positive rate.",
+    "strongest_counterexample": "It performs no better than the existing checker on held-out fixtures.",
+    "stop_condition": "Stop if recall does not exceed the strongest baseline or the false-positive limit is exceeded.",
+    "confidence": 0.84
+  },
+  "experiment_plan": {
+    "minimal_experiment": "Run the script on versioned frozen fixtures with shuffled-label and irrelevant-perturbation controls.",
+    "metrics": ["regression recall", "false-positive rate", "runtime"],
+    "baselines": ["majority decision", "existing rule-based checker"],
+    "negative_controls": ["shuffled labels", "irrelevant input perturbation"],
+    "holdouts": ["version-held-out fixtures"]
+  },
+  "quality_dimensions": {
+    "mechanism": {"score": 2.8, "rationale": "A measurable causal chain is stated, but no pilot result is available.", "evidence": ["claim", "experiment_plan"]},
+    "falsifiability": {"score": 3.8, "rationale": "The card has a metric-based counterexample and stop condition.", "evidence": ["application_audit.stop_conditions"]},
+    "value": {"score": 3.3, "rationale": "Pre-deployment regression detection has practical value.", "evidence": ["claim"]},
+    "feasibility": {"score": 4.1, "rationale": "The code-only script and fixed inputs make implementation concrete.", "evidence": ["application_audit.runnable_script"]}
+  },
+  "evidence_audit": {
+    "evidence_readiness": {"status": "missing", "score": null, "evidence": []},
+    "breadth": {"status": "missing", "score": null, "evidence": []},
+    "baseline_separation": {"status": "missing", "score": null, "evidence": []}
+  },
+  "gate_audit": {
+    "duplicate_check": "unknown",
+    "nearest_prior_map": "unknown",
+    "mechanism_causality": "unknown",
+    "causal_intervention": "unknown",
+    "falsifiability": "unknown",
+    "negative_control": "unknown",
+    "independent_holdout": "unknown",
+    "cross_task_external_validity": "unknown",
+    "strong_baseline": "unknown",
+    "artifact_controls": "unknown",
+    "reproducibility": "unknown"
+  },
+  "scope_audit": {"model_families": 0, "task_families": 0, "independent_dimensions": 0, "independent_holdout": false, "causal_intervention": false, "strong_baseline": false},
+  "uncertainties": ["No independent prior search was supplied.", "No experiment has been run."],
+  "review_summary": "Promising engineering idea with ordinary novelty and missing external evidence."
+}

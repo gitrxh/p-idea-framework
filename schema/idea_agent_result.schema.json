@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/idea-benchmark/idea-agent-result.schema.json",
+  "title": "评测Idea structured agent result",
+  "description": "Codex analysis plus deterministic local score. It is not an acceptance model.",
+  "type": "object",
+  "required": ["protocol", "product_name", "id", "analysis", "score_result", "p_accept_emitted", "acceptance_probability_emitted"],
+  "properties": {
+    "protocol": {"type": "string"},
+    "product_name": {"const": "评测Idea"},
+    "id": {"type": "string"},
+    "title": {"type": "string"},
+    "model": {"type": "string"},
+    "review_metadata": {"type": "object"},
+    "analysis": {
+      "type": "object",
+      "required": ["problem", "novelty", "nearest_prior_analysis", "mechanism_analysis", "falsifiability", "experiment_plan", "quality_dimensions", "evidence_audit", "gate_audit", "scope_audit", "uncertainties", "review_summary"],
+      "properties": {
+        "problem": {"type": "object"},
+        "novelty": {"type": "object"},
+        "nearest_prior_analysis": {"type": "object"},
+        "mechanism_analysis": {"type": "object"},
+        "falsifiability": {"type": "object"},
+        "experiment_plan": {"type": "object"},
+        "quality_dimensions": {"type": "object"},
+        "evidence_audit": {"type": "object"},
+        "gate_audit": {"type": "object"},
+        "scope_audit": {"type": "object"},
+        "uncertainties": {"type": "array", "items": {"type": "string"}},
+        "review_summary": {"type": "string"}
+      }
+    },
+    "score_input": {"type": "object"},
+    "score_result": {"type": "object"},
+    "p_accept_emitted": {"const": false},
+    "acceptance_probability_emitted": {"const": false},
+    "quality_interpretation": {"type": "string"}
+  },
+  "additionalProperties": true
+}

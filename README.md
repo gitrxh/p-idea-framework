@@ -12,6 +12,18 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 & 'D:\Anaconda\python.exe' .\p_idea.py batch --input .\ideas.json --output .\ideas.scores.json
 & 'D:\Anaconda\python.exe' .\p_idea.py compare --input .\ideas.json --output .\ideas.compare.json
 
+# 结构化 Codex 智能体：先分析机制/反例/实验，再调用本地确定性评分器
+& 'D:\Anaconda\python.exe' experiments\run_idea_agent.py `
+  --input .\my_idea.json `
+  --output .\my_idea.agent.json `
+  --model gpt-6.3-astra
+
+# 离线重放智能体评测，适合测试和审计
+& 'D:\Anaconda\python.exe' experiments\run_idea_agent.py `
+  --input .\examples\application_code_only_card.json `
+  --review .\examples\idea_agent_review.json `
+  --output .\outputs\IDEA_AGENT_EXAMPLE.json
+
 # 将 overnight Markdown ledger 转成保留诊断字段的批量卡片
 & 'D:\Anaconda\python.exe' experiments\ledger_to_cards.py `
   --input ..\OVERNIGHT_IDEA_LEDGER_2026-12-27.md `
@@ -22,6 +34,16 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 ```
 
 `score` 接受一个对象或对象数组。`batch` 明确要求批量输入。`compare` 会先评分，再输出每一对 idea 的分差和诊断性胜者。所有命令均只读本地 JSON，不调用模型或网络。
+
+`run_idea_agent.py` 是可选的模型层。它只调用用户配置的 Codex provider，默认模型为
+`gpt-6.3-astra`，不会使用 Qwen。模型输出必须通过
+[`docs/idea_agent_protocol.md`](docs/idea_agent_protocol.md) 的结构化合同，随后由
+`p_idea.score_card` 重新计算分数和状态。实验计划、模型推理或一句“已验证”不能把
+missing evidence 自动升级为 rated evidence。
+
+需要更稳定的质量判断时，可以用 `--models gpt-6.3-astra gpt-6.2-astra` 做双模型
+ensemble。它只平均质量轴的数值判断，并记录每个维度的范围与标准差。模型一致性仍然
+不是独立人类真值。
 
 中文产品名是 **评测Idea**。`idea-benchmark` 是英文兼容命令，`p-idea` 和字段中的 `P-Idea` 名称继续保留，以兼容已有评分卡和脚本。
 

@@ -1,0 +1,847 @@
+{
+  "protocol": "评测Idea agent v0.6",
+  "product_name": "评测Idea",
+  "id": "APP-CODE-001",
+  "title": "Code-only workflow regression detector",
+  "model": "offline_review",
+  "review_metadata": {
+    "status": "offline_review",
+    "model": "offline_review"
+  },
+  "analysis": {
+    "problem": {
+      "statement": "Detect workflow regressions from fixed fixtures before deployment.",
+      "importance": "A repeatable pre-deployment check can reduce silent changes in an LLM workflow."
+    },
+    "novelty": {
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 0.2,
+        "new_paradigm": 0.1,
+        "insight": 0.5,
+        "new_scenario": 0.6,
+        "new_algorithm": 0.2,
+        "field_impact": 0.8
+      },
+      "pioneer_bonus": 0.0,
+      "penalties": {
+        "textbook_assembly_exercise": 0.4,
+        "artificial_closed_assumption_tautology": 0.0,
+        "zero_gain_overcomplexity": 0.0
+      },
+      "rationale": "The code-only contract and negative controls are useful packaging, but the core regression-testing problem has close prior art.",
+      "confidence": 0.78
+    },
+    "nearest_prior_analysis": {
+      "strongest_overlap": "workflow regression testing",
+      "delta": "Explicit frozen fixtures and negative controls",
+      "missing_search": true,
+      "confidence": 0.58
+    },
+    "mechanism_analysis": {
+      "hypothesis": "Fixture perturbations reveal whether a workflow change causes a measurable regression.",
+      "causal_chain": [
+        "workflow change",
+        "fixture response change",
+        "regression metric"
+      ],
+      "intervention": "Inject controlled fixture perturbations and compare with shuffled-label controls.",
+      "alternative_explanations": [
+        "metric drift",
+        "fixture leakage"
+      ],
+      "confidence": 0.64
+    },
+    "falsifiability": {
+      "prediction": "The detector should exceed the strongest rule-based baseline at a fixed false-positive rate.",
+      "strongest_counterexample": "It performs no better than the existing checker on held-out fixtures.",
+      "stop_condition": "Stop if recall does not exceed the strongest baseline or the false-positive limit is exceeded.",
+      "confidence": 0.84
+    },
+    "experiment_plan": {
+      "minimal_experiment": "Run the script on versioned frozen fixtures with shuffled-label and irrelevant-perturbation controls.",
+      "metrics": [
+        "regression recall",
+        "false-positive rate",
+        "runtime"
+      ],
+      "baselines": [
+        "majority decision",
+        "existing rule-based checker"
+      ],
+      "negative_controls": [
+        "shuffled labels",
+        "irrelevant input perturbation"
+      ],
+      "holdouts": [
+        "version-held-out fixtures"
+      ]
+    },
+    "quality_dimensions": {
+      "mechanism": {
+        "score": 2.8,
+        "rationale": "A measurable causal chain is stated, but no pilot result is available.",
+        "evidence": [
+          "claim",
+          "experiment_plan"
+        ]
+      },
+      "falsifiability": {
+        "score": 3.8,
+        "rationale": "The card has a metric-based counterexample and stop condition.",
+        "evidence": [
+          "application_audit.stop_conditions"
+        ]
+      },
+      "value": {
+        "score": 3.3,
+        "rationale": "Pre-deployment regression detection has practical value.",
+        "evidence": [
+          "claim"
+        ]
+      },
+      "feasibility": {
+        "score": 4.1,
+        "rationale": "The code-only script and fixed inputs make implementation concrete.",
+        "evidence": [
+          "application_audit.runnable_script"
+        ]
+      }
+    },
+    "evidence_audit": {
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      }
+    },
+    "gate_audit": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "unknown",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope_audit": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "uncertainties": [
+      "No independent prior search was supplied.",
+      "No experiment has been run."
+    ],
+    "review_summary": "Promising engineering idea with ordinary novelty and missing external evidence."
+  },
+  "score_input": {
+    "id": "APP-CODE-001",
+    "title": "Code-only workflow regression detector",
+    "domain": "LLM application workflow",
+    "claim": "A deterministic script can detect workflow regressions under fixed input fixtures before deployment.",
+    "stage": "idea",
+    "closest_prior": [
+      {
+        "citation": "workflow regression testing",
+        "delta": "Adds explicit negative controls and a code-only stop contract",
+        "evidence": "local reference placeholder"
+      },
+      {
+        "citation": "workflow regression testing",
+        "delta": "Adds explicit negative controls and a code-only stop contract",
+        "evidence": "local reference placeholder"
+      },
+      {
+        "citation": "workflow regression testing",
+        "delta": "Adds explicit negative controls and a code-only stop contract",
+        "evidence": "local reference placeholder"
+      }
+    ],
+    "novelty": {
+      "status": "rated",
+      "routing_mode": "strict_novelty_ruler",
+      "core": {
+        "new_problem": 0.2,
+        "new_paradigm": 0.1,
+        "insight": 0.5,
+        "new_scenario": 0.6,
+        "new_algorithm": 0.2,
+        "field_impact": 0.8
+      },
+      "pioneer_bonus": 0.0,
+      "penalties": {
+        "textbook_assembly_exercise": 0.4,
+        "artificial_closed_assumption_tautology": 0.0,
+        "zero_gain_overcomplexity": 0.0
+      }
+    },
+    "dimensions": {
+      "mechanism": {
+        "status": "rated",
+        "score": 2.8,
+        "evidence": [
+          "claim",
+          "experiment_plan"
+        ],
+        "provenance": "codex_idea_judgment",
+        "rationale": "A measurable causal chain is stated, but no pilot result is available."
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3.8,
+        "evidence": [
+          "application_audit.stop_conditions"
+        ],
+        "provenance": "codex_idea_judgment",
+        "rationale": "The card has a metric-based counterexample and stop condition."
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "evidence": []
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.1,
+        "evidence": [
+          "application_audit.runnable_script"
+        ],
+        "provenance": "codex_idea_judgment",
+        "rationale": "The code-only script and fixed inputs make implementation concrete."
+      },
+      "value": {
+        "status": "rated",
+        "score": 3.3,
+        "evidence": [
+          "claim"
+        ],
+        "provenance": "codex_idea_judgment",
+        "rationale": "Pre-deployment regression detection has practical value."
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "unknown",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "reviewers": [],
+    "idea_type": "application",
+    "execution_mode": "code_only",
+    "application_audit": {
+      "runnable_script": {
+        "path": "scripts/run_regression.py",
+        "command": "python scripts/run_regression.py --input fixtures/ --output outputs/metrics.json",
+        "expected_outputs": [
+          "outputs/metrics.json"
+        ]
+      },
+      "inputs": [
+        "versioned JSON fixtures",
+        "frozen model-response fixtures"
+      ],
+      "metrics": [
+        "regression recall",
+        "false-positive rate",
+        "runtime"
+      ],
+      "baselines": [
+        "majority decision",
+        "existing rule-based checker"
+      ],
+      "negative_controls": [
+        "shuffled labels",
+        "irrelevant input perturbation"
+      ],
+      "stop_conditions": [
+        "stop if recall does not exceed the strongest baseline",
+        "stop if false-positive rate exceeds the preset limit"
+      ],
+      "hardware_demo_required": false
+    },
+    "agent_review": {
+      "problem": {
+        "statement": "Detect workflow regressions from fixed fixtures before deployment.",
+        "importance": "A repeatable pre-deployment check can reduce silent changes in an LLM workflow."
+      },
+      "novelty": {
+        "routing_mode": "strict_novelty_ruler",
+        "core": {
+          "new_problem": 0.2,
+          "new_paradigm": 0.1,
+          "insight": 0.5,
+          "new_scenario": 0.6,
+          "new_algorithm": 0.2,
+          "field_impact": 0.8
+        },
+        "pioneer_bonus": 0.0,
+        "penalties": {
+          "textbook_assembly_exercise": 0.4,
+          "artificial_closed_assumption_tautology": 0.0,
+          "zero_gain_overcomplexity": 0.0
+        },
+        "rationale": "The code-only contract and negative controls are useful packaging, but the core regression-testing problem has close prior art.",
+        "confidence": 0.78
+      },
+      "nearest_prior_analysis": {
+        "strongest_overlap": "workflow regression testing",
+        "delta": "Explicit frozen fixtures and negative controls",
+        "missing_search": true,
+        "confidence": 0.58
+      },
+      "mechanism_analysis": {
+        "hypothesis": "Fixture perturbations reveal whether a workflow change causes a measurable regression.",
+        "causal_chain": [
+          "workflow change",
+          "fixture response change",
+          "regression metric"
+        ],
+        "intervention": "Inject controlled fixture perturbations and compare with shuffled-label controls.",
+        "alternative_explanations": [
+          "metric drift",
+          "fixture leakage"
+        ],
+        "confidence": 0.64
+      },
+      "falsifiability": {
+        "prediction": "The detector should exceed the strongest rule-based baseline at a fixed false-positive rate.",
+        "strongest_counterexample": "It performs no better than the existing checker on held-out fixtures.",
+        "stop_condition": "Stop if recall does not exceed the strongest baseline or the false-positive limit is exceeded.",
+        "confidence": 0.84
+      },
+      "experiment_plan": {
+        "minimal_experiment": "Run the script on versioned frozen fixtures with shuffled-label and irrelevant-perturbation controls.",
+        "metrics": [
+          "regression recall",
+          "false-positive rate",
+          "runtime"
+        ],
+        "baselines": [
+          "majority decision",
+          "existing rule-based checker"
+        ],
+        "negative_controls": [
+          "shuffled labels",
+          "irrelevant input perturbation"
+        ],
+        "holdouts": [
+          "version-held-out fixtures"
+        ]
+      },
+      "quality_dimensions": {
+        "mechanism": {
+          "score": 2.8,
+          "rationale": "A measurable causal chain is stated, but no pilot result is available.",
+          "evidence": [
+            "claim",
+            "experiment_plan"
+          ]
+        },
+        "falsifiability": {
+          "score": 3.8,
+          "rationale": "The card has a metric-based counterexample and stop condition.",
+          "evidence": [
+            "application_audit.stop_conditions"
+          ]
+        },
+        "value": {
+          "score": 3.3,
+          "rationale": "Pre-deployment regression detection has practical value.",
+          "evidence": [
+            "claim"
+          ]
+        },
+        "feasibility": {
+          "score": 4.1,
+          "rationale": "The code-only script and fixed inputs make implementation concrete.",
+          "evidence": [
+            "application_audit.runnable_script"
+          ]
+        }
+      },
+      "evidence_audit": {
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "evidence": []
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "evidence": []
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "evidence": []
+        }
+      },
+      "gate_audit": {
+        "duplicate_check": "unknown",
+        "nearest_prior_map": "unknown",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "unknown",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "unknown",
+        "reproducibility": "unknown"
+      },
+      "scope_audit": {
+        "model_families": 0,
+        "task_families": 0,
+        "independent_dimensions": 0,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "uncertainties": [
+        "No independent prior search was supplied.",
+        "No experiment has been run."
+      ],
+      "review_summary": "Promising engineering idea with ordinary novelty and missing external evidence."
+    }
+  },
+  "score_result": {
+    "protocol": "评测Idea v0.5 (Idea-Benchmark/P-Idea compatible)",
+    "id": "APP-CODE-001",
+    "title": "Code-only workflow regression detector",
+    "stage": "idea",
+    "claim_class": null,
+    "p_accept_innovation": {
+      "score_0_10": 1,
+      "route": "strict_novelty_ruler",
+      "base": 1.6,
+      "penalty": 0.4
+    },
+    "score_scale": {
+      "idea_quality": {
+        "min": 0,
+        "max": 100,
+        "unit": "percent",
+        "interpretation": "descriptive ordinal score"
+      },
+      "evidence_completion": {
+        "min": 0,
+        "max": 100,
+        "unit": "percent",
+        "interpretation": "descriptive completion score"
+      },
+      "n0_innovation": {
+        "min": 0,
+        "max": 10,
+        "unit": "points",
+        "percent_equivalent": true
+      }
+    },
+    "idea_score": 29.2,
+    "raw_score": 44.92,
+    "conservative_score": 29.2,
+    "coverage": 0.65,
+    "legacy_composite": {
+      "idea_score": 29.2,
+      "raw_score": 44.92,
+      "coverage": 0.65,
+      "note": "Compatibility composite. Do not use as the sole primary ranking."
+    },
+    "idea_quality_score": 50.3,
+    "idea_quality_raw_score": 50.3,
+    "idea_quality_conservative_score": 50.3,
+    "idea_quality_coverage": 1.0,
+    "idea_quality_score_status": "complete",
+    "idea_quality_details": {
+      "novelty": {
+        "status": "rated",
+        "score": 1.0,
+        "max": 10.0,
+        "weight": 30.0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 2.8,
+        "max": 5.0,
+        "weight": 25.0
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3.8,
+        "max": 5.0,
+        "weight": 20.0
+      },
+      "value": {
+        "status": "rated",
+        "score": 3.3,
+        "max": 5.0,
+        "weight": 15.0
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.1,
+        "max": 5.0,
+        "weight": 10.0
+      }
+    },
+    "quality_ranking_eligible": true,
+    "quality_exclusion_reason": null,
+    "evidence_completion_score": 0.0,
+    "evidence_completion_raw_score": 0.0,
+    "evidence_completion_coverage": 0.0,
+    "evidence_completion_score_status": "missing",
+    "evidence_gate_status": "blocked",
+    "evidence_completion_details": {
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 20.0
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0
+      },
+      "causal_intervention": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "source_gate_status": "unknown"
+      },
+      "independent_holdout": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "source_gate_status": "unknown"
+      },
+      "negative_control": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "source_gate_status": "unknown"
+      },
+      "artifact_controls": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "source_gate_status": "unknown"
+      },
+      "reproducibility": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 5.0,
+        "source_gate_status": "unknown"
+      }
+    },
+    "status": "STOP_OR_MERGE",
+    "status_layers": {
+      "score_band": "low",
+      "evidence_band": "sparse",
+      "gate_band": "partial",
+      "critical_fail": false,
+      "critical_unknown": true,
+      "all_gates_pass": false,
+      "mechanism_blocked": true,
+      "failed_gates": [],
+      "unknown_gates": [
+        "duplicate_check",
+        "nearest_prior_map",
+        "mechanism_causality",
+        "causal_intervention",
+        "falsifiability",
+        "negative_control",
+        "independent_holdout",
+        "cross_task_external_validity",
+        "strong_baseline",
+        "artifact_controls",
+        "reproducibility"
+      ],
+      "partial_gates": [],
+      "blocking_gates": [
+        "duplicate_check",
+        "nearest_prior_map",
+        "mechanism_causality",
+        "causal_intervention",
+        "falsifiability",
+        "negative_control",
+        "independent_holdout",
+        "cross_task_external_validity",
+        "strong_baseline",
+        "artifact_controls",
+        "reproducibility"
+      ],
+      "blocking_gate_count": 11,
+      "novelty_grounding_status": "unknown",
+      "novelty_grounding_blocked": true,
+      "stage": "idea",
+      "broad_scope": false,
+      "oral_bp_requirements_met": false,
+      "scope_manifest": {
+        "status": "missing",
+        "model_ids": [],
+        "task_ids": [],
+        "independent_dimension_ids": []
+      },
+      "scope_flags": {
+        "two_model_families": false,
+        "two_task_families": false,
+        "third_independent_dimension": false,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "score_quality": "mixed_or_evidence_rated",
+      "quality_ranking_eligible": true,
+      "quality_exclusion_reason": null,
+      "quality_ranking_policy": "exclude novelty-only, input-invalid, and quality coverage below 0.85",
+      "primary_axes": {
+        "idea_quality_score": 50.3,
+        "idea_quality_score_status": "complete",
+        "evidence_completion_score": 0.0,
+        "evidence_completion_score_status": "missing",
+        "evidence_gate_status": "blocked",
+        "quality_ranking_eligible": true,
+        "quality_exclusion_reason": null,
+        "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+      }
+    },
+    "dimensions": {
+      "novelty": {
+        "status": "rated",
+        "score": 1,
+        "max": 10,
+        "weight": 25.0,
+        "evidence_count": 0
+      },
+      "mechanism": {
+        "status": "rated",
+        "score": 2.8,
+        "max": 5.0,
+        "weight": 20.0,
+        "evidence_count": 2
+      },
+      "falsifiability": {
+        "status": "rated",
+        "score": 3.8,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 1
+      },
+      "evidence_readiness": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 15.0,
+        "evidence_count": 0
+      },
+      "breadth": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "baseline_separation": {
+        "status": "missing",
+        "score": null,
+        "max": 5.0,
+        "weight": 10.0,
+        "evidence_count": 0
+      },
+      "feasibility": {
+        "status": "rated",
+        "score": 4.1,
+        "max": 5.0,
+        "weight": 5.0,
+        "evidence_count": 1
+      }
+    },
+    "gates": {
+      "duplicate_check": "unknown",
+      "nearest_prior_map": "unknown",
+      "mechanism_causality": "unknown",
+      "causal_intervention": "unknown",
+      "falsifiability": "unknown",
+      "negative_control": "unknown",
+      "independent_holdout": "unknown",
+      "cross_task_external_validity": "unknown",
+      "strong_baseline": "unknown",
+      "artifact_controls": "unknown",
+      "reproducibility": "unknown"
+    },
+    "scope": {
+      "model_families": 0,
+      "task_families": 0,
+      "independent_dimensions": 0,
+      "independent_holdout": false,
+      "causal_intervention": false,
+      "strong_baseline": false
+    },
+    "scope_manifest_audit": {
+      "status": "missing",
+      "model_ids": [],
+      "task_ids": [],
+      "independent_dimension_ids": []
+    },
+    "gate_evidence_audit": {
+      "status": "not_applicable",
+      "provided_gates": [],
+      "missing_gates": []
+    },
+    "gate_evidence_mode": "diagnostic",
+    "reviewer_disagreement": {
+      "n_reviewers": 0,
+      "status": "not_recorded",
+      "dimensions": {}
+    },
+    "input_validation": {
+      "valid": true,
+      "errors": []
+    },
+    "execution_mode": "code_only",
+    "application_audit": {
+      "runnable_script": {
+        "path": "scripts/run_regression.py",
+        "command": "python scripts/run_regression.py --input fixtures/ --output outputs/metrics.json",
+        "expected_outputs": [
+          "outputs/metrics.json"
+        ]
+      },
+      "inputs": [
+        "versioned JSON fixtures",
+        "frozen model-response fixtures"
+      ],
+      "metrics": [
+        "regression recall",
+        "false-positive rate",
+        "runtime"
+      ],
+      "baselines": [
+        "majority decision",
+        "existing rule-based checker"
+      ],
+      "negative_controls": [
+        "shuffled labels",
+        "irrelevant input perturbation"
+      ],
+      "stop_conditions": [
+        "stop if recall does not exceed the strongest baseline",
+        "stop if false-positive rate exceeds the preset limit"
+      ],
+      "hardware_demo_required": false
+    },
+    "score_is_not_p_accept": true,
+    "weight_sensitivity": {
+      "method": "one-factor weight perturbation by +/-20 percent",
+      "scenarios": [
+        {
+          "scenario": "baseline",
+          "raw_score": 44.92,
+          "conservative_score": 29.2
+        },
+        {
+          "scenario": "novelty_up20",
+          "raw_score": 44.55,
+          "conservative_score": 28.29
+        },
+        {
+          "scenario": "novelty_down20",
+          "raw_score": 45.44,
+          "conservative_score": 30.21
+        },
+        {
+          "scenario": "mechanism_up20",
+          "raw_score": 47.39,
+          "conservative_score": 30.23
+        },
+        {
+          "scenario": "mechanism_down20",
+          "raw_score": 42.43,
+          "conservative_score": 28.08
+        },
+        {
+          "scenario": "falsifiability_up20",
+          "raw_score": 47.68,
+          "conservative_score": 30.56
+        },
+        {
+          "scenario": "falsifiability_down20",
+          "raw_score": 42.12,
+          "conservative_score": 27.75
+        },
+        {
+          "scenario": "evidence_readiness_up20",
+          "raw_score": 46.27,
+          "conservative_score": 28.35
+        },
+        {
+          "scenario": "evidence_readiness_down20",
+          "raw_score": 43.58,
+          "conservative_score": 30.1
+        }
+      ],
+      "conservative_range": [
+        27.75,
+        30.56
+      ]
+    }
+  },
+  "p_accept_emitted": false,
+  "acceptance_probability_emitted": false,
+  "quality_interpretation": "provisional structured idea judgment, not P(Accept)"
+}
