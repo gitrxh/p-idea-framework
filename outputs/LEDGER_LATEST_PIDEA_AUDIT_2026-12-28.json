@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T20:11:21.160099+00:00",
-    "scope": "Round74 exactly-once and adaptive benchmark strict dedup",
+    "snapshot_generated_utc": "2026-12-27T20:13:02.834506+00:00",
+    "scope": "Round75 compositional equivalence strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 102,
+    "zero_add_note_count": 103,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1314,6 +1314,12 @@
       "id": "ADAPTIVE-BENCHMARK-REFRESH",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Shortcut static accuracy=.9484, reversed holdout=.0503 and adaptive refresh=.4986. AutoSciBench (arXiv:2610.05140), The More You Automate (arXiv:2509.08713) and SCI-AGENT-EXAM directly cover adaptive benchmark refresh and shortcut failure. Keep as benchmark regression control."
+    },
+    {
+      "round": "Round75",
+      "id": "COMPOSITIONAL-EQUIVALENCE-HOLDOUT",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Direct shortcut accuracy on equivalent compositions is 1.0, but non-equivalent holdout is 0 and random is .5001; stepwise is about .949. Evaluating Compositional Generalization in Transformers (arXiv:2611.13498), Skill Taxonomy Guided Synthesis (arXiv:2601.03676) and compositional data-to-text (arXiv:2312.02748) directly cover the family. Keep as equivalence-aware split regression."
     }
   ],
   "latest_update": {
@@ -1715,6 +1721,11 @@
       "new_independent_cards": 0,
       "exactly_once_lost_ack": "STOP_OR_MERGE/zero-add",
       "adaptive_benchmark_refresh": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false
+    },
+    "round75": {
+      "new_independent_cards": 0,
+      "compositional_equivalence": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
     }
   },
