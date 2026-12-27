@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T20:22:13.969773+00:00",
-    "scope": "Round78 temporal alignment strict dedup",
+    "snapshot_generated_utc": "2026-12-27T20:24:17.486434+00:00",
+    "scope": "Round79 SQL optimizer and figure semantics strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 111,
+    "zero_add_note_count": 114,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1368,6 +1368,24 @@
       "id": "CROSS-MODAL-TEMPORAL-SYNC",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Fixed-offset development accuracy=1.0 but reverse holdout=.4999; one-beacon drift=.6065 and two-beacon drift=1.0. MTA (arXiv:2612.07131), MMTA (arXiv:2610.17856), RTime-QA (arXiv:2505.19125) and Daily-Omni (arXiv:2505.17862) directly cover temporal alignment. Keep as temporal-alignment regression."
+    },
+    {
+      "round": "Round79",
+      "id": "SQL-NULL-THREE-VALUED-SEMANTICS",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Host boolean/coalesce holdout semantic accuracy=.3341 versus SQL3VL/IS DISTINCT FROM=1.0. SQL NULL theory and official documentation directly cover the semantics. Keep as SQL regression control."
+    },
+    {
+      "round": "Round79",
+      "id": "OPTIMIZER-RESUME-INTEGRITY",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Unseen curvature-10 full resume mean loss=.000060, reset momentum=.013436 and reset schedule=.323607. Plumbline (arXiv:2611.13393), Availability-Aware Training (arXiv:2609.22087) and LayerCheck directly cover optimizer-state resume integrity."
+    },
+    {
+      "round": "Round79",
+      "id": "SCIENTIFIC-FIGURE-DIRECTED-FLOW",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Undirected shortcut dev=1.0 but reverse=.4994, branch=.6322 and edge reversal=.5655; directed path=1.0. SciFigBench (arXiv:2610.27087) and the EMNLP 2026 official implementation directly cover directed scientific-figure flow."
     }
   ],
   "latest_update": {
@@ -1799,6 +1817,13 @@
     "round78_temporal_sync": {
       "new_independent_cards": 0,
       "cross_modal_temporal_sync": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false
+    },
+    "round79": {
+      "new_independent_cards": 0,
+      "sql_null_semantics": "STOP_OR_MERGE/zero-add",
+      "optimizer_resume_integrity": "STOP_OR_MERGE/zero-add",
+      "scientific_figure_directed_flow": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
     }
   },

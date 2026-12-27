@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T20:22:13.969773+00:00`
+- Generated UTC: `2026-12-27T20:24:17.486434+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -195,7 +195,7 @@
 - Test-order early-exit is `STOP_OR_MERGE/zero-add`. Visible-first hidden correctness is .6657/.6678 regression-free versus 1.0 for hidden-first. Merge into Round42–47 and BP-00 regression audits.
 
 
-## Round78 temporal alignment audit audit
+## Round79 SQL optimizer and figure semantics audit audit
 - Manual gradient CPU v2 anti-aligned average is +33.3pp, same/orthogonal are 0pp and label shuffle is +1.7pp with norm error below 1e-16. ReCo/TGRL/gradient surgery are direct neighbors. Tiny-decoder and real-RLVR gates remain unpassed, so this stays protocol-only with no new card or Idea Quality upgrade.
 
 
@@ -228,3 +228,9 @@
 - Cross-modal coreference is `STOP_OR_MERGE/zero-add`: aligned=1.0, permuted=.2458, unseen count=.1666, key binding=1.0.
 - Pagination cursor is `STOP_OR_MERGE/zero-add`: offset completeness=.2507, timestamp-only=.7509, opaque composite cursor=1.0.
 - Dialogue denominator is `STOP_OR_MERGE/zero-add`: turn-average=.4664 versus dialogue-complete=.0566 on unseen follow-up.
+
+
+## Round79 SQL, optimizer and figure semantics
+- SQL NULL three-valued semantics is `STOP_OR_MERGE/zero-add`: host boolean/coalesce accuracy=.3341 versus SQL3VL/IS DISTINCT FROM=1.0.
+- Optimizer resume integrity is `STOP_OR_MERGE/zero-add`: full resume loss=.000060 versus reset momentum=.013436 and reset schedule=.323607.
+- Scientific figure directed flow is `STOP_OR_MERGE/zero-add`: undirected shortcut fails reverse/branch/edge reversal while directed path remains 1.0.
