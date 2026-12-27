@@ -295,3 +295,9 @@
 - Archive path containment is `STOP_OR_MERGE/zero-add`: raw-join containment is .168059 with escape .831941 on malicious holdout, while canonical containment is 1.0.
 - Large-integer tool precision is `STOP_OR_MERGE/zero-add`: native-float holdout overall is .2984 with shifted success 0, while literal-preserving policies reach 1.0.
 - Both remain regression controls with direct standards coverage. No Idea Quality, Evidence Completion, status or award field changed.
+
+
+## Round88 special floating values and F6A-22
+- Special floating-value guard is `STOP_OR_MERGE/zero-add`: naive unsafe acceptance is .333755/.342596 across holdouts, while finite guarding reaches valid accuracy 1.0.
+- F6A-22 angular-variance clipping is a `STOP_OR_MERGE` protocol refinement. Its provisional IQ=72 and EC=24 are excluded from the scored idea table and cannot support Major or Best Paper claims.
+- No scored idea, status count or award field changed.

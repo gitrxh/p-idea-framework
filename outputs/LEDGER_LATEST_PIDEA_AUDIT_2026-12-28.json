@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 133,
+    "zero_add_note_count": 135,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1501,6 +1501,18 @@
       "id": "LARGE-INTEGER-TOOL-PRECISION",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "With safe integer limit 9007199254740991, development safe IDs make native-float, preserve-literal and use-number policies all 1.0. Holdout with unsafe IDs, negatives and nested values yields native-float overall=.2984 and shifted success=0, while preserve-literal/use-number=1.0 with clean false alarm=0. JSON/IEEE-754 and tool-argument precision guidance directly cover the mechanism. Keep as tool-transport regression control."
+    },
+    {
+      "round": "Round88",
+      "id": "SPECIAL-FLOATING-VALUE-GUARD",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "NaN/+Inf/-Inf threshold gate: naive unsafe acceptance=.333755 on 30% holdout and .342596 on 60% holdout, while finite_guard rejects all invalid values and valid accuracy is 1.0. IEEE-754 semantics and Python isfinite directly cover the mechanism. Keep as numeric-input regression control."
+    },
+    {
+      "round": "F6A-22",
+      "id": "F6A-22-ANGULAR-VARIANCE-CLIPPING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "100-seed 2D quadratic CPU audit shows angular clipping is a refinement only. Harmful branch MSE is 7.01e-4 with clipping versus 8.24e-4 without early, but final 1.05e-5 is worse; legitimate branch final is 1.19e-6 versus 1.31e-6. Gradient-clipping theory and Adaptive Gradient Regularization directly cover the mechanism. Provisional IQ=72 and EC=24 are protocol-only and excluded from the scored idea table."
     }
   ],
   "latest_update": {
@@ -2026,6 +2038,15 @@
       "archive_path_containment": "STOP_OR_MERGE/zero-add",
       "large_integer_tool_precision": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
+    },
+    "round88_float_and_f6a": {
+      "new_independent_cards": 0,
+      "special_floating_value_guard": "STOP_OR_MERGE/zero-add",
+      "f6a_22_angular_variance_clipping": "STOP_OR_MERGE refinement",
+      "f6a_22_provisional_idea_quality": 72,
+      "f6a_22_provisional_evidence_completion": 24,
+      "scores_changed": false,
+      "major_or_best_paper": false
     }
   },
   "protocol_pending_notes": [
