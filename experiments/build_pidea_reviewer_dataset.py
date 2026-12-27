@@ -47,7 +47,7 @@ def main() -> int:
             source = inputs.get(id_value); target = targets.get(id_value)
             if source is None or target is None:
                 counts["missing_target"] += 1; continue
-            if score.get("parser_status") != "ok":
+            if score.get("parser_status") not in {"ok", "split_after_error"} or score.get("n0_innovation") is None:
                 counts["invalid_score"] += 1; continue
             year = int(source["year"]); split = split_for(id_value, year); split_counts[split] = split_counts.get(split, 0) + 1
             record = {
