@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:57:32.190979+00:00",
-    "scope": "Round69 reliability estimator and correlated consensus strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:59:46.454584+00:00",
+    "scope": "Round70 prioritization and environment specification strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 92,
+    "zero_add_note_count": 94,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1254,6 +1254,18 @@
       "id": "MULTIAGENT-CORRELATED-CONSENSUS",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Shared-bias majority=.2815, unanimity coverage=.7983 and unanimous risk=.8783. Co-Scientist/Nature 2026, Demystifying Multi-Agent Debate (arXiv:2601.19921) and INDIBATOR directly cover correlated consensus errors. Keep as correlated-error regression."
+    },
+    {
+      "round": "Round70",
+      "id": "NOVELTY-FEASIBILITY-PRIORITIZATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "On anti-correlated holdout, novelty-first success=.0038 versus feasibility-first=.9997. AgentIdeaBench, HARPA, Can LLMs Generate Novel Research Ideas, Co-Scientist and DISCERN directly cover idea novelty/feasibility prioritization. Keep as regression protocol."
+    },
+    {
+      "round": "Round70",
+      "id": "ENVIRONMENT-SPECIFICATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Naive local pass=1.0 but clean environment pass=0; environment-aware clean pass=1.0. Code That Works Environments That Don’t (arXiv:2610.00425) and AI-Generated Code Is Not Reproducible Yet (arXiv:2512.22387) directly cover environment specification and reproducibility. Keep as regression protocol."
     }
   ],
   "latest_update": {
@@ -1621,6 +1633,12 @@
       "new_independent_cards": 0,
       "passk_reliability": "STOP_OR_MERGE/zero-add",
       "correlated_consensus": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false
+    },
+    "round70": {
+      "new_independent_cards": 0,
+      "novelty_feasibility_prioritization": "STOP_OR_MERGE/zero-add",
+      "environment_specification": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
     }
   },
