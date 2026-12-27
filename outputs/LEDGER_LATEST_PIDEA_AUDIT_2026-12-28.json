@@ -3,10 +3,10 @@
   "product_name": "评测Idea",
   "snapshot": {
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-    "source_sha256": "08d6e7ec9fadd61d308b0d8714511b72bdfb5dda7cca43f90c6f0ee9f4120447",
-    "source_last_write_utc": "2026-12-27T17:25:03.408658+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:28:01.963374+00:00",
-    "scope": "30 independent cards plus protocol merge and Round23 zero-add notes",
+    "source_sha256": "6bfad88b0706e823f115e38281b2e693b6f4fad3a2cdef361e6ce7826c993ace",
+    "source_last_write_utc": "2026-12-27T17:28:10.740782+00:00",
+    "snapshot_generated_utc": "2026-12-27T17:28:56.837241+00:00",
+    "scope": "30 independent cards plus protocol merge, zero-add and PCFC evidence refinement notes",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -558,7 +558,8 @@
         "cross_task_external_validity",
         "independent_holdout"
       ],
-      "reason": "Participant information-horizon mismatch is a narrow do(horizon mismatch) variable inside PCFC. It is not an independent mechanism or new quality score. Require real HCRC/MapTask session-level leaveout."
+      "reason": "Participant information-horizon mismatch is a narrow do(horizon mismatch) variable inside PCFC. It is not an independent mechanism or new quality score. Require real HCRC/MapTask session-level leaveout.",
+      "evidence_refinement": "10 seeds × 1000 seen/holdout: continue-silent divergence=.407/success=.922; generic clarify success=1.0/clarification=.605/unnecessary=.198; PCFC success=1.0/clarification=.407/unnecessary=0. Synthetic only; no new Idea Quality."
     },
     {
       "id": "REVERSIBILITY-INITIATIVE",
