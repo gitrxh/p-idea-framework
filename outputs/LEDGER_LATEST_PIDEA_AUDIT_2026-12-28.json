@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "25d3f3f90cd9f37d2eb5b22b15fe002e77caab4a5ce5188d014a348c25f06680",
     "source_last_write_utc": "2026-12-27T17:54:51.024621+00:00",
-    "snapshot_generated_utc": "2026-12-27T18:13:59.084588+00:00",
-    "scope": "Round32 reproducibility and ledger completeness audit with prior strict dedup",
+    "snapshot_generated_utc": "2026-12-27T18:18:21.490202+00:00",
+    "scope": "Round33 strict dedup and trace-replay audit with prior evidence refreshes",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -20,8 +20,8 @@
   },
   "summary": {
     "status_counts": {
-      "STOP_OR_MERGE": 27,
-      "OBSERVE": 3
+      "STOP_OR_MERGE": 26,
+      "OBSERVE": 4
     },
     "score_ranges": {
       "idea_quality_score": {
@@ -68,7 +68,10 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 13
+    "zero_add_note_count": 17,
+    "narrow_protocol_observe_ids": [
+      "APP-EVAL-CACHE"
+    ]
   },
   "rows": [
     {
@@ -331,15 +334,17 @@
       "evidence_completion_score": null,
       "idea_quality_status": "missing",
       "evidence_completion_status": "missing",
-      "status": "STOP_OR_MERGE",
+      "status": "OBSERVE",
       "blocking_gates": [
-        "duplicate_check",
-        "nearest_prior_map"
+        "cross_task_external_validity",
+        "artifact_controls",
+        "causal_intervention"
       ],
       "score_source": "not_scored_after_strict_merge",
       "merge_reason": "Refinement of the existing evaluator-cache card. The new result narrows the claim to prefix-dependent non-commutative state; it is not a generic caching mechanism.",
       "nearest_aliases": "existing evaluator-cache card; ACL 2024 and EMNLP 2026 cache neighbors",
-      "next_minimal_validation": "Keep as a cache-key/order audit only. Require real replay and explicit cache-key/state inspection."
+      "next_minimal_validation": "Require real evaluator replay with pinned versions, immutable ordered traces, cache-key/version audit, per-item reset causal null and cross-task external validity. Stop if effect disappears under real traces.",
+      "round33_evidence_update": "Round33 replay confirms a narrow prefix-dependent non-commutative state hypothesis: global reversal/random disagreement 31.02/31.09%, cross-rubric holdout 35.53/37.32%, rubric-keyed 27.51%, per-item reset/frozen/stateless oracle 0. Keep OBSERVE only. CPU receipt smoke proves replay integrity is implementable, not model evidence."
     },
     {
       "id": "APP-SD-11",
@@ -706,6 +711,30 @@
       "id": "REPRODUCIBILITY-LEDGER-COMPLETENESS",
       "decision": "ZERO_ADD_CONSISTENCY_AUDIT",
       "reason": "27/27 numeric and text assertions pass. IF02, IF03, QUEUE, authority, GRPO and SFT records are consistent. Direct literature links were completed. BP-00..BP-04, BP-SURF-PATH, CEH and SSP-RA remain zero-add or replication protocols. No independent card is eligible for score upgrade."
+    },
+    {
+      "round": "Round33",
+      "id": "BP-SURF-PATH-01",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Path-level paired permutation protocol is covered by VIGIL and Formal Runtime Verification for Tool-Using LLM Agents. CPU controls are feasibility only. Require immutable real logs for any future upgrade."
+    },
+    {
+      "round": "Round33",
+      "id": "CEH-01",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Tiny-GPT2 stateful replay conflict/agree/reset gaps are 0pp and prior FSM gap disappears under canonical reset controls. Voice Agents, SayWhen and commitment/replanning work cover the family. No model evidence."
+    },
+    {
+      "round": "Round33",
+      "id": "SSP-RA",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Risk gate has no strict Pareto improvement. EpiSEM-Bench, StateAliasBench and EnvTrustBench cover state identifiability and environment trust. Keep safety/utility protocol only."
+    },
+    {
+      "round": "Round33",
+      "id": "TRACE-RECEIPT-SMOKE",
+      "decision": "FEASIBILITY_ONLY",
+      "reason": "100 deterministic bundles detected reorder, mutation, drop and evaluator-version changes in 100/100 seeds. This is CPU replay-integrity feasibility, not model mechanism or external-validity evidence."
     }
   ],
   "latest_update": {
@@ -748,6 +777,15 @@
       "new_independent_cards": 0,
       "score_changes": 0,
       "external_evidence_gate": "still blocking Best Paper/Oral"
+    },
+    "round33": {
+      "new_independent_cards": 0,
+      "bp_surf_path": "STOP_OR_MERGE/zero-add",
+      "ceh": "STOP_OR_MERGE/zero-add",
+      "ssp_ra": "STOP_OR_MERGE/zero-add",
+      "app_eval_cache": "narrow OBSERVE",
+      "cpu_receipt_smoke": "feasibility_only",
+      "award_upgrade": false
     }
   }
 }
