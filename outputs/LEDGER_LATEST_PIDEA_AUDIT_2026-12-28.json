@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T18:57:49.511844+00:00",
-    "scope": "Round48 multimodal dropout and code build mismatch strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:00:48.045859+00:00",
+    "scope": "Round49 patch edit-order strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 45,
+    "zero_add_note_count": 46,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -970,6 +970,12 @@
       "id": "FLAKY-DEPENDENCY-BUILD-MISMATCH",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Five-run flaky selection falls from 2.51% to 0; dependency drift has visible pass 1.0 but build accuracy .502, while lockfile restoration reaches 1.0. FlakiMe, PyDFix, CI-Repair-Bench and Code That Works directly cover the family. Keep as regression protocol."
+    },
+    {
+      "round": "Round49",
+      "id": "PATCH-EDIT-ORDER-INTERACTION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Ordered AB/BA interaction keeps visible pass at 1.0, while dictionary/random correctness is about .50 and dependency-aware control is 1.0; commutative null is 1.0. Gin Program Transformation Landscapes and APR search-order work directly cover order dependence. Merge into Round35/46/47 regression protocols."
     }
   ],
   "latest_update": {
@@ -1153,6 +1159,16 @@
       "new_independent_cards": 0,
       "multimodal_dropout_uq": "STOP_OR_MERGE/zero-add",
       "flaky_dependency_build_mismatch": "STOP_OR_MERGE/zero-add",
+      "score_changes": 0
+    },
+    "round49": {
+      "new_independent_cards": 0,
+      "patch_edit_order": "STOP_OR_MERGE/zero-add",
+      "merge_targets": [
+        "Round35",
+        "Round46",
+        "Round47"
+      ],
       "score_changes": 0
     }
   }
