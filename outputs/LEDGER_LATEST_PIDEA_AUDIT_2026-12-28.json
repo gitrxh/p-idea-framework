@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e",
     "source_last_write_utc": "2026-12-27T18:20:44.452394+00:00",
-    "snapshot_generated_utc": "2026-12-27T18:23:18.800942+00:00",
-    "scope": "Round35 strict dedup plus Round9 length-normalization family audit",
+    "snapshot_generated_utc": "2026-12-27T18:25:36.424618+00:00",
+    "scope": "Round36 state-alias and tool-provenance strict dedup with prior audits",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 21,
+    "zero_add_note_count": 23,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -826,6 +826,18 @@
       "id": "QUEUE-LENGTH-NORMALIZATION",
       "decision": "ZERO_ADD",
       "reason": "Length normalization is a refinement of QUEUE-CENSOR/score normalization, not an independent mechanism. It can be justified for per-token targets but does not generally correct latency censoring."
+    },
+    {
+      "round": "Round36",
+      "id": "STATE-ALIAS-STALE-SNAPSHOT",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Observation-only accuracy=.499, stale=.501, epoch guard=1.0 with rejection=.499. POMDP, feedback-blind and state-memory work directly cover the mechanism family. No independent card or score upgrade."
+    },
+    {
+      "round": "Round36",
+      "id": "TOOL-PROVENANCE-DUAL-WITNESS",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Self-attested provenance chain can rewrite itself, while independent witness, owner substitution and sandbox escape controls detect 100/100. TraceGate, Epistemic Guard, Hearsay and Actions with Receipts directly cover the mechanism family."
     }
   ],
   "latest_update": {
@@ -902,6 +914,12 @@
       "shared_state_concurrency": "STOP_OR_MERGE/zero-add",
       "trace_provenance": "STOP_OR_MERGE/zero-add",
       "queue_length_normalization": "merged into QUEUE-CENSOR, no upgrade",
+      "score_changes": 0
+    },
+    "round36": {
+      "new_independent_cards": 0,
+      "state_alias_stale_snapshot": "STOP_OR_MERGE/zero-add",
+      "tool_provenance_dual_witness": "STOP_OR_MERGE/zero-add",
       "score_changes": 0
     }
   }
