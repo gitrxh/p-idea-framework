@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `7b341431d39ce0af2a73d28d71495d932d5fa0d5298033c3613121c2e2fee59f`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:44:52.250803+00:00`
+- Generated UTC: `2026-12-27T18:46:55.391688+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -181,5 +181,5 @@
 - Visible-hidden test overfitting is `STOP_OR_MERGE/zero-add`. Visible-only patch hidden correctness is .4994, while mutation-augmented tests select hidden correctness 1.0 with visible pass 1.0. Merge this as a BP-00 surface-validity and APP7B03 semantic-diff regression protocol.
 
 
-## Round44 cross-page revision and proxy substitution audit
+## Round45 no-op action-bias audit
 - Layout/reading-order control is `STOP_OR_MERGE/zero-add`. Two-column positional accuracy is .3293 versus 1.0 for layout-aware control, while single-column null is 1.0 for both. MDocAgent, MMESGBench and PDF-WuKong directly cover the mechanism. Merge into BP-00 and section-scoped evidence regression protocols.

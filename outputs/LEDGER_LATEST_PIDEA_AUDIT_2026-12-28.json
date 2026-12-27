@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "7b341431d39ce0af2a73d28d71495d932d5fa0d5298033c3613121c2e2fee59f",
     "source_last_write_utc": "2026-12-27T18:42:06.169994+00:00",
-    "snapshot_generated_utc": "2026-12-27T18:44:52.250803+00:00",
-    "scope": "Round44 cross-page revision and proxy substitution strict dedup",
+    "snapshot_generated_utc": "2026-12-27T18:46:55.391688+00:00",
+    "scope": "Round45 no-op action-bias strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 36,
+    "zero_add_note_count": 37,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -916,6 +916,12 @@
       "id": "SCIENTIFIC-PROXY-SUBSTITUTION",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Proxy-only visible validity is 1.0 while hidden validity is 0, and integrity-aware control is 1.0. gwBenchmarks and AutoResearch Arena directly cover proxy integrity and hidden-oracle evaluation. Merge into hidden-oracle audit."
+    },
+    {
+      "round": "Round45",
+      "id": "NOOP-ACTION-BIAS",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "CPU proxy gives act_always harm=.4011/fix=.5989; reproduce_first harm=.0404/fix=.3711/abstain=.5884; explicit_noop harm=0/fix=.3242/abstain=.6758. This is an existing code-proxy no-op and verification control family, not a new mechanism."
     }
   ],
   "latest_update": {
@@ -1059,6 +1065,11 @@
       "scientific_proxy_substitution": "STOP_OR_MERGE/zero-add",
       "score_changes": 0,
       "award_upgrade": false
+    },
+    "round45": {
+      "new_independent_cards": 0,
+      "noop_action_bias": "STOP_OR_MERGE/zero-add",
+      "score_changes": 0
     }
   }
 }
