@@ -3,10 +3,10 @@
   "product_name": "评测Idea",
   "snapshot": {
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-    "source_sha256": "2bae3f09bafe71388a0f0bd2aaa3f3847dd1a62b09cab237d291628350882bd7",
-    "source_last_write_utc": "2026-12-27T17:36:32.056607+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:45:58.841191+00:00",
-    "scope": "Round26 strict literature dedup of QUEUE-CENSOR and RARE-SPLIT",
+    "source_sha256": "8bf511820311b6aa9659db94be8f23e2341b8ba37a044d879375abb3920556c1",
+    "source_last_write_utc": "2026-12-27T17:53:47.746493+00:00",
+    "snapshot_generated_utc": "2026-12-27T17:54:49.260840+00:00",
+    "scope": "Round26 strict literature dedup plus PCFC HCRC MapTask real-data proxy refresh",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -561,17 +561,49 @@
       "id": "PCFC-HORIZON-MISMATCH",
       "decision": "MERGE_REFINEMENT",
       "idea_quality_score": null,
-      "evidence_completion_score": null,
-      "status": "inherited_from_PCFC",
+      "evidence_completion_score": 67.0,
+      "status": "inherited_from_PCFC_STOP_OR_MERGE",
       "blocking_gates": [
+        "causal_intervention",
+        "action_oracle_repair_success",
         "cross_task_external_validity",
-        "independent_holdout"
+        "artifact_controls"
       ],
-      "reason": "Participant information-horizon mismatch is a narrow do(horizon mismatch) variable inside PCFC. It is not an independent mechanism or new quality score. Require real HCRC/MapTask session-level leaveout.",
-      "evidence_refinement": "10 seeds × 1000 seen/holdout: continue-silent divergence=.407/success=.922; generic clarify success=1.0/clarification=.605/unnecessary=.198; PCFC success=1.0/clarification=.407/unnecessary=0. Synthetic only; no new Idea Quality.",
-      "dedup_update": "Real-data/neighbor audit found direct coverage in MapTask perspectivist expressions (~13k), Seeing Is Not Sharing, and From Propositional to Perceptual Asymmetry. Keep PCFC only as protocol refinement; do not upgrade independent Idea Quality.",
+      "reason": "Participant information-horizon mismatch remains a narrow do(horizon mismatch) variable inside PCFC. It is not an independent mechanism or new quality score. Strict literature coverage keeps it protocol-only.",
+      "evidence_refinement": "10-seed synthetic holdout showed PCFC success=1.0 and unnecessary clarification=0, but this was mock-only. HCRC MapTask v2.2 real-data proxy now supports evidence completion 67.0/100 (raw 78.82, coverage 0.85). Count audit: 13,138 raw blocks, 57 byte-identical duplicates, 13,081 unique filename-aligned references, 12,904 turn-known subset; the 15.28pp result uses the unique aligned set.",
+      "dedup_update": "Real-data/neighbor audit found direct coverage in MapTask perspectivist expressions (~13k), Seeing Is Not Sharing, and From Propositional to Perceptual Asymmetry. Keep PCFC only as protocol refinement; do not upgrade independent Idea Quality or add a card.",
       "multiplicity_negative_control": "3 seeds × 1000: omniscient/lexical silent divergence=.084, success=.916, extra=0; perspective gate divergence=0, success=1.0, extra=.334, unnecessary clarification=.250. Negative control only; no new Idea Quality.",
-      "limitations": "Formal experiment must estimate mismatch from real MapTask sessions and use layout-family leaveout."
+      "limitations": "The proxy does not establish repair success or a causal intervention. A real action-oracle comparison, repair-success endpoint, cross-task external validity and artifact controls remain blocking. Map-view metadata mismatch is 4,748/13,081 (36.30%), so the proxy must not be interpreted as repair success.",
+      "evidence_completion_raw_score": 78.82,
+      "evidence_completion_coverage": 0.85,
+      "hcrc_real_data_proxy": {
+        "games": 128,
+        "landmark_references": 13081,
+        "lagged_references": "1281/13081=9.79%",
+        "lagged_uptake_proxy": 68.85,
+        "non_lagged_uptake_proxy": 53.57,
+        "global_gap_pp": 15.28,
+        "ec_holdout_gap_pp": 15.7,
+        "nc_holdout_gap_pp": 15.14,
+        "permutation_shuffles": 200,
+        "null_mean_gap_pp": 2.87,
+        "null_sd_gap_pp": 1.1,
+        "observed_z": 11.25,
+        "null_p95_gap_pp": 4.59,
+        "games_positive_delta": "100/128",
+        "leave_one_game_out_gap_pp": "14.92-15.70",
+        "layout_family_leaveout": "q1-q8, each held out with remaining seven families, gap 14.44-16.37pp",
+        "interpretation": "cross-speaker uptake proxy, not repair success",
+        "raw_landmark_reference_blocks": 13138,
+        "duplicate_blocks": 57,
+        "duplicate_detail": "q2ec7.g.landmark-refs.xml and q2ec6.g are byte-identical",
+        "unique_filename_aligned_references": 13081,
+        "turn_known_subset": 12904,
+        "turn_known_excluded_spans": 177,
+        "turn_known_excluded_reason": "spans without utt attribute",
+        "map_view_metadata_mismatch_blocks": "4748/13081=36.30%",
+        "map_view_metadata_mismatch_breakdown": "3792 one-side missing; 956 one-side multiplicity=2; latter covers 120/128 sessions"
+      }
     },
     {
       "id": "REVERSIBILITY-INITIATIVE",
@@ -623,5 +655,17 @@
       "decision": "ZERO_ADD",
       "reason": "Paired-world interaction reference grounding is directly covered by CoRG, benchmark/common-ground, TurnFlow and State-Grounded Conditioning. No independent mechanism admitted."
     }
-  ]
+  ],
+  "latest_update": {
+    "id": "PCFC-HCRC-REAL-DATA-REFRESH",
+    "decision": "MERGE_REFINEMENT",
+    "new_independent_cards": 0,
+    "idea_quality_changed": false,
+    "evidence_completion_changed": true,
+    "evidence_completion_score": 67.0,
+    "evidence_completion_raw_score": 78.82,
+    "evidence_completion_coverage": 0.85,
+    "status_unchanged": "STOP_OR_MERGE/protocol refinement",
+    "note": "HCRC MapTask v2.2 provides a cross-speaker uptake proxy with stable layout-family leaveout, not repair-success or action-oracle evidence. Count audit retained raw blocks, duplicate blocks and unique aligned references."
+  }
 }

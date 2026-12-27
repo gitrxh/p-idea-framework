@@ -1,8 +1,8 @@
 # 评测Idea latest central-ledger audit / 最新中央 ledger 审计
 
-- Snapshot SHA256: `2bae3f09bafe71388a0f0bd2aaa3f3847dd1a62b09cab237d291628350882bd7`
+- Snapshot SHA256: `8bf511820311b6aa9659db94be8f23e2341b8ba37a044d879375abb3920556c1`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T17:45:58.841191+00:00`
+- Generated UTC: `2026-12-27T17:54:49.260840+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -91,7 +91,7 @@
 
 
 ## Protocol merge notes (not independent cards)
-- **PCFC-HORIZON-MISMATCH** — merge into PCFC as a `do(horizon mismatch)` variable. No new Idea Quality or independent status. 10-seed synthetic holdout shows PCFC success=1.0 and unnecessary clarification=0, but this only updates Evidence Completion. Real-data/neighbor audit directly covers participant horizon and silent divergence, so PCFC remains protocol-only. Real HCRC/MapTask session-level leaveout remains required.
+- **PCFC-HORIZON-MISMATCH** — merge into PCFC as a `do(horizon mismatch)` variable. No new Idea Quality or independent status. Evidence Completion is now **67.0/100** (raw 78.82, coverage 0.85), based on HCRC MapTask v2.2 real-data proxy plus prior controls. The proxy uses 13,081 unique filename-aligned landmark references from 13,138 raw blocks after removing 57 byte-identical duplicates. It reports lagged 68.85% versus non-lagged 53.57% uptake, a +15.28pp gap, ec/nc holdouts of +15.70/+15.14pp, 200-shuffle null z=11.25 and q1-q8 layout-family leaveout gaps of 14.44–16.37pp. This is a cross-speaker uptake proxy, not repair success. PCFC remains STOP_OR_MERGE/protocol refinement. Causal intervention, real action-oracle/repair-success, cross-task external validity and artifact controls remain blocking. Map-view metadata mismatch is 4,748/13,081 (36.30%), so no Idea Quality upgrade is allowed.
 - **REVERSIBILITY-INITIATIVE** — `STOP_OR_MERGE` because Proactive Service Agents, Runtime Control, NOMOS and CAST cover the framework. Keep only a narrow reversibility intervention protocol.
 
 ## Round23 zero-add notes (not independent cards)
