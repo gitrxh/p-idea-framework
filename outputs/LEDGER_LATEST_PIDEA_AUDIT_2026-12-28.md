@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:53:10.680991+00:00`
+- Generated UTC: `2026-12-27T18:54:57.327653+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -181,10 +181,15 @@
 - Visible-hidden test overfitting is `STOP_OR_MERGE/zero-add`. Visible-only patch hidden correctness is .4994, while mutation-augmented tests select hidden correctness 1.0 with visible pass 1.0. Merge this as a BP-00 surface-validity and APP7B03 semantic-diff regression protocol.
 
 
-## Reasoning Round8 negative-space audit
+## Round47 cross-modal contradiction and early-exit audit
 - Layout/reading-order control is `STOP_OR_MERGE/zero-add`. Two-column positional accuracy is .3293 versus 1.0 for layout-aware control, while single-column null is 1.0 for both. MDocAgent, MMESGBench and PDF-WuKong directly cover the mechanism. Merge into BP-00 and section-scoped evidence regression protocols.
 
 
 ## Round45 global consistency audit
 - No-op action bias is `STOP_OR_MERGE/zero-add` after direct coverage by Coding Agents Don’t Know When to Act, requirement recovery and E2E-SWE.
 - Ten reports spanning Rounds 40–44 passed link, numerical and citation checks with `all_pass=true` and `failed_checks=0`.
+
+
+## Round47 cross-modal contradiction and test-order early-exit
+- Cross-modal contradiction is `STOP_OR_MERGE/zero-add`. Fixed chart-priority accuracy is .4988 versus 1.0 for timestamp-aware control, with direct coverage by M2-Verify, CLAIR-Fin and Beyond Recall.
+- Test-order early-exit is `STOP_OR_MERGE/zero-add`. Visible-first hidden correctness is .6657/.6678 regression-free versus 1.0 for hidden-first. Merge into Round42–47 and BP-00 regression audits.
