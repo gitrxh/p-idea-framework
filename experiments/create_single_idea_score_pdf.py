@@ -18,12 +18,14 @@ from reportlab.platypus import BaseDocTemplate, Frame, PageBreak, PageTemplate, 
 
 ROOT = Path(__file__).resolve().parents[1]
 CARD_PATH = ROOT / "examples" / "current_queue_cards.json"
-OUTPUT = ROOT / "output" / "pdf" / "contamination_matched_gain_controls_score_report_bilingual.pdf"
+OUTPUT = ROOT / "output" / "pdf" / "contamination_matched_gain_controls_score_report_bilingual_dark_text_v2.pdf"
 sys.path.insert(0, str(ROOT))
 import p_idea  # noqa: E402
 
 
 def register_fonts():
+    # Noto Sans SC keeps Chinese glyph coverage while the styles below use
+    # explicit black/dark colors for readable body text.
     noto = Path(r"C:\Windows\Fonts\NotoSansSC-VF.ttf")
     if noto.exists():
         pdfmetrics.registerFont(TTFont("Pidea", str(noto)))
@@ -37,12 +39,12 @@ def register_fonts():
 FONT, BOLD = register_fonts()
 S = {
     "title": ParagraphStyle("title", fontName=BOLD, fontSize=21, leading=27, textColor=colors.HexColor("#16324F"), alignment=TA_CENTER, spaceAfter=7),
-    "subtitle": ParagraphStyle("subtitle", fontName=FONT, fontSize=9.5, leading=14, textColor=colors.HexColor("#557083"), alignment=TA_CENTER, spaceAfter=15),
-    "h1": ParagraphStyle("h1", fontName=BOLD, fontSize=14, leading=20, textColor=colors.HexColor("#16324F"), spaceAfter=7),
-    "h2": ParagraphStyle("h2", fontName=BOLD, fontSize=10.5, leading=15, textColor=colors.HexColor("#1D5575"), spaceBefore=5, spaceAfter=4),
-    "body": ParagraphStyle("body", fontName=FONT, fontSize=8.7, leading=13, textColor=colors.HexColor("#253A49"), spaceAfter=5),
-    "small": ParagraphStyle("small", fontName=FONT, fontSize=7.2, leading=10, textColor=colors.HexColor("#536B7B")),
-    "callout": ParagraphStyle("callout", fontName=FONT, fontSize=9.3, leading=14, textColor=colors.HexColor("#16324F"), backColor=colors.HexColor("#EAF4F8"), borderColor=colors.HexColor("#A8CEDB"), borderWidth=.6, borderPadding=7, spaceAfter=8),
+    "subtitle": ParagraphStyle("subtitle", fontName=FONT, fontSize=9.5, leading=14, textColor=colors.HexColor("#111111"), alignment=TA_CENTER, spaceAfter=15),
+    "h1": ParagraphStyle("h1", fontName=BOLD, fontSize=14, leading=20, textColor=colors.HexColor("#000000"), spaceAfter=7),
+    "h2": ParagraphStyle("h2", fontName=BOLD, fontSize=10.5, leading=15, textColor=colors.HexColor("#000000"), spaceBefore=5, spaceAfter=4),
+    "body": ParagraphStyle("body", fontName=FONT, fontSize=8.7, leading=13, textColor=colors.HexColor("#111111"), spaceAfter=5),
+    "small": ParagraphStyle("small", fontName=FONT, fontSize=7.2, leading=10, textColor=colors.HexColor("#111111")),
+    "callout": ParagraphStyle("callout", fontName=FONT, fontSize=9.3, leading=14, textColor=colors.HexColor("#111111"), backColor=colors.HexColor("#EAF4F8"), borderColor=colors.HexColor("#7FAFC2"), borderWidth=.6, borderPadding=7, spaceAfter=8),
 }
 
 
@@ -66,11 +68,11 @@ def table(rows, widths):
 def score_chart(value: float, maximum: float, label: str, width: int = 470) -> Drawing:
     d = Drawing(width, 50)
     x, y, bar_w, bar_h = 4, 14, width - 16, 17
-    d.add(String(x, 38, label, fontName=BOLD, fontSize=9, fillColor=colors.HexColor("#16324F")))
+    d.add(String(x, 38, label, fontName=BOLD, fontSize=9, fillColor=colors.black))
     d.add(Rect(x, y, bar_w, bar_h, rx=3, ry=3, fillColor=colors.HexColor("#E7EEF2"), strokeColor=colors.HexColor("#B8C8D2")))
     filled = bar_w * max(0, min(1, value / maximum))
     d.add(Rect(x, y, filled, bar_h, rx=3, ry=3, fillColor=colors.HexColor("#2E86AB"), strokeColor=None))
-    d.add(String(x + bar_w + 4, y + 3, f"{value:.1f}/{maximum:.0f} = {value / maximum * 100:.1f}%", fontName=FONT, fontSize=8, fillColor=colors.HexColor("#16324F")))
+    d.add(String(x + bar_w + 4, y + 3, f"{value:.1f}/{maximum:.0f} = {value / maximum * 100:.1f}%", fontName=FONT, fontSize=8, fillColor=colors.black))
     return d
 
 
@@ -79,11 +81,11 @@ def dimension_chart(result) -> Drawing:
     d = Drawing(500, 176)
     y = 154
     for label, score, maximum in items:
-        d.add(String(4, y + 4, label, fontName=FONT, fontSize=7.5, fillColor=colors.HexColor("#253A49")))
+        d.add(String(4, y + 4, label, fontName=FONT, fontSize=7.5, fillColor=colors.black))
         x, w, h = 180, 220, 10
         d.add(Rect(x, y, w, h, fillColor=colors.HexColor("#EEF3F5"), strokeColor=colors.HexColor("#C7D5DC")))
         d.add(Rect(x, y, w * float(score or 0) / maximum, h, fillColor=colors.HexColor("#4EA5A5"), strokeColor=None))
-        d.add(String(x + w + 8, y + 2, f"{score if score is not None else 'missing'} / {maximum}", fontName=FONT, fontSize=7.5, fillColor=colors.HexColor("#253A49")))
+        d.add(String(x + w + 8, y + 2, f"{score if score is not None else 'missing'} / {maximum}", fontName=FONT, fontSize=7.5, fillColor=colors.black))
         y -= 23
     return d
 
@@ -99,13 +101,13 @@ def gate_chart(result) -> Drawing:
             d.add(Rect(x, 22, w, 18, fillColor=colors.HexColor(colors_map[state]), strokeColor=None))
             d.add(String(x + 3, 26, f"{state}: {states[state]}", fontName=BOLD, fontSize=7, fillColor=colors.white))
             x += w
-    d.add(String(5, 7, "Gate distribution / 门槛分布", fontName=FONT, fontSize=8, fillColor=colors.HexColor("#253A49")))
+    d.add(String(5, 7, "Gate distribution / 门槛分布", fontName=FONT, fontSize=8, fillColor=colors.black))
     return d
 
 
 def footer(canvas, doc):
     canvas.saveState(); canvas.setStrokeColor(colors.HexColor("#C9D6DE")); canvas.line(18 * mm, 14 * mm, 192 * mm, 14 * mm)
-    canvas.setFont(FONT, 7.3); canvas.setFillColor(colors.HexColor("#637885")); canvas.drawString(18 * mm, 9 * mm, "P-Idea v0.2 | Single idea scorecard / 单 idea 得分卡"); canvas.drawRightString(192 * mm, 9 * mm, f"Page {doc.page}"); canvas.restoreState()
+    canvas.setFont(FONT, 7.3); canvas.setFillColor(colors.black); canvas.drawString(18 * mm, 9 * mm, "P-Idea v0.2 | Single idea scorecard / 单 idea 得分卡"); canvas.drawRightString(192 * mm, 9 * mm, f"Page {doc.page}"); canvas.restoreState()
 
 
 def build(card, result):
