@@ -3,13 +3,13 @@
   "product_name": "评测Idea",
   "snapshot": {
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-    "source_sha256": "639a0bbf6af3dc3c28c7c04afe138c77353720f11df5118fcf16109c4918ad9e",
-    "source_last_write_utc": "2026-12-27T17:13:59.321046+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:14:44.663841+00:00",
-    "scope": "newest ledger additions through CHRONO-KEY learned tiny-decoder negative gate",
-    "n_rows": 29,
+    "source_sha256": "2225566f33d580e2c5d6c55162f678259c3aeaada235b9e88ebcc30ad7e5e792",
+    "source_last_write_utc": "2026-12-27T17:15:49.844129+00:00",
+    "snapshot_generated_utc": "2026-12-27T17:18:03.280938+00:00",
+    "scope": "newest ledger additions through Round7 semantic state quotient dedup",
+    "n_rows": 30,
     "n_scored": 11,
-    "n_strict_merged": 18
+    "n_strict_merged": 19
   },
   "policy": {
     "missing_is_not_zero": true,
@@ -20,7 +20,7 @@
   },
   "summary": {
     "status_counts": {
-      "STOP_OR_MERGE": 24,
+      "STOP_OR_MERGE": 25,
       "OBSERVE": 5
     },
     "score_ranges": {
@@ -53,6 +53,7 @@
       "SEARCH-AGE",
       "SEM-COVER",
       "SFT-REPAIRABILITY",
+      "STATE-QUOTIENT",
       "VERIFIER-SWAP"
     ],
     "provisional_keep_ids": [
@@ -506,6 +507,22 @@
       "merge_reason": "Matched-exposure rerun reduced the earlier .965/.862 gap to .937/.938. Earlier gain was exposure-confounded.",
       "nearest_aliases": "SFT repairability matched-exposure",
       "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "STATE-QUOTIENT",
+      "title": "Round7 semantic state quotient",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Refinement of VS2-01 partial-order quotient failure and state-aliasing seam cards. Attach only as Evidence Completion refinement; no new Idea Quality.",
+      "nearest_aliases": "VS2-01; state-aliasing/latent-state seam cards",
+      "next_minimal_validation": "Keep existing VS2-01 score/status. Do not run as an independent card."
     },
     {
       "id": "VERIFIER-SWAP",

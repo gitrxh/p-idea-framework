@@ -1,9 +1,9 @@
 # 评测Idea latest central-ledger audit / 最新中央 ledger 审计
 
-- Snapshot SHA256: `639a0bbf6af3dc3c28c7c04afe138c77353720f11df5118fcf16109c4918ad9e`
+- Snapshot SHA256: `2225566f33d580e2c5d6c55162f678259c3aeaada235b9e88ebcc30ad7e5e792`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T17:14:44.663841+00:00`
-- Rows audited: 29; scored by Codex: 11; strict-merged/refinement: 18; score-overridden by strict dedup: 1
+- Generated UTC: `2026-12-27T17:18:03.280938+00:00`
+- Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
 | ID | Idea Quality | Evidence Completion | Status | Blocking gates | Dedup / decision |
@@ -35,6 +35,7 @@
 | RESIDUAL-REACTIVATION | missing | missing | STOP_OR_MERGE | duplicate_check, mechanism_causality, negative_control | Tiny-decoder mechanism-specific controls were indistinguishable from matched random and overfit controls. Treat as a negative result, not a surviving mechanism. |
 | SEARCH-AGE | missing | missing | STOP_OR_MERGE | duplicate_check | Existing R7-06 refinement, not an independent card. |
 | SEM-COVER | missing | missing | STOP_OR_MERGE | duplicate_check | Existing B9-RS-20 refinement, not an independent card. |
+| STATE-QUOTIENT | missing | missing | STOP_OR_MERGE | duplicate_check | Refinement of VS2-01 partial-order quotient failure and state-aliasing seam cards; evidence-only update. |
 | SFT-REPAIRABILITY | missing | missing | STOP_OR_MERGE | duplicate_check, artifact_controls | Matched-exposure rerun reduced the earlier .965/.862 gap to .937/.938. Earlier gain was exposure-confounded. |
 | VERIFIER-SWAP | missing | missing | STOP_OR_MERGE | duplicate_check, falsifiability | Binary toy saturated and showed no swap difference. Requires a new near-tie/hidden-constraint protocol before reconsideration. |
 
@@ -65,6 +66,8 @@
 - **SEM-COVER** — `STOP_OR_MERGE`. Existing B9-RS-20 refinement, not an independent card. Nearest aliases: B9-RS-20
 - **SFT-REPAIRABILITY** — `STOP_OR_MERGE`. Matched-exposure rerun reduced the earlier .965/.862 gap to .937/.938. Earlier gain was exposure-confounded. Nearest aliases: SFT repairability matched-exposure
 - **VERIFIER-SWAP** — `STOP_OR_MERGE`. Binary toy saturated and showed no swap difference. Requires a new near-tie/hidden-constraint protocol before reconsideration. Nearest aliases: verifier transfer/noise family
+
+- **STATE-QUOTIENT** — `STOP_OR_MERGE`. Refinement of VS2-01 partial-order quotient failure and state-aliasing seam cards; no new Idea Quality.
 
 ## Interpretation
 - None of the retained rows is research-ready. All are mock-only or synthetic-only and lack model-family/task-family external validity.
