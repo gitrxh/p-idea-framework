@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 122,
+    "zero_add_note_count": 124,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1435,6 +1435,18 @@
       "id": "TASK-CLUSTER-CONFIDENCE-INTERVALS",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Row-IID interval coverage is .60 on development and .4833 on holdout, while task-cluster resampling reaches .9333/.8333. Higher-Order Confidence Intervals for LLM Evaluation (arXiv:2612.40927), LLM4SCREENLIT (arXiv:2511.12635) and bootstrap evaluation guidance directly cover task-level resampling. Keep as evaluation-confidence regression control."
+    },
+    {
+      "round": "Round82",
+      "id": "HTTP-REDIRECT",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Naive get-all holdout redirect success=.4986, preserve-post-all=.5014 and status-aware=1.0. RFC9110, MDN 302, RFC9205 and the DeepSeek harness incident directly cover redirect semantics and transport handling. Keep as HTTP redirect regression control."
+    },
+    {
+      "round": "Round83",
+      "id": "CROSS-LINGUAL-VISUAL-SEMANTICS",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "English-only development accuracy=1.0 but Spanish/Japanese/Swahili holdout is about .408, while multilingual mapping reaches 1.0. VLURes, MDU and PM4Bench directly cover multilingual visual semantics. Keep as cross-lingual regression control."
     }
   ],
   "latest_update": {
@@ -1924,6 +1936,13 @@
       "task_cluster_confidence_intervals": "STOP_OR_MERGE/zero-add",
       "http_redirect": "pending strict dedup, not scored",
       "scores_changed": false
+    },
+    "round82_83": {
+      "new_independent_cards": 0,
+      "http_redirect": "STOP_OR_MERGE/zero-add",
+      "cross_lingual_visual_semantics": "STOP_OR_MERGE/zero-add",
+      "consensus_label_distribution": "pending strict dedup, not scored",
+      "scores_changed": false
     }
   },
   "protocol_pending_notes": [
@@ -1938,9 +1957,17 @@
     {
       "round": "Round82",
       "id": "HTTP-REDIRECT",
+      "status": "resolved_zero_add",
+      "decision": "STOP_OR_MERGE/zero-add",
+      "reason": "HTTP redirect result has no strict literature-dedup report yet. Preserve missing and do not create a card or score.",
+      "resolved_round": "Round82-83"
+    },
+    {
+      "round": "Round83",
+      "id": "CONSENSUS-LABEL-DISTRIBUTION",
       "status": "pending_strict_dedup",
       "decision": "not_scored",
-      "reason": "HTTP redirect result has no strict literature-dedup report yet. Preserve missing and do not create a card or score."
+      "reason": "Consensus labels versus annotator distributions JSON has no strict-dedup report yet. Preserve missing and do not create a card or score."
     }
   ]
 }

@@ -264,3 +264,9 @@
 ## Round82 task-cluster confidence intervals
 - Task-cluster confidence intervals are `STOP_OR_MERGE/zero-add`: row-IID coverage is .60 on development and .4833 on holdout, while task-cluster resampling reaches .9333/.8333.
 - HTTP redirect remains `pending strict dedup` and is not scored. No Idea Quality, Evidence Completion, status or award field changed.
+
+
+## Round82–83 redirect and multilingual visual controls
+- HTTP redirect is now `STOP_OR_MERGE/zero-add`: naive get-all=.4986, preserve-post-all=.5014 and status-aware=1.0.
+- Cross-lingual visual semantics is `STOP_OR_MERGE/zero-add`: English-only development=1.0, Spanish/Japanese/Swahili holdout≈.408 and multilingual mapping=1.0.
+- Consensus labels versus annotator distributions remain `pending strict dedup` and are not scored.
