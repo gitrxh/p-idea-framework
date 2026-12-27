@@ -1,0 +1,451 @@
+{
+  "protocol": "评测Idea ledger audit v0.6",
+  "product_name": "评测Idea",
+  "snapshot": {
+    "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
+    "source_sha256": "3b7c3758883f88322f0a3cdb4a5adf31b2d4c4ea1000506793f2698e83ac5c47",
+    "source_last_write_utc": "2026-12-27T16:30:10.431476+00:00",
+    "snapshot_generated_utc": "2026-12-27T16:32:02.944895+00:00",
+    "scope": "newest ledger additions through APP-ET-01 and IF-04 literature correction",
+    "n_rows": 25,
+    "n_scored": 10,
+    "n_strict_merged": 15
+  },
+  "policy": {
+    "missing_is_not_zero": true,
+    "synthetic_or_cpu_evidence_level": "mock_only",
+    "no_acceptance_probability": true,
+    "strict_dedup_overrides_score": true,
+    "legacy_composite_not_primary": true
+  },
+  "summary": {
+    "status_counts": {
+      "STOP_OR_MERGE": 20,
+      "OBSERVE": 5
+    },
+    "score_ranges": {
+      "idea_quality_score": {
+        "min": 45.0,
+        "median": 58.0,
+        "max": 68.0
+      },
+      "evidence_completion_score": {
+        "min": 23.5,
+        "median": 33.5,
+        "max": 40.0
+      }
+    },
+    "strict_merge_ids": [
+      "AG3-02",
+      "AP6-08",
+      "APP-ET-01",
+      "APP-ET-02",
+      "APP-ET-14",
+      "APP-SD-11",
+      "COMMITMENT-CONTROLLER",
+      "IF-01",
+      "IF-03",
+      "MEM-14",
+      "MEM5-11",
+      "SEARCH-AGE",
+      "SEM-COVER",
+      "SFT-REPAIRABILITY",
+      "VERIFIER-SWAP"
+    ],
+    "provisional_keep_ids": [
+      "PARAM-PRESENCE-NEW",
+      "EPG-NEW",
+      "QUEUE-CENSOR-NEW",
+      "IF02-NARROW",
+      "RARE-SPLIT-NEW"
+    ]
+  },
+  "rows": [
+    {
+      "id": "IF04-NARROW",
+      "title": "Preference-elicitation construction inversion",
+      "idea_quality_score": 68.0,
+      "evidence_completion_score": 40.0,
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "cross_task_external_validity",
+        "duplicate_check",
+        "nearest_prior_map"
+      ],
+      "score_source": "structured_codex_single_or_recheck",
+      "merge_reason": "Direct preference-construction neighbor arXiv:2606.30863v2. Keep only as a measurement protocol separating in-loop agreement from frozen exogenous preference evaluation.",
+      "duplicate_audit": "provisional; no exact ID collision in this batch",
+      "next_minimal_validation": "Do not promote as a mechanism. Keep only a protocol comparing targeted, sham, oracle and frozen-exogenous no-query evaluation."
+    },
+    {
+      "id": "RWD-JITTER",
+      "title": "Reward-resolution jitter amplification in group-normalized RLVR",
+      "idea_quality_score": 64.25,
+      "evidence_completion_score": 28.5,
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "cross_task_external_validity",
+        "duplicate_check",
+        "independent_holdout",
+        "strong_baseline"
+      ],
+      "score_source": "structured_codex_single_or_recheck",
+      "merge_reason": "Overlaps GRPO burst-freeze/group-normalization; policy-level negative control showed no final policy degradation. Keep only as a tie-density control protocol.",
+      "duplicate_audit": "provisional; no exact ID collision in this batch",
+      "next_minimal_validation": "Do not promote. If retained as a control, run policy-level near-tie, stabilization, variance-matched and open-weight holdouts."
+    },
+    {
+      "id": "PARAM-PRESENCE-NEW",
+      "title": "Adapter-boundary parameter presence loss",
+      "idea_quality_score": 61.0,
+      "evidence_completion_score": 31.5,
+      "status": "OBSERVE",
+      "blocking_gates": [
+        "independent_holdout",
+        "cross_task_external_validity"
+      ],
+      "score_source": "structured_codex_single_model",
+      "duplicate_audit": "provisional; no exact ID collision in this batch",
+      "next_minimal_validation": "Run an independent adapter implementation and real/API trace replay with typed presence, zero/false/empty controls. Stop if the effect is duplicate serialization loss or disappears under explicit presence checks."
+    },
+    {
+      "id": "EPG-NEW",
+      "title": "Execution-precondition gate",
+      "idea_quality_score": 58.0,
+      "evidence_completion_score": 35.0,
+      "status": "OBSERVE",
+      "blocking_gates": [
+        "cross_task_external_validity"
+      ],
+      "score_source": "structured_codex_single_model",
+      "duplicate_audit": "provisional; no exact ID collision in this batch",
+      "next_minimal_validation": "Evaluate on real tool traces with cost-sensitive unsafe-action and task-success metrics, two model families and unseen tools. Stop if post-hoc recovery ties at equal cost."
+    },
+    {
+      "id": "QUEUE-CENSOR-NEW",
+      "title": "Informative verifier-queue censoring",
+      "idea_quality_score": 58.0,
+      "evidence_completion_score": 33.5,
+      "status": "OBSERVE",
+      "blocking_gates": [
+        "cross_task_external_validity"
+      ],
+      "score_source": "structured_codex_single_model",
+      "duplicate_audit": "provisional; no exact ID collision in this batch",
+      "next_minimal_validation": "Run a locked two-implementation queue simulator and then a tiny decoder or open-weight model with deadline truncation, pending-label and inverse-propensity controls; hold out quality-length correlation sign."
+    },
+    {
+      "id": "IF02-NARROW",
+      "title": "Cost-conditioned MNAR accept/edit/abandon identification",
+      "idea_quality_score": 57.0,
+      "evidence_completion_score": 36.5,
+      "status": "OBSERVE",
+      "blocking_gates": [
+        "cross_task_external_validity",
+        "artifact_controls"
+      ],
+      "score_source": "structured_codex_single_model",
+      "duplicate_audit": "provisional; no exact ID collision in this batch",
+      "next_minimal_validation": "Resolve calibration instability using a preregistered cost grid, matched action quality, real/API traces and a frozen hidden-preference holdout. Stop if gains remain below the prespecified threshold."
+    },
+    {
+      "id": "RARE-SPLIT-NEW",
+      "title": "Rare-event milestone splitting",
+      "idea_quality_score": 56.5,
+      "evidence_completion_score": 40.0,
+      "status": "OBSERVE",
+      "blocking_gates": [
+        "cross_task_external_validity"
+      ],
+      "score_source": "structured_codex_single_model",
+      "duplicate_audit": "provisional; no exact ID collision in this batch",
+      "next_minimal_validation": "Add single-mode and two-mode negative controls under equal token budget, then test a tiny decoder with unseen rare-event modes. Stop if total coverage drops or gains vanish without a known target."
+    },
+    {
+      "id": "FRTR-NEW",
+      "title": "Failure-risk triggered recovery",
+      "idea_quality_score": 54.0,
+      "evidence_completion_score": 30.0,
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "cross_task_external_validity",
+        "artifact_controls"
+      ],
+      "score_source": "structured_codex_single_model",
+      "duplicate_audit": "provisional; no exact ID collision in this batch",
+      "next_minimal_validation": "Obtain real failure forecasts and compare early versus post-hoc recovery at matched turns and false-positive cost. Stop if no gain survives forecasting calibration."
+    },
+    {
+      "id": "UAIC-NEW",
+      "title": "User-agency interruption controller",
+      "idea_quality_score": 52.0,
+      "evidence_completion_score": 30.0,
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "artifact_controls"
+      ],
+      "score_source": "structured_codex_single_model",
+      "duplicate_audit": "provisional; no exact ID collision in this batch",
+      "next_minimal_validation": "Use real turn-level or audio traces with user-agency labels, equal-harm baselines and unseen domains. Stop if gains disappear against uncertainty-only or if interruption cost dominates."
+    },
+    {
+      "id": "CAOS-NEW",
+      "title": "Decision-sufficient action-order state",
+      "idea_quality_score": 45.0,
+      "evidence_completion_score": 23.5,
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "independent_holdout",
+        "cross_task_external_validity",
+        "artifact_controls"
+      ],
+      "score_source": "structured_codex_single_model",
+      "duplicate_audit": "provisional; no exact ID collision in this batch",
+      "next_minimal_validation": "Implement a tiny decoder/state estimator with paraphrase, topic-intervention and paired real-session holdouts. Stop if action ordering is not invariant to paraphrase or changes without a true intervention."
+    },
+    {
+      "id": "AG3-02",
+      "title": "Deadline inheritance",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Existing AG3 watchlist refinement.",
+      "nearest_aliases": "AG3-02",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "AP6-08",
+      "title": "Recovery-ownership gap holdout",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Existing AP6 watchlist refinement. Synthetic holdout does not create a new mechanism.",
+      "nearest_aliases": "AP6 recovery ownership",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "APP-ET-01",
+      "title": "Approval-window semantic recheck",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Existing application card refinement.",
+      "nearest_aliases": "APP-ET-01",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "APP-ET-02",
+      "title": "Formula freshness",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Existing application refinement, not a new card.",
+      "nearest_aliases": "APP-ET-02",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "APP-ET-14",
+      "title": "Transaction-diff compensation",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Existing application card refinement.",
+      "nearest_aliases": "APP-ET-14",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "APP-SD-11",
+      "title": "Missingness sensitivity",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Existing application card refinement.",
+      "nearest_aliases": "APP-SD-11",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "COMMITMENT-CONTROLLER",
+      "title": "Commitment-aware dialogue controller",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Existing interaction controller family. Synthetic state-machine holdout only.",
+      "nearest_aliases": "commitment/obligation controller family",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "IF-01",
+      "title": "Relational stance carryover after topic pivot",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check",
+        "nearest_prior_map"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Direct neighbors cover relational stance lock-in and user pushback. Keep only a diagnostic stance-scrub protocol.",
+      "nearest_aliases": "Relational Positioning as a Measurable Risk Object; Do Simulated Users Push Back Like Real Users?; Intent Speaks Louder",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "IF-03",
+      "title": "Policy-swap welfare versus exogenous preference recovery",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check",
+        "nearest_prior_map"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Induced preference shift and policy adaptation are covered. Retain only the narrow estimand-separation measurement protocol.",
+      "nearest_aliases": "Carroll et al. ICML 2022; Routing, Cascades, and User Choice for LLMs; T2PAM",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "MEM-14",
+      "title": "Repair-debt holdout",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Existing memory repair-debt refinement.",
+      "nearest_aliases": "MEM-14",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "MEM5-11",
+      "title": "Salience-feedback starvation",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Existing retrieval starvation watchlist. Explicit relevance oracle makes this protocol-only.",
+      "nearest_aliases": "MEM5-11",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "SEARCH-AGE",
+      "title": "Search-frontier age bias in mutable worlds",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Existing R7-06 refinement, not an independent card.",
+      "nearest_aliases": "R7-06",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "SEM-COVER",
+      "title": "Semantic-coverage entropy blind spot",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Existing B9-RS-20 refinement, not an independent card.",
+      "nearest_aliases": "B9-RS-20",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "SFT-REPAIRABILITY",
+      "title": "SFT/DPO repairability × dependency",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check",
+        "artifact_controls"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Matched-exposure rerun reduced the earlier .965/.862 gap to .937/.938. Earlier gain was exposure-confounded.",
+      "nearest_aliases": "SFT repairability matched-exposure",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "VERIFIER-SWAP",
+      "title": "Verifier stage/polarity swap",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check",
+        "falsifiability"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Binary toy saturated and showed no swap difference. Requires a new near-tie/hidden-constraint protocol before reconsideration.",
+      "nearest_aliases": "verifier transfer/noise family",
+      "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    }
+  ]
+}
