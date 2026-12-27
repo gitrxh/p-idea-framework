@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 145,
+    "zero_add_note_count": 147,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -77,7 +77,7 @@
       "OBSERVE": 4
     },
     "status_count_policy": "status_counts is novelty-ranking status. systems_watch_status_counts includes APP-EVAL-CACHE as a narrow systems watch.",
-    "protocol_pending_note_count": 2,
+    "protocol_pending_note_count": 1,
     "provisional_cpu_only_count": 1
   },
   "rows": [
@@ -1574,6 +1574,18 @@
       "id": "STRUCTUREDCONTENT-ROUTING",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Structured-content-only holdout shifted success=.33167 and duplicate-both=.46198, while structured-preferred/fallback reaches 1.0. MCP specification, Kimi Code #2554, Microsoft Agent Framework #7866 and Goose #13182 directly cover structured result routing. Keep as structured-output regression control and do not upgrade IQ."
+    },
+    {
+      "round": "Round92",
+      "id": "HIERARCHICAL-LABEL-CONSISTENCY",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Flat leaf accuracy is .6993 on parent-shift pairs, but raw pair exact is .2016 and invalid-pair accuracy is .4977. Projection depends on oracle taxonomy, and TaxoAgent plus hierarchical-classification literature directly cover the family. Keep as label-consistency regression control."
+    },
+    {
+      "round": "NEW-R7-04",
+      "id": "NEW-R7-04-SERIALIZED-TOKEN-DEBT",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Protocol refinement of existing token-budget/context-packing cards. At a 20-token budget, naive body-only accounting retains critical value 0%, underestimates debt 46.7% on development and 82.2% on holdout; serialized-debt accounting with note compaction retains 100% on both. Fixed metadata, sufficient budget and critical-first controls are strong counterexamples. Keep CPU sanity only and do not upgrade IQ."
     }
   ],
   "latest_update": {
@@ -2196,6 +2208,13 @@
       "hierarchical_label_consistency": "pending strict dedup, not scored",
       "scores_changed": false,
       "active_pending_strict_dedup": 2
+    },
+    "round92_hierarchy_new_r7_04": {
+      "new_independent_cards": 0,
+      "hierarchical_label_consistency": "STOP_OR_MERGE/zero-add",
+      "serialized_token_debt": "existing-card evidence refinement / STOP_OR_MERGE",
+      "scores_changed": false,
+      "active_pending_strict_dedup": 1
     }
   },
   "protocol_pending_notes": [
@@ -2241,9 +2260,10 @@
     {
       "round": "Round92",
       "id": "HIERARCHICAL-LABEL-CONSISTENCY",
-      "status": "pending_strict_dedup",
-      "decision": "not_scored",
-      "reason": "Flat leaf-only hidden parent error=.4977; hierarchy projection reaches .6993 on parent-shift pairs but .4987 on unseen branch. Projection depends on oracle taxonomy and strict literature dedup is pending. Preserve missing and do not create a card or score."
+      "status": "resolved_zero_add",
+      "decision": "STOP_OR_MERGE/zero-add",
+      "reason": "Flat leaf-only hidden parent error=.4977; hierarchy projection reaches .6993 on parent-shift pairs but .4987 on unseen branch. Projection depends on oracle taxonomy and strict literature dedup is pending. Preserve missing and do not create a card or score.",
+      "resolved_round": "Round92"
     }
   ],
   "provisional_cpu_only": [

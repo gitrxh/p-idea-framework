@@ -354,3 +354,8 @@
 ## Round92 structured content and hierarchy controls
 - StructuredContent routing is `STOP_OR_MERGE/zero-add`: structured-only shifted success=.33167 and duplicate-both=.46198, while structured-preferred/fallback=1.0.
 - Hierarchical label consistency remains `pending strict dedup`: flat leaf-only hidden parent error=.4977, projection=.6993 on parent-shift pairs and .4987 on unseen branch, with oracle taxonomy dependence.
+
+
+## Round92 hierarchy and NEW-R7-04 token debt
+- Hierarchical label consistency is now `STOP_OR_MERGE/zero-add`: raw pair exact=.2016 and invalid-pair=.4977 despite parent-shift accuracy=.6993.
+- NEW-R7-04 serialized-token debt is an existing token-budget/context-packing evidence refinement. Naive body-only accounting retains critical value 0% on the development case and 0% on the stated holdout, while serialized-debt accounting with compaction reaches 100%.
