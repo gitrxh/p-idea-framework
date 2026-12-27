@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `25d3f3f90cd9f37d2eb5b22b15fe002e77caab4a5ce5188d014a348c25f06680`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:18:21.490202+00:00`
+- Generated UTC: `2026-12-27T18:20:02.116238+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1; narrow protocol OBSERVE: APP-EVAL-CACHE
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -134,3 +134,8 @@
 - **BP-SURF-PATH-01**, **CEH-01** and **SSP-RA** remain `STOP_OR_MERGE/zero-add`. Their CPU controls are replication or feasibility protocols and do not support a model-mechanism, Best Paper, Oral or Major upgrade.
 - **APP-EVAL-CACHE** remains a narrow `OBSERVE` systems hypothesis. Global reversal/random disagreement is 31.02/31.09%, cross-rubric holdout is 35.53/37.32%, rubric-keyed holdout is 27.51%, and per-item reset/frozen/stateless-oracle controls are 0. Upgrade requires real evaluator replay, immutable traces, cache-key/version inspection and a causal reset null.
 - The CPU receipt smoke detected reorder, mutation, drop and evaluator-version changes in 100/100 deterministic bundles. This demonstrates replay-integrity feasibility only.
+
+
+## Round34 immutable Pareto and cache replay audit
+- **BP-SURF-PATH-01**, **CEH-01** and **SSP-RA** remain `STOP_OR_MERGE/zero-add`; CPU artifacts are protocols only.
+- **APP-EVAL-CACHE** remains narrow `OBSERVE` with missing primary scores. In 40-seed replay, persistent global/rubric/version states show 32.84–38.11% disagreement across splits, while per-item reset, frozen, commutative and stateless controls are exactly 0. The result remains synthetic and needs real evaluator traces, key/version logs and an external oracle.
