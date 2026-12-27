@@ -246,6 +246,7 @@
 - Visual equation icon binding is `STOP_OR_MERGE/zero-add`: default formula development accuracy is 1.0, but unseen-count accuracy is .0820 and unbound permutation is .4956, while label-bound control is 1.0.
 - Shell command transport is `STOP_OR_MERGE/zero-add`: nested-quote parser development accuracy is 1.0, but holdout sensitive success is .1982 and exact state is .4364. Shell-escape, typed-args and base64 controls reach 1.0.
 - Both remain regression controls with direct literature coverage. No Idea Quality, Evidence Completion, status or award field changed.
+- Snapshot bookkeeping now reports 118 zero-add notes and 1 pending strict-dedup note.
 
 
 ## Round81 chart axis scale and stream reassembly

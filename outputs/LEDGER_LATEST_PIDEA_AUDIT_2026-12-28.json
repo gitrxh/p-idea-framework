@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 114,
+    "zero_add_note_count": 118,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -76,7 +76,8 @@
       "STOP_OR_MERGE": 26,
       "OBSERVE": 4
     },
-    "status_count_policy": "status_counts is novelty-ranking status. systems_watch_status_counts includes APP-EVAL-CACHE as a narrow systems watch."
+    "status_count_policy": "status_counts is novelty-ranking status. systems_watch_status_counts includes APP-EVAL-CACHE as a narrow systems watch.",
+    "protocol_pending_note_count": 1
   },
   "rows": [
     {
