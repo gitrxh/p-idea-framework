@@ -1,11 +1,16 @@
 {
   "protocol": "P-Idea v0.3 dual-axis primary ranking",
-  "selection_rule": "Exclude novelty-only cards, cards with idea_quality_coverage < 0.85, invalid cards, STOP_OR_MERGE cards, and duplicate_check=fail. Rank the remaining cards by Idea Quality descending, then Evidence Completion descending. For tied scores, cap each ID family at four cards before filling remaining slots by ID.",
+  "selection_rule": "Exclude novelty-only cards, low quality coverage, invalid cards, STOP_OR_MERGE cards, and duplicate_check=fail. Rank the remaining cards by Idea Quality descending, then Evidence Completion descending. For tied scores, cap each ID family at four cards before filling remaining slots by ID.",
   "total_scored": 1271,
-  "quality_eligible_count": 102,
+  "quality_eligible_count": 0,
   "eligible_count": 0,
   "excluded_count": 1271,
-  "excluded_after_quality_filter": 102,
+  "excluded_after_quality_filter": 0,
+  "quality_exclusion_counts": {
+    "novelty_only": 249,
+    "input_validation": 216,
+    "quality_coverage_below_0.85": 806
+  },
   "top_n": 0,
   "items": []
 }

@@ -66,9 +66,13 @@ conservative_score = raw_score × coverage
 
 `raw_score` 说明现有证据支持的质量，`coverage` 说明还缺多少信息。筛选状态使用 `conservative_score`，避免一个只填了创新性而没有实验协议的 idea 得到虚高分。
 
+v0.3 的两个主轴还会输出 `idea_quality_score_status` 和 `evidence_completion_score_status`。`missing` 表示该轴没有任何可评分项，`partial` 表示部分维度有可审计分数，`complete` 表示该轴的维度都已填写。`evidence_gate_status` 单独记录证据门槛是 `complete`、`partial` 还是 `blocked`，因此 `evidence_completion_score_status=complete` 不代表所有硬门槛都通过。百分比是描述性序数量表，不能解释为概率。
+
 ### v0.3 双轴评分
 
 v0.3 把主排序拆成两个互补轴。`idea_quality_score` 只衡量 idea 本身的质量，包含 novelty、机制、可证伪性、理论/应用价值和可行性。它使用已评分质量维度的 raw 轴，不因为实验尚未完成而自动把 idea 质量压低。`idea_quality_coverage` 和 `idea_quality_conservative_score` 显式记录质量字段缺失。`evidence_completion_score` 单独衡量证据完成度，包含 evidence readiness、breadth、baseline separation、causal intervention、independent holdout、negative control、artifact controls 和 reproducibility。
+
+主排序还会输出 `quality_ranking_eligible`。novelty-only、输入校验失败和质量覆盖率低于 0.85 的卡片不进入质量排序。0.85 是当前 provisional policy，用于防止低覆盖率卡片被误排在前面，后续必须用盲法专家评分和已完成 pilot 结果校准。
 
 旧的 `idea_score`、`raw_score`、`conservative_score` 和 `coverage` 仍然输出为 `legacy_composite`，用于兼容旧脚本和历史报告。新的主报告必须同时展示两个轴，不能只按旧 composite 排序。高 `idea_quality_score` 加低 `evidence_completion_score` 会进入 `IDEA_PROMISING_EVIDENCE_MISSING`。高证据完成度但普通 idea quality 会进入 `EVIDENCE_READY`。两个轴都高但关键门槛未通过会进入 `HIGH_SCORE_BLOCKED`。
 
@@ -78,8 +82,10 @@ CLI 还会输出 `input_validation`。它检查必需字段、已评分维度的
 
 每个门槛的状态只能是 `pass`、`partial`、`fail` 或 `unknown`。
 
+卡片可以用 `gate_evidence` 将门槛映射到 evidence locator。CLI 会输出 `gate_evidence_audit`，显示哪些 `pass/partial/fail` 缺少引用。v0.3 先保留旧卡片兼容性并做诊断，严格模式会把没有引用的 `pass` 设为不可放行。
+
 1. `duplicate_check`。最近邻工作已经把核心主张做完时直接停止或合并。
-2. `nearest_prior_map`。至少有三条相关的一手工作和逐条差异，不把“没搜到”当成新颖性证明。
+2. `nearest_prior_map`。至少有三条相关的一手工作和逐条差异，不把“没搜到”当成新颖性证明。该门槛的 `fail` 或 `unknown` 会阻断高分 idea 的研究就绪状态。
 3. `causal_intervention`。存在反事实、do-style、matched-gain 或路径干预。
 4. `negative_control`。有最强反例、随机干预或伪影控制。
 5. `independent_holdout`。开发阶段锁定后，在未见任务、域、语言或模型上验证。
@@ -103,7 +109,7 @@ CLI 还会输出 `input_validation`。它检查必需字段、已评分维度的
 | 70–84 | `RESEARCH_READY` | 值得继续做 CPU/API 验证 |
 | 85–100 | `ORAL_BP_CANDIDATE` | 只有所有硬门槛通过才可使用此标签 |
 
-`ORAL_BP_CANDIDATE` 额外要求 `N0 >= 7`，两个模型家族、两个任务族、第三独立维度、独立留出、因果干预和强基线都已经通过。否则降级为 `HIGH_SCORE_BLOCKED`。
+`ORAL_BP_CANDIDATE` 额外要求 `N0 >= 7`，两个模型家族、两个任务族、第三独立维度、独立留出、因果干预和强基线都已经通过。机制因果性、因果干预或可证伪性为 `fail/unknown` 时，高质量低证据卡片不能使用 `IDEA_PROMISING_EVIDENCE_MISSING`，而应保留为阻断状态。否则降级为 `HIGH_SCORE_BLOCKED`。
 
 ### 门槛审计输出
 

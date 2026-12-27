@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+from collections import Counter
 from pathlib import Path
 
 
@@ -71,12 +72,13 @@ def main() -> int:
         })
     out = {
         "protocol": "P-Idea v0.3 dual-axis primary ranking",
-        "selection_rule": "Exclude novelty-only cards, cards with idea_quality_coverage < 0.85, invalid cards, STOP_OR_MERGE cards, and duplicate_check=fail. Rank the remaining cards by Idea Quality descending, then Evidence Completion descending. For tied scores, cap each ID family at four cards before filling remaining slots by ID.",
+        "selection_rule": "Exclude novelty-only cards, low quality coverage, invalid cards, STOP_OR_MERGE cards, and duplicate_check=fail. Rank the remaining cards by Idea Quality descending, then Evidence Completion descending. For tied scores, cap each ID family at four cards before filling remaining slots by ID.",
         "total_scored": len(items),
         "quality_eligible_count": len(quality_eligible),
         "eligible_count": len(eligible),
         "excluded_count": len(items) - len(eligible),
         "excluded_after_quality_filter": len(quality_eligible) - len(eligible),
+        "quality_exclusion_counts": dict(Counter(item.get("quality_exclusion_reason") for item in items if item.get("quality_exclusion_reason"))),
         "top_n": len(selected),
         "items": selected,
     }
@@ -85,12 +87,13 @@ def main() -> int:
     lines = [
         "# P-Idea v0.3 primary ranking",
         "",
-        "Selection rule: exclude novelty-only, low-quality-coverage, invalid, STOP_OR_MERGE, and duplicate_check=fail cards. Rank by Idea Quality, then Evidence Completion. Tied scores use a four-card-per-family diversity cap.",
+        "Selection rule: exclude novelty-only, low-coverage, invalid, STOP_OR_MERGE, and duplicate_check=fail cards. Rank by Idea Quality, then Evidence Completion. Tied scores use a four-card-per-family diversity cap.",
         "",
         f"- Total scored: {len(items)}",
         f"- Quality-ranking eligible: {len(quality_eligible)}",
         f"- Actionable ranking-eligible: {len(eligible)}",
         f"- Excluded: {len(items) - len(eligible)}",
+        f"- Exclusion reasons: {dict(Counter(item.get('quality_exclusion_reason') for item in items if item.get('quality_exclusion_reason')))}",
         "",
         "| Rank | Family | ID | Idea Quality | Quality coverage | Evidence completion | Evidence coverage | Status | Title |",
         "|---:|---|---|---:|---:|---:|---:|---|---|",

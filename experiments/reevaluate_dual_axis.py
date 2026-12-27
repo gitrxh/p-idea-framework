@@ -99,6 +99,7 @@ def summarize(results: list[dict]) -> dict:
     quality = [float(x["idea_quality_score"]) for x in results]
     evidence = [float(x["evidence_completion_score"]) for x in results]
     eligible = [x for x in results if bool(x.get("quality_ranking_eligible"))]
+    actionable = [x for x in eligible if x.get("input_validation", {}).get("valid", False) and x.get("status") != "STOP_OR_MERGE" and x.get("gates", {}).get("duplicate_check") != "fail"]
     eligible_quality = [float(x["idea_quality_score"]) for x in eligible]
     eligible_evidence = [float(x["evidence_completion_score"]) for x in eligible]
     strata = {
@@ -117,9 +118,10 @@ def summarize(results: list[dict]) -> dict:
         "invalid_cards": sum(not x["input_validation"]["valid"] for x in results),
     }
     summary["primary_ranking_policy"] = {
-        "exclude": ["novelty_only", "quality_coverage_below_0.85"],
+        "exclude": ["novelty_only", "input_validation", "quality_coverage_below_0.85", "STOP_OR_MERGE", "duplicate_check=fail"],
         "minimum_quality_coverage": p_idea.MIN_PRIMARY_QUALITY_COVERAGE,
         "eligible_count": len(eligible),
+        "actionable_count": len(actionable),
         "excluded_count": len(results) - len(eligible),
         "excluded_by_reason": dict(Counter(x.get("quality_exclusion_reason") for x in results if not x.get("quality_ranking_eligible"))),
     }

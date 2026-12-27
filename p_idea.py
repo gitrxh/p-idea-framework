@@ -553,6 +553,9 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
     else:
         quality_ranking_eligible = True
         quality_exclusion_reason = None
+    if input_errors:
+        quality_ranking_eligible = False
+        quality_exclusion_reason = "input_validation"
     layers["quality_ranking_eligible"] = quality_ranking_eligible
     layers["quality_exclusion_reason"] = quality_exclusion_reason
     layers["quality_ranking_policy"] = "exclude novelty-only, input-invalid, and quality coverage below 0.85"

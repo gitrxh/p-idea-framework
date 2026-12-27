@@ -37,6 +37,12 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 - 越界或非数值的 `status: rated` 会在输出中标成 `invalid`，不计入 `coverage`，便于修复输入卡片。
 - 每个非零分数应附 `evidence`。没有证据时保留 `missing`，不要用零分掩盖缺失。
 - `reviewers` 可记录多位评审的维度分数。输出中的 `reviewer_disagreement` 报告范围、标准差和分歧标记。
+- `idea_quality_score_status` 和 `evidence_completion_score_status` 显式区分 `missing`、`partial` 和 `complete`，避免空轴的数值 0 被误解为有证据的零分。
+- `evidence_gate_status` 单独显示证据门槛是 `complete`、`partial` 还是 `blocked`。证据轴覆盖率完整不等于所有硬门槛通过。
+- `gate_evidence_audit` 报告 `pass/partial/fail` 门槛是否有 evidence locator。v0.3 先做诊断，后续严格模式再把无引用的 `pass` 设为阻断。
+- `quality_ranking_eligible` 会排除 novelty-only、输入校验失败和质量覆盖率低于 0.85 的卡片。0.85 是当前 provisional policy，尚未经过外部校准。
+- `nearest_prior_map` 是 novelty grounding 的硬门槛。高分卡片缺少近邻证据时会保留 `blocking_gates`，不能直接进入研究就绪状态。
+- `scope` 中的模型/任务数量必须是数字，留出、因果干预和强基线必须是 JSON 布尔值。字符串 `"false"` 不会被当作真值。
 - `weight_sensitivity` 默认对 novelty、mechanism、falsifiability、evidence_readiness 做 ±20% 一因子扰动。
 - `status_layers` 现在同时列出 `failed_gates`、`unknown_gates`、`partial_gates` 和 `blocking_gates`。`blocking_gates` 是关键门槛中导致当前状态不能放行的具体门槛，便于把 `HIGH_SCORE_BLOCKED` 转成下一步补证据清单。
 - `input_validation` 会报告必需字段、维度分数和门槛值的问题。它只提示卡片需要修复，不改变已有分数或状态计算。

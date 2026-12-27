@@ -9,6 +9,7 @@
 |---|---:|---|
 | Idea Quality Score | **72.9/100 = 72.9%** | Idea 本身的创新性、机制、可证伪性、价值和可行性 |
 | Evidence Completion Score | **77.0/100 = 77.0%** | 证据完成度，包括干预、留出、强基线、负控、伪影控制和复现 |
+| Evidence gate status | **partial** | 证据组件已有覆盖，但仍有 partial 门槛，不能理解为全部通过 |
 | N0 | **7.0/10 = 70%** | P-Accept Innovation Index 的创新性分量，不是接收概率 |
 | Legacy composite | **72.5/100 = 72.5%** | 旧版兼容分数，只作诊断，不作唯一主排序 |
 | Current status | **HIGH_SCORE_BLOCKED** | 分数不错，但硬门槛尚未全部通过 |
@@ -85,6 +86,8 @@ The current blockers are auditable evidence for an independent holdout, a second
    - 72.9% 和 77.0% 是当前证据快照下的有界序数量表，不代表论文接收概率、成功概率或跨项目可比的绝对量。
 7. **外部验证仍然有限 / External validation is limited**
    - ICLR 公开评审对照只能做诊断，不能替代真实 pilot 结果和专家判断。公开评审本身也受到年份、主题、评审噪声和选择偏差影响。
+8. **门槛证据引用仍需加强 / Gate evidence references need hardening**
+   - 当前卡片的 gate 状态可以先记录为 `pass/partial/fail/unknown`，但旧卡片未必附有逐门槛 evidence ID。`evidence_gate_status` 已把“覆盖率完整”和“门槛全部通过”分开，下一步仍应为每个 gate 增加 evidence locator 并在严格模式下阻断无引用的 `pass`。
 
 ## 6. 建议的校准计划 / Calibration plan
 
@@ -95,7 +98,13 @@ The current blockers are auditable evidence for an independent holdout, a second
 5. 每次从 `idea` 到 `pilot` 或 `draft` 重新评分，同时保留旧快照和证据变更日志。
 6. 只在校准报告显示一致性和决策有用性后，才考虑调整权重。调整必须记录原因、代码版本和受影响卡片。
 
-## 7. 运行位置 / Files
+## 7. 当前全量快照的警示 / Current full-queue warning
+
+最新 v0.3 快照包含 1,271 个唯一 ID。按严格质量排序保护后，当前可行动的质量排序候选为 **0**。排除原因是 249 个 novelty-only、216 个输入校验失败、806 个质量覆盖率低于 0.85。这个结果首先说明当前批量卡片的结构和证据覆盖还不够完整，不能被解读成“所有方向都没有价值”。
+
+The strict filter is intentionally conservative. It prevents incomplete or malformed cards from appearing in a Top-20 list, but it also means the next engineering task is to repair card completeness and evidence locators before comparing research directions.
+
+## 8. 运行位置 / Files
 
 - 图像 / PNG: `output/figures/contamination_matched_gain_controls_workflow.png`
 - 矢量图 / SVG: `output/figures/contamination_matched_gain_controls_workflow.svg`

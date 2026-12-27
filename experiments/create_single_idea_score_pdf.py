@@ -107,7 +107,7 @@ def gate_chart(result) -> Drawing:
 
 def footer(canvas, doc):
     canvas.saveState(); canvas.setStrokeColor(colors.HexColor("#C9D6DE")); canvas.line(18 * mm, 14 * mm, 192 * mm, 14 * mm)
-    canvas.setFont(FONT, 7.3); canvas.setFillColor(colors.black); canvas.drawString(18 * mm, 9 * mm, "P-Idea v0.2 | Single idea scorecard / 单 idea 得分卡"); canvas.drawRightString(192 * mm, 9 * mm, f"Page {doc.page}"); canvas.restoreState()
+    canvas.setFont(FONT, 7.3); canvas.setFillColor(colors.black); canvas.drawString(18 * mm, 9 * mm, "P-Idea v0.3 | Single idea scorecard / 单 idea 得分卡"); canvas.drawRightString(192 * mm, 9 * mm, f"Page {doc.page}"); canvas.restoreState()
 
 
 def build(card, result):
@@ -116,7 +116,7 @@ def build(card, result):
     story = [Spacer(1, 16 * mm), para("P-Idea Single Idea Score Report", "title"), para("P-Idea 单 idea 得分报告", "title"), para(card["title"], "subtitle")]
     story += [para("Current result is provisional and based on the evidence recorded in the current pilot card. / 当前结果是基于现有 pilot 卡片证据的 provisional result。", "callout")]
     story += [para("1. Score summary / 得分摘要", "h1"), score_chart(quality, 100, "Idea Quality Score / idea 质量分"), score_chart(evidence, 100, "Evidence Completion Score / 证据完成度"), score_chart(n0, 10, "N0 Innovation Index / 创新性分量")]
-    story += [table([["Field / 字段", "Result / 结果"], ["Idea ID", card["id"]], ["Stage / 阶段", result.get("stage", "idea")], ["Idea quality upper bound / idea 质量上限", "100 points = 100%"], ["Idea quality / idea 质量", f"{quality:.1f} / 100 = {quality:.1f}%"], ["Evidence completion upper bound / 证据上限", "100 points = 100%"], ["Evidence completion / 证据完成度", f"{evidence:.1f} / 100 = {evidence:.1f}%"], ["Legacy composite / 兼容总分", f"{score:.1f} / 100 = {score:.1f}%"], ["N0 upper bound / N0 上限", "10 points = 100%"], ["N0 / 创新性", f"{n0:.1f} / 10 = {n0 / 10 * 100:.1f}%"], ["Quality coverage / 质量覆盖率", f"{float(result['idea_quality_coverage']) * 100:.1f}%"], ["Evidence coverage / 证据覆盖率", f"{float(result['evidence_completion_coverage']) * 100:.1f}%"], ["Status / 状态", result["status"]]], [78 * mm, 92 * mm])]
+    story += [table([["Field / 字段", "Result / 结果"], ["Idea ID", card["id"]], ["Stage / 阶段", result.get("stage", "idea")], ["Idea quality upper bound / idea 质量上限", "100 points = 100%"], ["Idea quality / idea 质量", f"{quality:.1f} / 100 = {quality:.1f}%"], ["Evidence completion upper bound / 证据上限", "100 points = 100%"], ["Evidence completion / 证据完成度", f"{evidence:.1f} / 100 = {evidence:.1f}%"], ["Evidence gate status / 证据门槛状态", result.get("evidence_gate_status", "unknown")], ["Legacy composite / 兼容总分", f"{score:.1f} / 100 = {score:.1f}%"], ["N0 upper bound / N0 上限", "10 points = 100%"], ["N0 / 创新性", f"{n0:.1f} / 10 = {n0 / 10 * 100:.1f}%"], ["Quality coverage / 质量覆盖率", f"{float(result['idea_quality_coverage']) * 100:.1f}%"], ["Evidence coverage / 证据覆盖率", f"{float(result['evidence_completion_coverage']) * 100:.1f}%"], ["Status / 状态", result["status"]]], [78 * mm, 92 * mm])]
     story += [para("Decision / 判断", "h2"), para("RESEARCH_READY means the idea is worth a bounded CPU/API validation. It does not mean all hard gates have passed. / RESEARCH_READY 表示值得继续做受控 CPU/API 验证，不表示所有硬门槛已经通过。", "body"), PageBreak()]
 
     story += [para("2. Claim and evidence / 主张与证据", "h1"), para("Claim / 核心主张", "h2"), para(card.get("claim", ""), "callout"), para("Closest prior work / 最接近工作", "h2")]
