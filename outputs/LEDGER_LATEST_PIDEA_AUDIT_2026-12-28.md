@@ -1,8 +1,8 @@
 # 评测Idea latest central-ledger audit / 最新中央 ledger 审计
 
-- Snapshot SHA256: `ab2aceaf30331b7e5045b9a0c2e5f0b259ce4ffb28686629a29cca3f6f1ec188`
+- Snapshot SHA256: `639a0bbf6af3dc3c28c7c04afe138c77353720f11df5118fcf16109c4918ad9e`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T17:12:26.359717+00:00`
+- Generated UTC: `2026-12-27T17:14:44.663841+00:00`
 - Rows audited: 29; scored by Codex: 11; strict-merged/refinement: 18; score-overridden by strict dedup: 1
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -11,7 +11,7 @@
 | IF04-NARROW | 68.00 | 40.00 | STOP_OR_MERGE | cross_task_external_validity, duplicate_check, nearest_prior_map | Direct preference-construction neighbor arXiv:2606.30863v2. Keep only as a measurement protocol separating in-loop agreement from frozen exogenous preference evaluation. |
 | RWD-JITTER | 64.25 | 28.50 | STOP_OR_MERGE | cross_task_external_validity, duplicate_check, independent_holdout, strong_baseline | Overlaps GRPO burst-freeze/group-normalization; policy-level negative control showed no final policy degradation. Keep only as a tie-density control protocol. |
 | PARAM-PRESENCE-NEW | 61.00 | 71.00 | OBSERVE | cross_task_external_validity | Cross-schema/trace adapter gate complete; still lacks LLM/API external validity. |
-| CHRONO-KEY | 60.00 | 41.50 | STOP_OR_MERGE | cross_task_external_validity, duplicate_check, nearest_prior_map | Directly covered by CHRONOEXPERT/TKE-Bench; keep only as replication protocol. |
+| CHRONO-KEY | 60.00 | 41.50 | STOP_OR_MERGE | cross_task_external_validity, duplicate_check, nearest_prior_map | Directly covered by CHRONOEXPERT/TKE-Bench; learned tiny-decoder gate also failed to transfer the toy geometry. Keep only as a negative replication protocol. |
 | EPG-NEW | 58.00 | 35.00 | OBSERVE | cross_task_external_validity | provisional independent candidate |
 | QUEUE-CENSOR-NEW | 58.00 | 33.50 | OBSERVE | cross_task_external_validity | provisional independent candidate |
 | IF02-NARROW | 57.00 | 36.50 | OBSERVE | cross_task_external_validity, artifact_controls | provisional independent candidate |

@@ -3,10 +3,10 @@
   "product_name": "评测Idea",
   "snapshot": {
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-    "source_sha256": "ab2aceaf30331b7e5045b9a0c2e5f0b259ce4ffb28686629a29cca3f6f1ec188",
-    "source_last_write_utc": "2026-12-27T17:10:43.312930+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:12:26.359717+00:00",
-    "scope": "newest ledger additions through PARAM-PRESENCE cross-schema/trace gate",
+    "source_sha256": "639a0bbf6af3dc3c28c7c04afe138c77353720f11df5118fcf16109c4918ad9e",
+    "source_last_write_utc": "2026-12-27T17:13:59.321046+00:00",
+    "snapshot_generated_utc": "2026-12-27T17:14:44.663841+00:00",
+    "scope": "newest ledger additions through CHRONO-KEY learned tiny-decoder negative gate",
     "n_rows": 29,
     "n_scored": 11,
     "n_strict_merged": 18
@@ -128,8 +128,8 @@
       ],
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "strict public-neighbor search pending; key-collinearity appears narrower than generic sequential editing but remains mock-only",
-      "next_minimal_validation": "Do not rank independently. If retained, use only as a replication with a new task/model family and a temporal-order intervention that is not symmetric.",
-      "merge_reason": "Directly covered by CHRONOEXPERT/TKE-Bench. The tiny-decoder replication supports key-geometry interference but not an independent temporal-order mechanism. Keep only as a replication and strong-counterexample protocol.",
+      "next_minimal_validation": "No independent follow-up. Treat the learned-decoder result as a negative control unless a new asymmetric temporal-order intervention is specified.",
+      "merge_reason": "Directly covered by CHRONOEXPERT/TKE-Bench. Learned tiny-decoder gate failed to transfer the toy geometry: base/orthogonal/random controls did not support a stable collinearity effect. Keep only as a negative replication protocol.",
       "nearest_aliases": "CHRONOEXPERT; TKE-Bench",
       "strict_merge_override": true
     },
