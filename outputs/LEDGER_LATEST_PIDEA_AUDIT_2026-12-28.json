@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 170,
+    "zero_add_note_count": 171,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1724,6 +1724,12 @@
       "id": "VS3-05-REPLAY-NONDETERMINISM-EVENT-SCHEDULING",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Existing card refinement with explicit causal phase exposure. Non-commutative event machine mismatch is 47.21% on development and 57.56% unseen under random arrival, while phase-normalized/canonical is 0%; a 35% additive commutative control is 0 for all strategies, excluding a generic async explanation. No IQ upgrade."
+    },
+    {
+      "round": "APP-SD12",
+      "id": "APP-SD12-GRAIN-DENOMINATOR-WITNESS",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing application grain/denominator card evidence refinement. Across 10×1000 CPU cases with mixed user/session, event/session and missing-grain holdouts, naive row-rate is wrong while grain-witness correctness/flag is 1.0; row-count-only fails under missing grain. Keep as protocol evidence only with no IQ/EC upgrade."
     }
   ],
   "latest_update": {
@@ -2460,6 +2466,12 @@
       "new_independent_cards": 0,
       "json_duplicate_key_guard": "STOP_OR_MERGE/zero-add",
       "vs3_05_event_scheduling": "existing-card refinement / STOP_OR_MERGE",
+      "scores_changed": false
+    },
+    "app_sd12": {
+      "new_independent_cards": 0,
+      "decision": "STOP_OR_MERGE/zero-add",
+      "evidence_update": "existing grain/denominator application card",
       "scores_changed": false
     }
   },

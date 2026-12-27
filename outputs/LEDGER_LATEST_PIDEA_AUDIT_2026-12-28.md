@@ -434,3 +434,8 @@
 ## Round96 JSON duplicate keys and event scheduling
 - JSON duplicate-key guard is `STOP_OR_MERGE/zero-add`: last-write-wins exact=.1489/.1989 with unsafe duplicate=.8511/.8011, while strict rejection improves exact to .8499/.7993.
 - VS3-05 replay nondeterminism is an existing card refinement: non-commutative random-arrival mismatch is 47.21%/57.56%, while phase-normalized/canonical is 0 and additive commutative control is 0 for all strategies.
+
+
+## APP-SD12 grain and denominator witness
+- APP-SD12 is an existing application grain/denominator evidence refinement. Naive row-rate fails mixed and missing-grain holdouts, while grain-witness correctness/flag=1.0.
+- Keep as protocol evidence only. No IQ or Evidence Completion upgrade.
