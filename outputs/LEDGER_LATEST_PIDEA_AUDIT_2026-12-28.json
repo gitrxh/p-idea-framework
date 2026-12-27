@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:42:24.060456+00:00",
-    "scope": "Round63 discovery false-discovery and Round64 observability strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:46:01.575572+00:00",
+    "scope": "Round63-65 strict protocol refresh",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 81,
+    "zero_add_note_count": 84,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1188,6 +1188,24 @@
       "id": "OBSERVABILITY-FAULT-SIGNAL",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Generic artifact signal=.9595 but runtime signal=.2201 and complete=.4143; fault-specific signal=.837 and complete=.7697. This is an existing observability/fault-signal mechanism. Keep as regression protocol pending strict literature audit of arXiv 2607.05785."
+    },
+    {
+      "round": "Round63",
+      "id": "DISCOVERY-ADAPTIVE-HYPOTHESIS-SELECTION-REFRESH",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "60 seeds × 1000 with 20 hypotheses and sealed holdout. Naive null false-report=.6430 versus audited=.0513; one-signal naive=.1423 versus audited=.0081; unseen-signal audited true=.0443 and selected rare. Holdout controls false reports but cannot discover signals absent from exploration. Direct coverage by Controlling False Discoveries via Auditing Scientific Agents (arXiv:2612.23740), POPPER ICLR2025, Fisher-R1/P-Bench (arXiv:2608.07437), Predictability Judges (arXiv:2611.04070) and post-selection inference. Protocol-only."
+    },
+    {
+      "round": "Round64",
+      "id": "OBSERVABILITY-AWARE-CODE-REFRESH",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Generic logging artifact presence=.9595, runtime fault recall=.2201, clean FAR=.0764 and complete=.4143; fault-specific recall=.8370, FAR=.0383 and complete=.7697. Can Large Language Models Generate Observability-Aware Code? (arXiv:2607.05785) and AgentLens directly cover the runtime fault-signal gap. Regression protocol only."
+    },
+    {
+      "round": "Round65",
+      "id": "REPOSITORY-GOVERNANCE-POLICY-COMPLIANCE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Native discovery functional=.9494, policy=.6935, complete=.6592, violations=.3080; consolidated policy functional=.9498, policy=.8478, complete=.8053, violations=.1593; no-policy functional=.9494, policy=.5549, complete=.5270, violations=.4233. SWE-CC (arXiv:2610.06193) and its replication repository directly cover repository governance policy compliance. Regression protocol only."
     }
   ],
   "latest_update": {
@@ -1527,6 +1545,15 @@
       "discovery_false_discovery": "merged into selection-aware verification",
       "observability_fault_signal": "STOP_OR_MERGE/zero-add",
       "score_changes": 0
+    },
+    "round63_65": {
+      "new_independent_cards": 0,
+      "scores_changed": false,
+      "idea_quality_changed": false,
+      "evidence_completion_changed": false,
+      "round63": "STOP_OR_MERGE/zero-add protocol",
+      "round64": "STOP_OR_MERGE/zero-add protocol",
+      "round65": "STOP_OR_MERGE/zero-add protocol"
     }
   },
   "protocol_pending_notes": []

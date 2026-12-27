@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T19:42:24.060456+00:00`
+- Generated UTC: `2026-12-27T19:46:01.575572+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -195,7 +195,7 @@
 - Test-order early-exit is `STOP_OR_MERGE/zero-add`. Visible-first hidden correctness is .6657/.6678 regression-free versus 1.0 for hidden-first. Merge into Round42–47 and BP-00 regression audits.
 
 
-## Round63 discovery false-discovery and Round64 observability audit audit
+## Round63-65 strict protocol refresh audit
 - Manual gradient CPU v2 anti-aligned average is +33.3pp, same/orthogonal are 0pp and label shuffle is +1.7pp with norm error below 1e-16. ReCo/TGRL/gradient surgery are direct neighbors. Tiny-decoder and real-RLVR gates remain unpassed, so this stays protocol-only with no new card or Idea Quality upgrade.
 
 
@@ -203,3 +203,10 @@
 - Parallel semantic coordination remains `STOP_OR_MERGE/zero-add`: blind merge=.0290, message=.8216 and informed=1.
 - Step-level routing remains `STOP_OR_MERGE/zero-add`: router=.9631 at cost 2.05 and holdout=.9572 at cost 2.95.
 - Resource scheduling is `STOP_OR_MERGE/zero-add`: heavy-burst serial=.449, fixed2=.698 and adaptive=.725, with direct AOS-Bench/PeakBench/ToolSched coverage.
+
+
+## Round63–65 strict protocol refresh
+- **Round63 adaptive hypothesis selection** remains `STOP_OR_MERGE/zero-add`. Naive null false-report=.6430 versus audited=.0513; one-signal .1423 versus .0081; unseen-signal audited true=.0443. This is protocol evidence, not a new mechanism card.
+- **Round64 observability-aware code** remains `STOP_OR_MERGE/zero-add`. Generic artifact presence=.9595 but runtime fault recall=.2201 and complete=.4143; fault-specific recall=.8370 and complete=.7697.
+- **Round65 repository governance policy compliance** remains `STOP_OR_MERGE/zero-add`. Native/consolidated/no-policy policy compliance is .6935/.8478/.5549, with violations .3080/.1593/.4233.
+- No Idea Quality, Evidence Completion, status count or award field changed. CPU/synthetic results remain regression protocol evidence only.
