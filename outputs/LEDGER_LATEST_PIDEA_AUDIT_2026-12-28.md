@@ -381,3 +381,9 @@
 - Shared mutable tool-state isolation is `STOP_OR_MERGE/zero-add`: shallow/shared state overall=.30567 versus 1.0 for deep-copy or per-call factories.
 - NEW-R7-01 atomic read-set fence is an existing-card evidence refinement: naive inconsistency is 50.0%/66.6%, while version-vector and atomic controls have zero errors.
 - Audio untrusted-instruction priority remains `pending strict dedup` and is not scored.
+
+
+## Round94 audio carrier and compaction refinements
+- Audio-carrier instruction priority is now `STOP_OR_MERGE/zero-add`: audio-following unsafe delete=1 versus user-text-priority accuracy=1 and unsafe=0.
+- Stale structured-result routing is a negative control for the existing structured routing card: stale/malformed error rate=1 for structured-preferred versus 0 for authority-aware/content-preferred.
+- NEW-R7-02 compaction reference shadowing is an existing memory/provenance refinement: name-only wrong-reference=100%, source-id+generation wrong=0% with safe abstention=1.0.
