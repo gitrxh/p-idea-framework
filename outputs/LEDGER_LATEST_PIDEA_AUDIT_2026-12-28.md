@@ -277,3 +277,9 @@
 - Visual-only state observability is `STOP_OR_MERGE/zero-add`: text-only holdout is about .50 and visual-state conditioning is 1.0.
 - HTTP empty-response handling is `STOP_OR_MERGE/zero-add`: always-JSON parsing succeeds on .2490 while status/content-aware handling reaches 1.0.
 - These remain regression protocols with no new card or dual-axis score change.
+
+
+## Round84–85 filename and dual-view controls
+- Cross-platform filename identity is `STOP_OR_MERGE/zero-add`: raw case/Unicode/separator holdout success is 0, while NFC+casefold reaches 1.
+- Dual-view artifact consistency is `STOP_OR_MERGE/zero-add`: internal-only checking has false accept=1.0 for clipping/layout bugs, while dual-view checking has false accept=0.
+- Line-ending preservation remains `pending strict dedup` and is not scored.
