@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:06:36.357901+00:00",
-    "scope": "Round50 resource lifecycle exception path strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:08:55.107188+00:00",
+    "scope": "Round50 obsolete cleanup and scientific dependency-chain strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 50,
+    "zero_add_note_count": 52,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1000,6 +1000,18 @@
       "id": "RESOURCE-LIFECYCLE-EXCEPTION-PATH",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Visible functional is 1.0 while error-path leak-free blind is .4993, scope-aware is 1.0 and clean null is 1.0. RLFixer, PlumbDroid, FootPatch and heap-property APR directly cover resource lifecycle repair. Merge into artifact-consistency and regression protocols."
+    },
+    {
+      "round": "Round50",
+      "id": "OBSOLETE-CODE-CLEANUP",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Ambiguous cleanup lexical recall/API preservation is .5038 versus 1.0 for dependency-aware control. RepoClean and RepoDiet directly cover obsolete-code cleanup and cross-file API preservation. Keep as cleanup regression protocol."
+    },
+    {
+      "round": "Round50",
+      "id": "SCIENTIFIC-DEPENDENCY-CHAIN",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Final-only accuracy remains 1.0 while dependency-closed rate is 0 under path break; linear accuracy is .5009/.4980 under irrelevant branch/unseen depth while DAG is 1.0. Mr.LHDR and TopoAgent directly cover dependency-aware checklists and DAG context isolation, with MatToolBench and OSWorld-Science covering scientific-software artifacts. Keep as dependency-closure regression control."
     }
   ],
   "latest_update": {
@@ -1216,6 +1228,13 @@
     "round50": {
       "new_independent_cards": 0,
       "resource_lifecycle_exception_path": "STOP_OR_MERGE/zero-add",
+      "score_changes": 0,
+      "award_upgrade": false
+    },
+    "round50_cleanup_dependency": {
+      "new_independent_cards": 0,
+      "obsolete_cleanup": "STOP_OR_MERGE/zero-add",
+      "scientific_dependency_chain": "STOP_OR_MERGE/zero-add",
       "score_changes": 0,
       "award_upgrade": false
     }
