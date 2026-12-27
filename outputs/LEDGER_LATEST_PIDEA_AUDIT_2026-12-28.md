@@ -312,3 +312,8 @@
 ## Round89 tool argument root-type guard
 - Root-type guarding is `STOP_OR_MERGE/zero-add`: blind object-key access has holdout overall=.30285, shifted success=0 and unexpected crash=1.0, while type-guard-and-reject yields controlled outcome=1 with no crash.
 - This remains a tool-input regression control with direct engineering coverage. No Idea Quality, Evidence Completion, status or award field changed.
+
+
+## Round89 Unicode confusable identifiers
+- Unicode confusable identifier binding is `STOP_OR_MERGE/zero-add`: mixed-script visual-skeleton holdout unsafe selection is .750168/.745318, while strict codepoint rejection and benign accuracy are both 1.0.
+- Unicode TR39 and identifier-security work directly cover the mechanism. CPU numbers do not support a new idea or award upgrade.

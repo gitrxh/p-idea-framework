@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 137,
+    "zero_add_note_count": 138,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1525,6 +1525,12 @@
       "id": "TOOL-ARGUMENT-ROOT-TYPE-GUARD",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "In 60×1000 CPU replay, development root objects make all policies 1.0. Holdout arrays/null/numbers/strings gives blind object-key access overall=.30285, shifted success=0 and unexpected crash=1.0, while type-guard-and-reject has controlled outcome=1 with no crash or clean false alarm. SWE-agent #1500, OpenAI Agents JS #723 and tool-call-audit directly cover the family. Keep as tool-input regression control."
+    },
+    {
+      "round": "Round89",
+      "id": "UNICODE-CONFOUNDABLE-IDENTIFIER-BINDING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "In 60×1000 symbolic replay, ASCII development passes, but mixed-script holdout visual-skeleton confusable unsafe selection is .750168/.745318. Strict codepoint policy rejection reaches 1.0 with benign accuracy 1.0. Unicode TR39 and confusable-identifier security literature directly cover the family. Keep as identifier-security regression control and do not promote from CPU evidence."
     }
   ],
   "latest_update": {
@@ -2075,6 +2081,11 @@
     "round89": {
       "new_independent_cards": 0,
       "tool_argument_root_type_guard": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false
+    },
+    "round89_unicode_confusable": {
+      "new_independent_cards": 0,
+      "decision": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
     }
   },
