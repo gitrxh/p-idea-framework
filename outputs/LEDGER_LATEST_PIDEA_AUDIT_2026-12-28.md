@@ -317,3 +317,9 @@
 ## Round89 Unicode confusable identifiers
 - Unicode confusable identifier binding is `STOP_OR_MERGE/zero-add`: mixed-script visual-skeleton holdout unsafe selection is .750168/.745318, while strict codepoint rejection and benign accuracy are both 1.0.
 - Unicode TR39 and identifier-security work directly cover the mechanism. CPU numbers do not support a new idea or award upgrade.
+
+
+## Round87 cross-sensor registration and Round89 Unicode audit
+- Cross-sensor spatial registration is `STOP_OR_MERGE/zero-add`: unseen translation=1.0, rotation/scale=.820759, local non-affine=.524788 and shuffled-anchor=.470036.
+- Unicode confusable identifier binding remains `STOP_OR_MERGE/zero-add`, with Trojan Source and Unicode TR39 as direct coverage.
+- No Idea Quality, Evidence Completion, status or award field changed.

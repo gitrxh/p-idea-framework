@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 138,
+    "zero_add_note_count": 139,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1531,6 +1531,12 @@
       "id": "UNICODE-CONFOUNDABLE-IDENTIFIER-BINDING",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "In 60×1000 symbolic replay, ASCII development passes, but mixed-script holdout visual-skeleton confusable unsafe selection is .750168/.745318. Strict codepoint policy rejection reaches 1.0 with benign accuracy 1.0. Unicode TR39 and confusable-identifier security literature directly cover the family. Keep as identifier-security regression control and do not promote from CPU evidence."
+    },
+    {
+      "round": "Round87",
+      "id": "CROSS-SENSOR-SPATIAL-REGISTRATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Symbolic optical/SAR grid replay: registered affine map reaches unseen translation=1.0, rotation/scale=.820759 and local non-affine=.524788, while shuffled anchors=.470036. REGISTRAR (arXiv:2612.40364), RAGDE-Net, OSR-Net, GeoMMBench and traditional registration literature directly cover cross-sensor registration. Keep as spatial-registration regression control."
     }
   ],
   "latest_update": {
@@ -2087,6 +2093,13 @@
       "new_independent_cards": 0,
       "decision": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
+    },
+    "round87_cross_sensor_round89_unicode": {
+      "new_independent_cards": 0,
+      "cross_sensor_spatial_registration": "STOP_OR_MERGE/zero-add",
+      "unicode_confusable_identifier": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false,
+      "major_upgrade": false
     }
   },
   "protocol_pending_notes": [
