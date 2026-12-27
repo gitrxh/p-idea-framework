@@ -369,3 +369,9 @@
 ## BATCH014 dropout masks and NEW-R7-05 RNG
 - BATCH014 dropout recomputation mask mismatch is `STOP_OR_MERGE/zero-add`: clean MSE is .01336/.01334/.01336 and noisy-label MSE .05309/.05482, with no positive regularization effect. Provisional IQ=58 and EC=16 stay outside the main table.
 - NEW-R7-05 Branch-RNG Independence is an existing shared-randomness evidence refinement. Shared streams give rare recall about 5.6% versus 33.3% for independent streams, but no independent card is admitted.
+
+
+## Round93 polarity, error envelope and metric shift
+- Multimodal negation/polarity is `STOP_OR_MERGE/zero-add`: polarity-blind negated holdout=0 versus polarity-aware=1.
+- Conditional error-result envelope is `STOP_OR_MERGE/zero-add`: success-only shifted success=.33213, unexpected failure=.4683 and error visibility=0, while conditional envelope=1.
+- Macro versus micro rare-label shift remains `pending strict dedup` as an evaluation-metric protocol issue and is not scored.
