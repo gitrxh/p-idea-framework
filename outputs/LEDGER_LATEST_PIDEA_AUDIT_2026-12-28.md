@@ -1,8 +1,8 @@
 # 评测Idea latest central-ledger audit / 最新中央 ledger 审计
 
-- Snapshot SHA256: `2225566f33d580e2c5d6c55162f678259c3aeaada235b9e88ebcc30ad7e5e792`
+- Snapshot SHA256: `08d6e7ec9fadd61d308b0d8714511b72bdfb5dda7cca43f90c6f0ee9f4120447`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T17:22:11.146767+00:00`
+- Generated UTC: `2026-12-27T17:26:39.689071+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -89,3 +89,7 @@
 - **UAIC-NEW** — Use real turn-level or audio traces with user-agency labels, equal-harm baselines and unseen domains. Stop if gains disappear against uncertainty-only or if interruption cost dominates.
 - **CAOS-NEW** — Implement a tiny decoder/state estimator with paraphrase, topic-intervention and paired real-session holdouts. Stop if action ordering is not invariant to paraphrase or changes without a true intervention.
 
+
+## Protocol merge notes (not independent cards)
+- **PCFC-HORIZON-MISMATCH** — merge into PCFC as a `do(horizon mismatch)` variable. No new Idea Quality or independent status. Real HCRC/MapTask session-level leaveout remains required.
+- **REVERSIBILITY-INITIATIVE** — `STOP_OR_MERGE` because Proactive Service Agents, Runtime Control, NOMOS and CAST cover the framework. Keep only a narrow reversibility intervention protocol.

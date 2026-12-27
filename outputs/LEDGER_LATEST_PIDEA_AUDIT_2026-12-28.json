@@ -3,10 +3,10 @@
   "product_name": "评测Idea",
   "snapshot": {
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-    "source_sha256": "2225566f33d580e2c5d6c55162f678259c3aeaada235b9e88ebcc30ad7e5e792",
-    "source_last_write_utc": "2026-12-27T17:15:49.844129+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:22:11.146767+00:00",
-    "scope": "newest ledger additions through QUEUE-CENSOR Round8 correction failure",
+    "source_sha256": "08d6e7ec9fadd61d308b0d8714511b72bdfb5dda7cca43f90c6f0ee9f4120447",
+    "source_last_write_utc": "2026-12-27T17:25:03.408658+00:00",
+    "snapshot_generated_utc": "2026-12-27T17:26:39.689071+00:00",
+    "scope": "30 independent ledger cards plus two non-independent protocol merge notes",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -66,7 +66,8 @@
     "strict_merge_override_ids": [
       "CHRONO-KEY"
     ],
-    "strict_merge_override_count": 1
+    "strict_merge_override_count": 1,
+    "protocol_merge_note_count": 2
   },
   "rows": [
     {
@@ -543,6 +544,32 @@
       "merge_reason": "Binary toy saturated and showed no swap difference. Requires a new near-tie/hidden-constraint protocol before reconsideration.",
       "nearest_aliases": "verifier transfer/noise family",
       "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    }
+  ],
+  "protocol_merge_notes": [
+    {
+      "id": "PCFC-HORIZON-MISMATCH",
+      "decision": "MERGE_REFINEMENT",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "status": "inherited_from_PCFC",
+      "blocking_gates": [
+        "cross_task_external_validity",
+        "independent_holdout"
+      ],
+      "reason": "Participant information-horizon mismatch is a narrow do(horizon mismatch) variable inside PCFC. It is not an independent mechanism or new quality score. Require real HCRC/MapTask session-level leaveout."
+    },
+    {
+      "id": "REVERSIBILITY-INITIATIVE",
+      "decision": "STOP_OR_MERGE",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check",
+        "nearest_prior_map"
+      ],
+      "reason": "Directly covered by Proactive Service Agents, Runtime Control, NOMOS and CAST. Keep only as a narrow do(reversibility) measurement protocol if static gates fail under topic-pivot and consent-paraphrase controls."
     }
   ]
 }
