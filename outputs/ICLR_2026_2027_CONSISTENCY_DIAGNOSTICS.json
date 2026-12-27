@@ -1,0 +1,366 @@
+{
+  "protocol": "P-Idea v0.3 public-review consistency diagnostic",
+  "results": [
+    {
+      "label": "ICLR2026",
+      "input": "experiments\\prism_iclr2026_validation_metrics.json",
+      "protocol": "P-Idea v0.2",
+      "n_rows": 20,
+      "score_axes": {
+        "IdeaScore": {
+          "score_name": "IdeaScore",
+          "n_usable": 20,
+          "missing_score": 0,
+          "missing_reviewer_average": 0,
+          "coverage": 1.0,
+          "spearman_rho": 0.6348967496695714,
+          "kendall_tau": 0.45321163049251645,
+          "pearson_r": 0.6849294173375815,
+          "top_k_overlap": {
+            "k5": 0.8,
+            "k10": 0.6,
+            "k20": 1.0
+          },
+          "reviewer_quartiles": {
+            "low": {
+              "n": 5,
+              "review_average": 2.966,
+              "score": 70.1
+            },
+            "high": {
+              "n": 5,
+              "review_average": 6.334,
+              "score": 85.7
+            }
+          },
+          "rank_disagreement": {
+            "mean_absolute_percentile_gap": 0.1875,
+            "largest_positive_gap_ids": [
+              "f9R6eIsGh1",
+              "lM3dNuwy2r",
+              "KxSBc0ESFU",
+              "UYm4DvmxBj",
+              "VgYEM6IkLZ"
+            ],
+            "largest_negative_gap_ids": [
+              "R8A12kykPG",
+              "rdE9qxGfIv",
+              "kPzHDirm8M",
+              "a9dngZLqGS",
+              "SsUjdSVdUl"
+            ]
+          },
+          "decision_diagnostic": {
+            "n_labeled": 20,
+            "accept_n": 9,
+            "reject_n": 11,
+            "auc": 0.7272727272727273,
+            "warning": "descriptive held-out decision diagnostic; not P(Accept)"
+          },
+          "bootstrap": {
+            "replicates": 2000,
+            "seed": 20261226,
+            "spearman_95ci": [
+              0.20490547698881761,
+              0.858286497513726
+            ],
+            "kendall_95ci": [
+              0.1149977816999892,
+              0.7123229883613211
+            ]
+          }
+        },
+        "InnovationIndex": {
+          "score_name": "InnovationIndex",
+          "n_usable": 20,
+          "missing_score": 0,
+          "missing_reviewer_average": 0,
+          "coverage": 1.0,
+          "spearman_rho": 0.3118616217930812,
+          "kendall_tau": 0.26962086726470363,
+          "pearson_r": 0.49352256545708384,
+          "top_k_overlap": {
+            "k5": 0.0,
+            "k10": 0.5,
+            "k20": 1.0
+          },
+          "reviewer_quartiles": {
+            "low": {
+              "n": 5,
+              "review_average": 2.966,
+              "score": 8.6
+            },
+            "high": {
+              "n": 5,
+              "review_average": 6.334,
+              "score": 9.8
+            }
+          },
+          "rank_disagreement": {
+            "mean_absolute_percentile_gap": 0.2675,
+            "largest_positive_gap_ids": [
+              "f9R6eIsGh1",
+              "hkZpskx9mL",
+              "lM3dNuwy2r",
+              "UYm4DvmxBj",
+              "KxSBc0ESFU"
+            ],
+            "largest_negative_gap_ids": [
+              "R8A12kykPG",
+              "a9dngZLqGS",
+              "SsUjdSVdUl",
+              "rdE9qxGfIv",
+              "ZfdnZhOP0k"
+            ]
+          },
+          "decision_diagnostic": {
+            "n_labeled": 20,
+            "accept_n": 9,
+            "reject_n": 11,
+            "auc": 0.5252525252525253,
+            "warning": "descriptive held-out decision diagnostic; not P(Accept)"
+          },
+          "bootstrap": {
+            "replicates": 2000,
+            "seed": 20261227,
+            "spearman_95ci": [
+              -0.18810001595203366,
+              0.6862007562125355
+            ],
+            "kendall_95ci": [
+              -0.16737983495058364,
+              0.6082912640315401
+            ]
+          }
+        },
+        "IdeaQuality": {
+          "score_name": "IdeaQuality",
+          "n_usable": 0,
+          "missing_score": 20,
+          "missing_reviewer_average": 0,
+          "coverage": 0.0,
+          "spearman_rho": null,
+          "kendall_tau": null,
+          "pearson_r": null,
+          "top_k_overlap": {
+            "k5": null,
+            "k10": null,
+            "k20": null
+          },
+          "decision_diagnostic": {
+            "n_labeled": 0,
+            "accept_n": 0,
+            "reject_n": 0,
+            "auc": null,
+            "warning": "descriptive held-out decision diagnostic; not P(Accept)"
+          }
+        },
+        "EvidenceCompletion": {
+          "score_name": "EvidenceCompletion",
+          "n_usable": 0,
+          "missing_score": 20,
+          "missing_reviewer_average": 0,
+          "coverage": 0.0,
+          "spearman_rho": null,
+          "kendall_tau": null,
+          "pearson_r": null,
+          "top_k_overlap": {
+            "k5": null,
+            "k10": null,
+            "k20": null
+          },
+          "decision_diagnostic": {
+            "n_labeled": 0,
+            "accept_n": 0,
+            "reject_n": 0,
+            "auc": null,
+            "warning": "descriptive held-out decision diagnostic; not P(Accept)"
+          }
+        }
+      },
+      "reviewer_scale_note": "Reviewer averages are interpreted within year/source. Different ICLR years or sources are not pooled without normalization.",
+      "score_is_not_p_accept": true
+    },
+    {
+      "label": "ICLR2027",
+      "input": "experiments\\iclr2027_validation_metrics.json",
+      "protocol": "P-Idea v0.2",
+      "n_rows": 20,
+      "score_axes": {
+        "IdeaScore": {
+          "score_name": "IdeaScore",
+          "n_usable": 20,
+          "missing_score": 0,
+          "missing_reviewer_average": 0,
+          "coverage": 1.0,
+          "spearman_rho": 0.34510738043915923,
+          "kendall_tau": 0.24938499291832836,
+          "pearson_r": 0.5140833156028435,
+          "top_k_overlap": {
+            "k5": 0.2,
+            "k10": 0.6,
+            "k20": 1.0
+          },
+          "reviewer_quartiles": {
+            "low": {
+              "n": 5,
+              "review_average": 1.8333333333333333,
+              "score": 78.3
+            },
+            "high": {
+              "n": 5,
+              "review_average": 3.216666666666667,
+              "score": 86.9
+            }
+          },
+          "rank_disagreement": {
+            "mean_absolute_percentile_gap": 0.265,
+            "largest_positive_gap_ids": [
+              "SmGx4xzBpU",
+              "yl1XFtnTn4",
+              "zxN7uhwRY0",
+              "1gTlmbMVek",
+              "zqc9KEjVtT"
+            ],
+            "largest_negative_gap_ids": [
+              "0XYSiwbjue",
+              "QEI9S25Ec2",
+              "1BGsVqZmAl",
+              "zvlokcL4Sk",
+              "bDk97oNoCj"
+            ]
+          },
+          "decision_diagnostic": {
+            "n_labeled": 20,
+            "accept_n": 7,
+            "reject_n": 13,
+            "auc": 0.7362637362637363,
+            "warning": "descriptive held-out decision diagnostic; not P(Accept)"
+          },
+          "bootstrap": {
+            "replicates": 2000,
+            "seed": 20261226,
+            "spearman_95ci": [
+              -0.137076681424989,
+              0.7213963355308027
+            ],
+            "kendall_95ci": [
+              -0.11912361498197721,
+              0.5829428060533418
+            ]
+          }
+        },
+        "InnovationIndex": {
+          "score_name": "InnovationIndex",
+          "n_usable": 20,
+          "missing_score": 0,
+          "missing_reviewer_average": 0,
+          "coverage": 1.0,
+          "spearman_rho": 0.3628979853847675,
+          "kendall_tau": 0.30179673162184983,
+          "pearson_r": 0.6325037165343895,
+          "top_k_overlap": {
+            "k5": 0.2,
+            "k10": 0.6,
+            "k20": 1.0
+          },
+          "reviewer_quartiles": {
+            "low": {
+              "n": 5,
+              "review_average": 1.8333333333333333,
+              "score": 7.0
+            },
+            "high": {
+              "n": 5,
+              "review_average": 3.216666666666667,
+              "score": 8.2
+            }
+          },
+          "rank_disagreement": {
+            "mean_absolute_percentile_gap": 0.26,
+            "largest_positive_gap_ids": [
+              "yl1XFtnTn4",
+              "zxN7uhwRY0",
+              "SmGx4xzBpU",
+              "zqc9KEjVtT",
+              "002z9w7Cev"
+            ],
+            "largest_negative_gap_ids": [
+              "0XYSiwbjue",
+              "QEI9S25Ec2",
+              "1BGsVqZmAl",
+              "A45WQo73BD",
+              "01xQfhQPAk"
+            ]
+          },
+          "decision_diagnostic": {
+            "n_labeled": 20,
+            "accept_n": 7,
+            "reject_n": 13,
+            "auc": 0.7582417582417582,
+            "warning": "descriptive held-out decision diagnostic; not P(Accept)"
+          },
+          "bootstrap": {
+            "replicates": 2000,
+            "seed": 20261227,
+            "spearman_95ci": [
+              -0.14921018826163174,
+              0.7334425918147902
+            ],
+            "kendall_95ci": [
+              -0.12248405657990008,
+              0.6459458971002257
+            ]
+          }
+        },
+        "IdeaQuality": {
+          "score_name": "IdeaQuality",
+          "n_usable": 0,
+          "missing_score": 20,
+          "missing_reviewer_average": 0,
+          "coverage": 0.0,
+          "spearman_rho": null,
+          "kendall_tau": null,
+          "pearson_r": null,
+          "top_k_overlap": {
+            "k5": null,
+            "k10": null,
+            "k20": null
+          },
+          "decision_diagnostic": {
+            "n_labeled": 0,
+            "accept_n": 0,
+            "reject_n": 0,
+            "auc": null,
+            "warning": "descriptive held-out decision diagnostic; not P(Accept)"
+          }
+        },
+        "EvidenceCompletion": {
+          "score_name": "EvidenceCompletion",
+          "n_usable": 0,
+          "missing_score": 20,
+          "missing_reviewer_average": 0,
+          "coverage": 0.0,
+          "spearman_rho": null,
+          "kendall_tau": null,
+          "pearson_r": null,
+          "top_k_overlap": {
+            "k5": null,
+            "k10": null,
+            "k20": null
+          },
+          "decision_diagnostic": {
+            "n_labeled": 0,
+            "accept_n": 0,
+            "reject_n": 0,
+            "auc": null,
+            "warning": "descriptive held-out decision diagnostic; not P(Accept)"
+          }
+        }
+      },
+      "reviewer_scale_note": "Reviewer averages are interpreted within year/source. Different ICLR years or sources are not pooled without normalization.",
+      "score_is_not_p_accept": true
+    }
+  ],
+  "score_is_not_p_accept": true
+}

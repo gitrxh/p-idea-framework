@@ -1,0 +1,284 @@
+{
+  "protocol": "P-Idea public-review loader v1",
+  "generated_at_utc": "2026-12-27T07:55:16.317933+00:00",
+  "score_is_not_p_accept": true,
+  "scoring_input_allowlist": [
+    "title",
+    "abstract",
+    "keywords",
+    "primary_area"
+  ],
+  "targets_are_held_out": true,
+  "sources": {
+    "iclr2026": {
+      "path": "F:\\pidea_iclr_cache\\iclr2026.json",
+      "downloaded": false,
+      "url": "https://huggingface.co/datasets/papercopilot/paperlists/resolve/15b56b22978daeef614dae3dc84faac06b32d1c0/iclr/iclr2026.json",
+      "revision": "15b56b22978daeef614dae3dc84faac06b32d1c0",
+      "sha256": "92018ba2d5ed6996261c08ed5577bfafb5b95512cf8b88583bec1941afae0282"
+    },
+    "iclr2027_submissions": {
+      "path": "F:\\pidea_iclr_cache\\iclr2027_submissions.parquet",
+      "downloaded": false,
+      "url": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews/resolve/9327bcf/data/submissions.parquet",
+      "revision": "9327bcf",
+      "sha256": "439c9cd7c2cc4d8663c5ac8d72d8d19940480d16e4ac11fc44fa2f60e27baa05"
+    },
+    "iclr2027_reviews": {
+      "path": "F:\\pidea_iclr_cache\\iclr2027_reviews.parquet",
+      "downloaded": false,
+      "url": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews/resolve/9327bcf/data/reviews.parquet",
+      "revision": "9327bcf",
+      "sha256": "259f41db6ae1a06a3843b63c687cfa367a84746a28e9859e4f6db3d9017a6ab9"
+    },
+    "iclr2027_notes": {
+      "path": "F:\\pidea_iclr_cache\\iclr2027_notes.parquet",
+      "downloaded": false,
+      "url": "https://huggingface.co/datasets/nielsr/iclr-2027-reviews/resolve/9327bcf/data/notes.parquet",
+      "revision": "9327bcf",
+      "sha256": "cea817686e92f2eb56ee10b8baeea54807c13550d0d25a41626b30e4c9f84071"
+    }
+  },
+  "editions": {
+    "iclr2026": {
+      "n_rows": 22748,
+      "track_counts": {
+        "main": 19814,
+        "workshop_aiwild": 150,
+        "workshop_llm_reasoning": 165,
+        "workshop_cao": 74,
+        "workshop_spot": 64,
+        "workshop_trustworthy_ai": 144,
+        "workshop_delta": 133,
+        "workshop_lla": 103,
+        "workshop_p_agi": 43,
+        "workshop_lmrl": 85,
+        "workshop_afa": 81,
+        "workshop_rsi": 110,
+        "workshop_icbinb": 56,
+        "workshop_gram": 83,
+        "workshop_ai4peace": 16,
+        "workshop_realm_gen": 84,
+        "workshop_afaa": 51,
+        "workshop_data_fm": 124,
+        "workshop_ml4rs_main_track": 42,
+        "workshop_tsalm": 72,
+        "workshop_aims": 76,
+        "workshop_ai4mat": 56,
+        "workshop_ai_and_pde": 111,
+        "workshop_fm4science": 78,
+        "workshop_hcair": 46,
+        "workshop_world_models": 94,
+        "workshop_mm_intelligence": 60,
+        "workshop_sci4dl": 111,
+        "workshop_ttu_main_track": 48,
+        "workshop_es_reasoning": 48,
+        "workshop_gem": 76,
+        "workshop_malgai": 56,
+        "workshop_reliable_autonomy": 65,
+        "workshop_memagent": 70,
+        "workshop_verifai_2": 39,
+        "workshop_lit": 78,
+        "workshop_gen2": 57,
+        "workshop_ucrl": 26,
+        "workshop_nfam": 42,
+        "workshop_ml4rs_tiny_track": 6,
+        "workshop_ml4rs_tutorial_track": 6,
+        "workshop_re_align_challenge": 5
+      },
+      "decision_counts": {
+        "Withdraw": 5210,
+        "Reject": 8345,
+        "ICLR 2026 AIWILD": 150,
+        "ICLR 2026 Workshop LLM Reasoning": 151,
+        "CAO Poster": 68,
+        "SPOT": 64,
+        "Poster": 5127,
+        "ICLR 2026 Trustworthy AI": 144,
+        "ICLR 2026 DeLTa Workshop Poster": 127,
+        "LLA 2026 Poster": 99,
+        "P-AGI": 31,
+        "Desk Reject": 908,
+        "ICLR 2026 Workshop LMRL Poster": 65,
+        "ICLR 2026 Workshop Advances in Financial AI": 81,
+        "ICLR 2026 Workshop RSI Poster": 75,
+        "Oral": 224,
+        "ICLR 2026 Workshop ICBINB": 56,
+        "ICLR 2026 Workshop GRaM Poster": 83,
+        "ICLR 2026 Workshop RSI ShortPaper": 10,
+        "AI4Peace": 16,
+        "ReALM-GEN 2026 - ICLR 2026 Workshop": 84,
+        "Submitted to AFAA 2026": 16,
+        "ICLR 2026 Workshop DATA-FM": 118,
+        "ML4RS @ ICLR 2026 (Main)": 34,
+        "ICLR 2026 TSALM Workshop Poster": 72,
+        "ICLR 2026 Workshop AIMS": 70,
+        "AI4Mat-ICLR-2026 Poster": 46,
+        "AI&PDE Oral": 8,
+        "ICLR 2026 Workshop FM4Science Poster": 78,
+        "HCAIR 2026": 46,
+        "ICLR 2026 Workshop World Models": 94,
+        "ICLR 2026 Workshop MM Intelligence Poster": 60,
+        "Submitted to Sci4DL 2026": 23,
+        "TTU at ICLR 2026 (Main)": 42,
+        "ES-Reasoning @ ICLR 2026": 43,
+        "AI&PDE Poster": 103,
+        "GEM 2026": 76,
+        "ICLR 2026 Workshop RSI Spotlight": 21,
+        "ICLR 2026 Workshop DATA-FM Oral": 6,
+        "Sci4DL 2026": 88,
+        "MALGAI": 56,
+        "Agentic AI in the Wild: From Hallucinations to Reliable Autonomy Poster": 65,
+        "ICLR 2026 Workshop MemAgents": 47,
+        "ICLR 2026 Workshop VerifAI-2": 39,
+        "LIT Workshop @ ICLR 2026": 78,
+        "Gen² 2026 Poster": 49,
+        "ICLR 2026 Workshop LLM Reasoning Withdrawn Submission": 6,
+        "UCRL@ICLR2026 Poster": 21,
+        "AFAA 2026 Poster": 29,
+        "ICLR 2026 Workshop LLM Reasoning Oral": 7,
+        "Submitted to ICLR 2026 Workshop LMRL": 19,
+        "ES-Reasoning @ ICLR 2026 Oral": 3,
+        "ICLR 2026 DeLTa Workshop Oral": 6,
+        "ML4RS @ ICLR 2026 (Main) Oral": 8,
+        "NFAM 2026 Poster": 35,
+        "AFAA 2026 Oral": 6,
+        "ICLR 2026 Workshop MemAgents Poster": 6,
+        "ML4RS @ ICLR 2026 (Tiny)": 6,
+        "NFAM 2026 Oral": 7,
+        "TTU at ICLR 2026 (Main) Oral": 6,
+        "AI4Mat-ICLR-2026 Spotlight": 10,
+        "ICLR 2026 Workshop MemAgents Oral": 15,
+        "UCRL@ICLR2026 Oral": 5,
+        "CAO Oral": 6,
+        "Gen² 2026 OralTop10": 3,
+        "ML4RS @ ICLR 2026 (Tutorial) Oral": 3,
+        "ES-Reasoning @ ICLR 2026 BestPaper": 2,
+        "ICLR 2026 Re4-Align Challenge": 5,
+        "ICLR 2026 Workshop RSI Oral": 4,
+        "LLA 2026 top5Oral": 4,
+        "ICLR 2026 Workshop MemAgents withcondition": 2,
+        "Submitted to P-AGI": 12,
+        "ML4RS @ ICLR 2026 (Tutorial)": 3,
+        "ICLR 2026 Workshop LMRL Submission": 1,
+        "Gen² 2026 PosterTop10": 5,
+        "ICLR 2026 Workshop AIMS Oral": 6,
+        "ICLR 2026 Workshop LLM Reasoning BestPaper": 1
+      },
+      "primary_benchmark_n": 13696,
+      "missing_fields": {
+        "abstract": 86,
+        "keywords": 188
+      },
+      "source_path": "F:\\pidea_iclr_cache\\iclr2026.json",
+      "field_audit": {
+        "title": {
+          "present": 22748,
+          "missing": 0
+        },
+        "abstract": {
+          "present": 22662,
+          "missing": 86
+        },
+        "keywords": {
+          "present": 22560,
+          "missing": 188
+        },
+        "primary_area": {
+          "present": 22748,
+          "missing": 0
+        },
+        "review_average": {
+          "present": 19771,
+          "missing": 2977
+        },
+        "decision": {
+          "present": 22748,
+          "missing": 0
+        }
+      }
+    },
+    "iclr2027": {
+      "n_rows": 42762,
+      "review_rows": 126407,
+      "note_rows": 518030,
+      "decision_rows": 32951,
+      "decision_counts": {
+        "Reject": 22056,
+        "Accept": 10876,
+        "Conditional Accept": 19
+      },
+      "primary_benchmark_n": 32932,
+      "missing_fields": {
+        "keywords": 42762
+      },
+      "submissions_without_decision": 9811,
+      "submissions_without_review": 1985,
+      "source_paths": {
+        "submissions": "F:\\pidea_iclr_cache\\iclr2027_submissions.parquet",
+        "reviews": "F:\\pidea_iclr_cache\\iclr2027_reviews.parquet",
+        "notes": "F:\\pidea_iclr_cache\\iclr2027_notes.parquet"
+      },
+      "field_audit": {
+        "title": {
+          "present": 42762,
+          "missing": 0
+        },
+        "abstract": {
+          "present": 42762,
+          "missing": 0
+        },
+        "keywords": {
+          "present": 0,
+          "missing": 42762
+        },
+        "primary_area": {
+          "present": 42762,
+          "missing": 0
+        },
+        "review_average": {
+          "present": 40777,
+          "missing": 1985
+        },
+        "decision": {
+          "present": 32951,
+          "missing": 9811
+        }
+      }
+    }
+  },
+  "blockers": [],
+  "combined": {
+    "n_records": 65510,
+    "by_year": {
+      "2026": 22748,
+      "2027": 42762
+    },
+    "field_audit": {
+      "title": {
+        "present": 65510,
+        "missing": 0
+      },
+      "abstract": {
+        "present": 65424,
+        "missing": 86
+      },
+      "keywords": {
+        "present": 22560,
+        "missing": 42950
+      },
+      "primary_area": {
+        "present": 65510,
+        "missing": 0
+      },
+      "review_average": {
+        "present": 60548,
+        "missing": 4962
+      },
+      "decision": {
+        "present": 55699,
+        "missing": 9811
+      }
+    }
+  }
+}
