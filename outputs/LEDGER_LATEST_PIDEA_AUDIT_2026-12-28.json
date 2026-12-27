@@ -77,7 +77,8 @@
       "OBSERVE": 4
     },
     "status_count_policy": "status_counts is novelty-ranking status. systems_watch_status_counts includes APP-EVAL-CACHE as a narrow systems watch.",
-    "protocol_pending_note_count": 1
+    "protocol_pending_note_count": 1,
+    "provisional_cpu_only_count": 1
   },
   "rows": [
     {
@@ -2169,6 +2170,19 @@
         "canonical_success": 0.8
       },
       "scores_changed": false
+    },
+    "batch005_head_specific_attention_entropy": {
+      "new_independent_cards": 0,
+      "provisional_idea_quality": 70,
+      "provisional_evidence_completion": 24,
+      "status": "PROVISIONAL_CPU_ONLY",
+      "main_score_table_changed": false,
+      "major_or_best_paper": false,
+      "next_minimal_validation": [
+        "tiny causal decoder with learned head-role probes",
+        "role permutation negative control",
+        "unseen composition holdout"
+      ]
     }
   },
   "protocol_pending_notes": [
@@ -2210,6 +2224,23 @@
       "status": "pending_strict_dedup",
       "decision": "not_scored",
       "reason": "CPU symbolic replay only. Forward wire-name mapping success=.30096667 and shifted success=0 on aliased/nested/multiple alias holdout, while alias-aware mapping=1.0. This appears adjacent to existing schema-drift, adapter-mapping and contract-evolution audits. Await strict literature dedup before scoring."
+    }
+  ],
+  "provisional_cpu_only": [
+    {
+      "round": "BATCH005",
+      "id": "BATCH005-HEAD-SPECIFIC-ATTENTION-ENTROPY",
+      "idea_quality_score": 70,
+      "evidence_completion_score": 24,
+      "status": "PROVISIONAL_CPU_ONLY",
+      "reason": "Role-conditioned attention targets reduce no-target MSE (.003270) to .000167, about 19.6x, but head roles are oracle/symbolic and there is no learned transformer or natural-language holdout. Global entropy collapse/regularization is a direct neighbor.",
+      "blocking_gates": [
+        "learned_head_role_probe",
+        "role_permutation_negative_control",
+        "unseen_composition",
+        "cross_model_external_validity"
+      ],
+      "major_or_best_paper": false
     }
   ]
 }

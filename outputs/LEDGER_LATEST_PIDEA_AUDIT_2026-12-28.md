@@ -344,3 +344,8 @@
 ## NEW-R6-E04 handoff canonicalization
 - NEW-R6-E04 is an existing-card evidence refinement and remains `STOP_OR_MERGE/zero-add`. Naive handoff is wrong=100%, explicit canonical mapping reaches success=1, while duplicate-alias conflict holdout leaves canonical success=.80.
 - The map is provided rather than inferred. No new IQ/EC score or independent card is created.
+
+
+## BATCH005 head-specific attention entropy
+- BATCH005 is recorded separately as `PROVISIONAL_CPU_ONLY` with IQ=70 and EC=24. Role-conditioned targets reduce no-target MSE from .003270 to .000167, but head roles are oracle/symbolic and there is no learned-transformer or natural-language holdout.
+- The main score table and status counts are unchanged. Required next checks are learned head-role probes, role permutation controls and unseen composition holdout. No Major or Best Paper upgrade is allowed.
