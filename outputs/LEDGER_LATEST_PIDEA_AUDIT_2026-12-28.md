@@ -1,8 +1,8 @@
 # 评测Idea latest central-ledger audit / 最新中央 ledger 审计
 
-- Snapshot SHA256: `913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e`
+- Snapshot SHA256: `7b341431d39ce0af2a73d28d71495d932d5fa0d5298033c3613121c2e2fee59f`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:40:54.149308+00:00`
+- Generated UTC: `2026-12-27T18:42:23.290890+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -181,5 +181,5 @@
 - Visible-hidden test overfitting is `STOP_OR_MERGE/zero-add`. Visible-only patch hidden correctness is .4994, while mutation-augmented tests select hidden correctness 1.0 with visible pass 1.0. Merge this as a BP-00 surface-validity and APP7B03 semantic-diff regression protocol.
 
 
-## Round42 layout and reading-order audit
+## SWE-Gate offline evidence audit
 - Layout/reading-order control is `STOP_OR_MERGE/zero-add`. Two-column positional accuracy is .3293 versus 1.0 for layout-aware control, while single-column null is 1.0 for both. MDocAgent, MMESGBench and PDF-WuKong directly cover the mechanism. Merge into BP-00 and section-scoped evidence regression protocols.
