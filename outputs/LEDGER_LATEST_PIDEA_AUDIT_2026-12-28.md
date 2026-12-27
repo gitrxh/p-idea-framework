@@ -444,3 +444,9 @@
 ## VS5-10 per-task reward normalization
 - VS5-10 is an existing-card refinement. Argmax reversal is 0% across raw/global/per-task normalization; only fixed normalized-gain threshold budget gating changes allocation.
            - The claim is narrowed to threshold-based gating. No IQ or Evidence Completion upgrade is made.
+
+
+## Round97 ordinal, typed serialization and visual retrieval
+- Ordinal distance-sensitive metrics are `STOP_OR_MERGE/zero-add`: metric choice changes ranking under skew, while balanced/middle holdouts favor distance-aware scoring.
+- Typed tool-result serialization is `STOP_OR_MERGE/zero-add`: blind JSON dump shifted success=.2483 and unexpected failure=.5231, while typed adapter=1.
+- Region-level versus page-level visual retrieval remains `pending strict dedup` and is not scored.

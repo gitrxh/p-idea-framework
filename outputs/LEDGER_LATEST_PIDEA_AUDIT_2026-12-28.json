@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 172,
+    "zero_add_note_count": 174,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -77,7 +77,7 @@
       "OBSERVE": 4
     },
     "status_count_policy": "status_counts is novelty-ranking status. systems_watch_status_counts includes APP-EVAL-CACHE as a narrow systems watch.",
-    "protocol_pending_note_count": 2,
+    "protocol_pending_note_count": 3,
     "provisional_cpu_only_count": 1
   },
   "rows": [
@@ -1736,6 +1736,18 @@
       "id": "VS5-10-PER-TASK-REWARD-NORMALIZATION",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Existing reward-normalization card refinement. Across 50×1000 synthetic scale shifts, raw/global/per-task argmax is unchanged=0% reversal. Differences appear only under fixed normalized-gain threshold budget gating: deep allocation raw/global/per-task=10.69/25.00%, 92.68/52.20% and 95.78/95.78%, with utility following allocation. Broad preference-reversal claim is unsupported; keep the narrow threshold-gating protocol with no IQ upgrade."
+    },
+    {
+      "round": "Round97",
+      "id": "ORDINAL-DISTANCE-SENSITIVE-METRICS",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing ordinal/cost-sensitive evaluation protocol. On skew development, exact-match ranks exact-specialist=.8095 while MAE ranks distance-aware=.2010; balanced and middle holdouts favor distance-aware scoring. Direct ordinal regression and cost-sensitive evaluation cover the mechanism. Keep as metric-selection regression protocol."
+    },
+    {
+      "round": "Round97",
+      "id": "TYPED-TOOL-RESULT-SERIALIZATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Blind JSON dump on typed blocks has holdout shifted success=.2483, overall=.4769 and unexpected failure=.5231, while typed adapter=1. Anthropic skills #1390, MCP SDK #987 and LangChain MCP #283 directly cover typed result serialization. Keep as tool-serialization regression control."
     }
   ],
   "latest_update": {
@@ -2485,6 +2497,14 @@
       "decision": "STOP_OR_MERGE/zero-add",
       "narrowed_claim": "threshold-based budget gating",
       "scores_changed": false
+    },
+    "round97": {
+      "new_independent_cards": 0,
+      "ordinal_distance_metrics": "STOP_OR_MERGE/zero-add",
+      "typed_tool_result_serialization": "STOP_OR_MERGE/zero-add",
+      "region_page_visual_retrieval": "pending strict dedup, not scored",
+      "scores_changed": false,
+      "active_pending_strict_dedup": 3
     }
   },
   "protocol_pending_notes": [
@@ -2549,6 +2569,13 @@
       "decision": "STOP_OR_MERGE/zero-add",
       "reason": "Audio channel-role replay shows audio-following/blind-majority unsafe_delete=1 under untrusted deletion instructions, while user-text-priority accuracy=1 and unsafe=0. Await strict prompt-injection/instruction-hierarchy neighbor audit. Preserve missing and do not score.",
       "resolved_round": "Round94"
+    },
+    {
+      "round": "Round97",
+      "id": "REGION-PAGE-VISUAL-RETRIEVAL",
+      "status": "pending_strict_dedup",
+      "decision": "not_scored",
+      "reason": "Page/region retrieval is perfect on development, but dilution, wrong-region, unseen-size and shuffled-page controls give page=0 while region=1 except wrong-region where both are 0. Await strict literature dedup before scoring."
     }
   ],
   "provisional_cpu_only": [
