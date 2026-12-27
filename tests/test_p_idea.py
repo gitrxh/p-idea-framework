@@ -243,6 +243,10 @@ class PIdeaTests(unittest.TestCase):
         pairs = p_idea.compare_cards([left, right])
         self.assertEqual(len(pairs), 1)
         self.assertEqual(pairs[0]["winner"], "tie_within_3_points")
+        self.assertIn("idea_quality_delta_left_minus_right", pairs[0])
+        self.assertIn("evidence_completion_delta_left_minus_right", pairs[0])
+        self.assertIn("primary_winner", pairs[0])
+        self.assertIn("dual_axis_relation", pairs[0])
 
     def test_cli_template_and_score(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -624,15 +624,48 @@ def write_json(path: str | Path, value: Any) -> None:
 
 def compare_cards(results: list[dict[str, Any]]) -> list[dict[str, Any]]:
     pairs: list[dict[str, Any]] = []
+    def axis_winner(delta: float, threshold: float = 3.0) -> str:
+        return "tie_within_3_points" if abs(delta) < threshold else ("left" if delta > 0 else "right")
     for left, right in itertools.combinations(results, 2):
         delta = float(left["conservative_score"]) - float(right["conservative_score"])
+        quality_delta = float(left["idea_quality_score"]) - float(right["idea_quality_score"])
+        evidence_delta = float(left["evidence_completion_score"]) - float(right["evidence_completion_score"])
+        quality_winner = axis_winner(quality_delta)
+        evidence_winner = axis_winner(evidence_delta)
+        if quality_winner == evidence_winner and quality_winner in {"left", "right"}:
+            dual_axis_relation = f"{quality_winner}_dominates"
+            primary_winner = quality_winner
+        elif quality_winner == "tie_within_3_points" and evidence_winner != "tie_within_3_points":
+            dual_axis_relation = "evidence_axis_only"
+            primary_winner = evidence_winner
+        elif evidence_winner == "tie_within_3_points" and quality_winner != "tie_within_3_points":
+            dual_axis_relation = "quality_axis_only"
+            primary_winner = quality_winner
+        elif quality_winner == evidence_winner == "tie_within_3_points":
+            dual_axis_relation = "tie_or_close"
+            primary_winner = "tie_within_3_points"
+        else:
+            dual_axis_relation = "tradeoff"
+            primary_winner = "tradeoff_or_tie"
+        legacy_winner = axis_winner(delta)
         pairs.append({
             "left": left.get("id"), "right": right.get("id"),
             "left_status": left.get("status"), "right_status": right.get("status"),
             "conservative_score_delta_left_minus_right": round(delta, 2),
             "raw_score_delta_left_minus_right": round(float(left["raw_score"]) - float(right["raw_score"]), 2),
             "innovation_delta_left_minus_right": left["p_accept_innovation"]["score_0_10"] - right["p_accept_innovation"]["score_0_10"],
-            "winner": "tie_within_3_points" if abs(delta) < 3 else (left.get("id") if delta > 0 else right.get("id")),
+            "idea_quality_delta_left_minus_right": round(quality_delta, 2),
+            "evidence_completion_delta_left_minus_right": round(evidence_delta, 2),
+            "idea_quality_winner": left.get("id") if quality_winner == "left" else right.get("id") if quality_winner == "right" else quality_winner,
+            "evidence_completion_winner": left.get("id") if evidence_winner == "left" else right.get("id") if evidence_winner == "right" else evidence_winner,
+            "dual_axis_relation": dual_axis_relation,
+            "primary_winner": left.get("id") if primary_winner == "left" else right.get("id") if primary_winner == "right" else primary_winner,
+            # Keep the legacy winner field for old consumers. The explicit
+            # disagreement flag prevents it from being mistaken for the
+            # dual-axis decision.
+            "winner": "tie_within_3_points" if legacy_winner == "tie_within_3_points" else (left.get("id") if legacy_winner == "left" else right.get("id")),
+            "legacy_winner": left.get("id") if legacy_winner == "left" else right.get("id") if legacy_winner == "right" else legacy_winner,
+            "legacy_primary_disagreement": legacy_winner in {"left", "right"} and primary_winner in {"left", "right"} and legacy_winner != primary_winner,
             "status_note": "Pairwise comparison is diagnostic and does not replace evidence gates.",
         })
     return pairs
