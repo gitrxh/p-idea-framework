@@ -34,6 +34,44 @@ The refreshed central ledger adapter contains exactly 1,000 rows and 1,000 uniqu
 - Score quality labels {'novelty_only_unvalidated': 263, 'mixed_or_evidence_rated': 858}
 - Statuses {'STOP_OR_MERGE': 1121}
 
+
+## Per-batch machine-score distributions
+
+| Batch | Rows | Unique IDs | Score min / median / max / mean | Evidence levels | Statuses |
+|---|---:|---:|---|---|---|
+| `outputs/ag3_batch_pidea_cards.json` | 10 | 10 | 17.5 / 17.5 / 20.0 / 18.25 | {'missing': 10} | {'STOP_OR_MERGE': 10} |
+| `outputs/ag3x_batch_pidea_cards.json` | 10 | 10 | 17.5 / 17.5 / 20.0 / 18.25 | {'missing': 10} | {'STOP_OR_MERGE': 10} |
+| `outputs/agent_longhorizon_pidea_cards_batch3.json` | 12 | 12 | 47.0 / 47.0 / 47.0 / 47.0 | {'missing': 12} | {'STOP_OR_MERGE': 12} |
+| `outputs/ap6_pidea_cards.json` | 9 | 9 | 17.5 / 17.5 / 20.0 / 18.3333 | {'missing': 9} | {'STOP_OR_MERGE': 9} |
+| `outputs/ap7_pidea_cards.json` | 9 | 9 | 17.5 / 17.5 / 20.0 / 18.3333 | {'missing': 9} | {'STOP_OR_MERGE': 9} |
+| `outputs/ap8_batch_pidea_cards.json` | 9 | 9 | 17.5 / 17.5 / 20.0 / 18.0556 | {'missing': 9} | {'STOP_OR_MERGE': 9} |
+| `outputs/b9_ag_pidea_cards.json` | 30 | 30 | 12.5 / 12.5 / 12.5 / 12.5 | {'missing': 30} | {'STOP_OR_MERGE': 30} |
+| `outputs/b9_mt_pidea_cards.json` | 30 | 30 | 17.5 / 17.5 / 20.0 / 18.0 | {'missing': 30} | {'STOP_OR_MERGE': 30} |
+| `outputs/b9_rs_batch_pidea_cards.json` | 30 | 30 | 17.5 / 17.5 / 17.5 / 17.5 | {'missing': 30} | {'STOP_OR_MERGE': 30} |
+| `outputs/mem3_batch_pidea_cards.json` | 12 | 12 | 20.0 / 20.0 / 20.0 / 20.0 | {'missing': 12} | {'STOP_OR_MERGE': 12} |
+| `outputs/mem4_batch_pidea_cards.json` | 12 | 12 | 20.0 / 20.0 / 20.0 / 20.0 | {'missing': 12} | {'STOP_OR_MERGE': 12} |
+| `outputs/mem5_batch_pidea_cards.json` | 12 | 12 | 17.5 / 17.5 / 20.0 / 18.3333 | {'missing': 12} | {'STOP_OR_MERGE': 12} |
+| `outputs/memory_tool_pidea_cards.json` | 14 | 14 | 47.0 / 47.0 / 47.0 / 47.0 | {'missing': 14} | {'STOP_OR_MERGE': 14} |
+| `outputs/memory_tool_pidea_cards_batch2.json` | 13 | 13 | 47.0 / 47.0 / 47.0 / 47.0 | {'unclassified': 13} | {'STOP_OR_MERGE': 13} |
+| `outputs/memory_tool_pidea_cards_batch2_v2.json` | 13 | 13 | 47.0 / 47.0 / 47.0 / 47.0 | {'missing': 13} | {'STOP_OR_MERGE': 13} |
+| `outputs/next6_batch_pidea_cards.json` | 10 | 10 | 17.5 / 17.5 / 20.0 / 18.25 | {'missing': 10} | {'STOP_OR_MERGE': 10} |
+| `outputs/r7_batch_pidea_cards.json` | 10 | 10 | 17.5 / 17.5 / 20.0 / 18.0 | {'missing': 10} | {'STOP_OR_MERGE': 10} |
+| `outputs/r8_batch_pidea_cards.json` | 8 | 8 | 17.5 / 17.5 / 20.0 / 18.125 | {'missing': 8} | {'STOP_OR_MERGE': 8} |
+| `outputs/tcc_batch_01_pidea_cards.json` | 14 | 14 | 20.0 / 20.0 / 22.5 / 20.8929 | {'missing': 14} | {'STOP_OR_MERGE': 14} |
+| `outputs/verifier_search_batch_02.cards.json` | 12 | 12 | 17.5 / 20.0 / 22.5 / 20.0 | {'missing': 12} | {'STOP_OR_MERGE': 12} |
+| `outputs/verifier_search_batch_20261226.cards.json` | 12 | 12 | 21.5 / 21.5 / 21.5 / 21.5 | {'missing': 12} | {'STOP_OR_MERGE': 12} |
+| `outputs/vs3_batch_pidea_cards.json` | 12 | 12 | 17.5 / 17.5 / 20.0 / 18.3333 | {'missing': 12} | {'STOP_OR_MERGE': 12} |
+| `outputs/vs4_batch_pidea_cards.json` | 12 | 12 | 17.5 / 17.5 / 20.0 / 18.5417 | {'missing': 12} | {'STOP_OR_MERGE': 12} |
+| `outputs/vs5_batch_pidea_cards.json` | 12 | 12 | 17.5 / 17.5 / 20.0 / 17.7083 | {'missing': 12} | {'STOP_OR_MERGE': 12} |
+| `outputs/iteration_r6_selected_cards.json` | 3 | 3 | 28.0 / 28.0 / 28.0 / 28.0 | {'missing': 3} | {'STOP_OR_MERGE': 3} |
+| `outputs/overnight_batch_2026-12-27_01_cards.json` | 19 | 19 | 27.0 / 27.0 / 27.0 / 27.0 | {'missing': 19} | {'STOP_OR_MERGE': 19} |
+| `outputs/overnight_batch_2026-12-27_02_cards.json` | 18 | 18 | 27.0 / 28.0 / 28.0 / 27.8333 | {'missing': 18} | {'STOP_OR_MERGE': 18} |
+| `outputs/overnight_batch_2026-12-27_03_cards.json` | 20 | 20 | 27.0 / 28.0 / 28.0 / 27.85 | {'missing': 20} | {'STOP_OR_MERGE': 20} |
+| `outputs/overnight_batch_2026-12-27_04_cards.json` | 14 | 14 | 27.0 / 28.0 / 28.0 / 27.9286 | {'missing': 14} | {'STOP_OR_MERGE': 14} |
+| `outputs/overnight_batch_2026-12-27_05_cards.json` | 12 | 12 | 27.0 / 28.0 / 28.0 / 27.8333 | {'missing': 12} | {'STOP_OR_MERGE': 12} |
+| `outputs/overnight_batch_2026-12-27_06_cards.json` | 13 | 13 | 27.0 / 28.0 / 28.0 / 27.8462 | {'missing': 13} | {'STOP_OR_MERGE': 13} |
+| `outputs/overnight_batch_2026-12-27_B8_cards.json` | 86 | 86 | 27.0 / 28.0 / 28.0 / 27.8605 | {'missing': 86} | {'STOP_OR_MERGE': 86} |
+| `outputs/current_ledger.cards.json` | 1000 | 1000 | 0.0 / 0.0 / 51.0 / 10.1035 | {'unclassified': 203, 'missing': 755, 'mock_only': 42} | {'STOP_OR_MERGE': 1000} |
 ## Field consistency
 
 The consistency pass found 27 invalid authoritative unique cards and 66 invalid card occurrences. These are retained for audit and are not silently repaired.
