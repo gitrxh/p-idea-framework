@@ -270,3 +270,10 @@
 - HTTP redirect is now `STOP_OR_MERGE/zero-add`: naive get-all=.4986, preserve-post-all=.5014 and status-aware=1.0.
 - Cross-lingual visual semantics is `STOP_OR_MERGE/zero-add`: English-only development=1.0, Spanish/Japanese/Swahili holdout≈.408 and multilingual mapping=1.0.
 - Consensus labels versus annotator distributions remain `pending strict dedup` and are not scored.
+
+
+## Round83–84 consensus, visual state and HTTP controls
+- Consensus label distributions are `STOP_OR_MERGE/zero-add`: consensus-chaser accuracy is 1.0, but holdout KL/logloss is 1.1805/1.7934 versus 0/.6129 for distribution-aware scoring.
+- Visual-only state observability is `STOP_OR_MERGE/zero-add`: text-only holdout is about .50 and visual-state conditioning is 1.0.
+- HTTP empty-response handling is `STOP_OR_MERGE/zero-add`: always-JSON parsing succeeds on .2490 while status/content-aware handling reaches 1.0.
+- These remain regression protocols with no new card or dual-axis score change.
