@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 147,
+    "zero_add_note_count": 149,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1586,6 +1586,18 @@
       "id": "NEW-R7-04-SERIALIZED-TOKEN-DEBT",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Protocol refinement of existing token-budget/context-packing cards. At a 20-token budget, naive body-only accounting retains critical value 0%, underestimates debt 46.7% on development and 82.2% on holdout; serialized-debt accounting with note compaction retains 100% on both. Fixed metadata, sufficient budget and critical-first controls are strong counterexamples. Keep CPU sanity only and do not upgrade IQ."
+    },
+    {
+      "round": "BATCH014",
+      "id": "BATCH014-DROPOUT-RECOMPUTATION-MASK-MISMATCH",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Scalar CPU replay shows no regularization gain: clean MSE exact=.01336, independent=.01334 and none=.01336; noisy labels exact=.05309 versus independent=.05482. Independent recomputation slightly worsens the noisy case. PyTorch checkpoint/RNG documentation directly covers silent gradient mismatch. Provisional IQ=58 and EC=16 are protocol-only and excluded from the main table."
+    },
+    {
+      "round": "NEW-R7-05",
+      "id": "NEW-R7-05-BRANCH-RNG-INDEPENDENCE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing-card evidence refinement. Shared stream rare recall is 5.60%/5.51% with lockstep=100%; independent streams are 33.33%/33.02% with lockstep≈6%; deterministic generators tie. This is directly covered by VS5-05 shared-randomness lockstep. CPU sanity does not support an IQ upgrade."
     }
   ],
   "latest_update": {
@@ -2232,6 +2244,14 @@
         "long-context holdout",
         "behavioral role probe"
       ]
+    },
+    "batch014_new_r7_05": {
+      "new_independent_cards": 0,
+      "batch014": "STOP_OR_MERGE/zero-add",
+      "batch014_provisional_idea_quality": 58,
+      "batch014_provisional_evidence_completion": 16,
+      "new_r7_05": "existing-card evidence refinement / STOP_OR_MERGE",
+      "scores_changed": false
     }
   },
   "protocol_pending_notes": [

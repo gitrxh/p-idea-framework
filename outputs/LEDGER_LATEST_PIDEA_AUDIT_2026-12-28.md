@@ -364,3 +364,8 @@
 ### BATCH005 follow-up symbolic decoder
 - Provisional scores update to IQ=74 and EC=34. A tiny two-head symbolic decoder learns role probes and retains gains on an unseen 50%-mix, while role permutation reverses them.
 - This is still static symbolic attention evidence, not transformer or natural-language evidence. The main score table remains unchanged, with input-conditioned attention, long-context holdout and behavioral role probes required next.
+
+
+## BATCH014 dropout masks and NEW-R7-05 RNG
+- BATCH014 dropout recomputation mask mismatch is `STOP_OR_MERGE/zero-add`: clean MSE is .01336/.01334/.01336 and noisy-label MSE .05309/.05482, with no positive regularization effect. Provisional IQ=58 and EC=16 stay outside the main table.
+- NEW-R7-05 Branch-RNG Independence is an existing shared-randomness evidence refinement. Shared streams give rare recall about 5.6% versus 33.3% for independent streams, but no independent card is admitted.
