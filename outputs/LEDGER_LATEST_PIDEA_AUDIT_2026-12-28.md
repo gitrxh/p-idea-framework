@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:28:00.744740+00:00`
+- Generated UTC: `2026-12-27T18:29:42.063772+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -160,3 +160,8 @@
 ## Round37 revocation-race and consistency audit
 - Authorization revocation race is `STOP_OR_MERGE/zero-add`. The CPU control shows 406.8 stale check-use unauthorized effects, while commit-time/epoch guards reach zero. Public authorization-closure work directly covers the mechanism family.
 - Global consistency audit passed with 44 links, 40 targets and 23 reports. Every report has a decision and URL, and the prior all-pass assertions remain unchanged.
+
+
+## Round38 metric negative-space and tool replay audit
+- Metric negative-space candidates are `STOP_OR_MERGE/zero-add` after direct coverage by Learning Sequential Mobility Choice, Calibration Is Not Control, Knowing When to Stop, Silent Instrument Errors and OpenDiscoveryTrace.
+- Tool-result replay is `STOP_OR_MERGE/zero-add`. CPU stale errors are about 587.02 per seed, while TRAP ReplayBench and When Successful Strategies Fail cover the mechanism and environmental setting.
