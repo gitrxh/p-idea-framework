@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "2bae3f09bafe71388a0f0bd2aaa3f3847dd1a62b09cab237d291628350882bd7",
     "source_last_write_utc": "2026-12-27T17:36:32.056607+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:40:45.470998+00:00",
-    "scope": "30 independent cards plus Round26 queue/rare negative controls, protocol merge and zero-add notes",
+    "snapshot_generated_utc": "2026-12-27T17:45:58.841191+00:00",
+    "scope": "Round26 strict literature dedup of QUEUE-CENSOR and RARE-SPLIT",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -20,8 +20,8 @@
   },
   "summary": {
     "status_counts": {
-      "STOP_OR_MERGE": 25,
-      "OBSERVE": 5
+      "STOP_OR_MERGE": 27,
+      "OBSERVE": 3
     },
     "score_ranges": {
       "idea_quality_score": {
@@ -59,14 +59,14 @@
     "provisional_keep_ids": [
       "PARAM-PRESENCE-NEW",
       "EPG-NEW",
-      "QUEUE-CENSOR-NEW",
-      "IF02-NARROW",
-      "RARE-SPLIT-NEW"
+      "IF02-NARROW"
     ],
     "strict_merge_override_ids": [
-      "CHRONO-KEY"
+      "CHRONO-KEY",
+      "QUEUE-CENSOR-NEW",
+      "RARE-SPLIT-NEW"
     ],
-    "strict_merge_override_count": 1,
+    "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
     "zero_add_note_count": 5
   },
@@ -154,16 +154,20 @@
       "title": "Informative verifier-queue censoring",
       "idea_quality_score": 58.0,
       "evidence_completion_score": 20.0,
-      "status": "OBSERVE",
+      "status": "STOP_OR_MERGE",
       "blocking_gates": [
+        "artifact_controls",
         "cross_task_external_validity",
-        "strong_baseline",
-        "artifact_controls"
+        "duplicate_check",
+        "nearest_prior_map",
+        "strong_baseline"
       ],
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
-      "next_minimal_validation": "Keep low evidence. Require a correctly specified delay model, positivity diagnostics and real/open-weight replay before revisiting.",
-      "evidence_update": "Round26 40-seed replay: queue mean bias about +.0076/.0061/.0066 with confidence intervals crossing zero. This is a negative calibration control; no evidence upgrade."
+      "next_minimal_validation": "Do not rank independently. If retained, compare timeout/renewal-bias estimators under explicit positivity and delay-model controls.",
+      "evidence_update": "Round26 40-seed replay: queue mean bias about +.0076/.0061/.0066 with confidence intervals crossing zero. This is a negative calibration control; no evidence upgrade.",
+      "merge_reason": "Directly covered by Time Limits in RL, Process-Verified RL timeout, Delay Complexity Dimension and Renewal Bias in Parallel Simulations. Keep only a timeout/renewal-bias audit protocol; no independent mechanism.",
+      "strict_merge_override": true
     },
     {
       "id": "IF02-NARROW",
@@ -184,14 +188,18 @@
       "title": "Rare-event milestone splitting",
       "idea_quality_score": 56.5,
       "evidence_completion_score": 25.0,
-      "status": "OBSERVE",
+      "status": "STOP_OR_MERGE",
       "blocking_gates": [
-        "cross_task_external_validity"
+        "cross_task_external_validity",
+        "duplicate_check",
+        "nearest_prior_map"
       ],
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
-      "next_minimal_validation": "Keep only as a negative-control protocol. Stop general claims unless multi-mode coverage improves under equal budget.",
-      "evidence_update": "Round26 40-seed replay: rare IID A=.805, B=.809, total=1.615; split-A A=.119, B=.760, total=.879. Single-target split reduced overall coverage."
+      "next_minimal_validation": "Do not rank independently. Use only as a negative control for total-coverage loss under fixed budget.",
+      "evidence_update": "Round26 40-seed replay: rare IID A=.805, B=.809, total=1.615; split-A A=.119, B=.760, total=.879. Single-target split reduced overall coverage.",
+      "merge_reason": "Go-Explore and Prioritized Experience Replay cover targeted rare-event exploration. Keep only the two-mode negative-control protocol; no independent mechanism.",
+      "strict_merge_override": true
     },
     {
       "id": "FRTR-NEW",
