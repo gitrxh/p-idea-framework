@@ -44,7 +44,7 @@ The legacy composite mixed idea quality and evidence completion. A promising ide
 - Both axes high but blocked: 0 cards in the unified collection
 - Novelty-only unvalidated: 313 cards
 
-The current 1,221-card source collection contains many generated cards with novelty or partial idea fields but little evidence completion. The zeros therefore describe missing or uncompleted evidence dimensions, not a claim that every idea has zero scientific value.
+The current 1,271-card source collection contains many generated cards with novelty or partial idea fields but little evidence completion. The zeros therefore describe missing or uncompleted evidence dimensions, not a claim that every idea has zero scientific value.
 
 ## Current 14-card queue
 
@@ -72,3 +72,4 @@ Examples
 - Reusable script `experiments/reevaluate_dual_axis.py`
 
 All scores remain offline diagnostics. No acceptance probability is calculated.
+
