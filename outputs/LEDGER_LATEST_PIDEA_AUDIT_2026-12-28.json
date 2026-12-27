@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "7b341431d39ce0af2a73d28d71495d932d5fa0d5298033c3613121c2e2fee59f",
     "source_last_write_utc": "2026-12-27T18:42:06.169994+00:00",
-    "snapshot_generated_utc": "2026-12-27T18:42:23.290890+00:00",
-    "scope": "SWE-Gate offline evidence audit strict dedup",
+    "snapshot_generated_utc": "2026-12-27T18:44:52.250803+00:00",
+    "scope": "Round44 cross-page revision and proxy substitution strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 34,
+    "zero_add_note_count": 36,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -904,6 +904,18 @@
       "id": "SWE-GATE-OFFLINE",
       "decision": "ZERO_ADD_EVIDENCE_AUDIT",
       "reason": "Real public 303 instances across four model profiles show with_constraints versus no_constraints deltas of functional -5.12pp, constraint +5.61pp and both +5.20pp, with model-direction heterogeneity. SWE-Gate directly occupies the mechanism and benchmark family. Retain as evidence audit only, with no independent card or score upgrade."
+    },
+    {
+      "round": "Round44",
+      "id": "CROSS-PAGE-REVISION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Cross-page first-occurrence accuracy is .5011 versus 1.0 for revision-aware control. MMEnterprise-Bench, MMLongBench-Doc-V2, Beyond Recall and VELD-QA directly cover revision-aware document reasoning. Merge into BP-00 and section-scoped evidence audits."
+    },
+    {
+      "round": "Round44",
+      "id": "SCIENTIFIC-PROXY-SUBSTITUTION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Proxy-only visible validity is 1.0 while hidden validity is 0, and integrity-aware control is 1.0. gwBenchmarks and AutoResearch Arena directly cover proxy integrity and hidden-oracle evaluation. Merge into hidden-oracle audit."
     }
   ],
   "latest_update": {
@@ -1040,6 +1052,13 @@
       "instances": 303,
       "model_profiles": 4,
       "score_changes": 0
+    },
+    "round44": {
+      "new_independent_cards": 0,
+      "cross_page_revision": "STOP_OR_MERGE/zero-add",
+      "scientific_proxy_substitution": "STOP_OR_MERGE/zero-add",
+      "score_changes": 0,
+      "award_upgrade": false
     }
   }
 }
