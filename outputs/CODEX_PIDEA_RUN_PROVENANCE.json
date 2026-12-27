@@ -1,0 +1,33 @@
+{
+  "protocol": "P-Idea v0.3 Codex abstract-only blind consistency",
+  "provider": "local Codex CLI Lingjing provider",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "low",
+  "blind_input_fields": [
+    "title",
+    "abstract",
+    "keywords"
+  ],
+  "held_out_fields": [
+    "reviewer_average",
+    "review_text",
+    "decision_label"
+  ],
+  "batch_size": 20,
+  "workers": 64,
+  "max_abstract_chars": 700,
+  "max_output_tokens": 3000,
+  "score_file": "F:\\pidea_iclr_outputs\\iclr_full_codex_scores.jsonl",
+  "dataset_file": "F:\\pidea_iclr_outputs\\pidea_iclr_reviewer_dataset.jsonl",
+  "dataset_summary": "outputs/PIDEA_ICLR_REVIEWER_DATASET_SUMMARY.json",
+  "generated_utc": "2026-12-27T10:46:43.282306+00:00",
+  "score_rows": 65510,
+  "valid_joined_rows": 62572,
+  "parser_status_counts": {
+    "ok": 65410,
+    "split_after_error": 96,
+    "blocked_or_error": 4
+  },
+  "p_accept_emitted": false,
+  "blocked_policy": "preserve missing for 4 blocked cryptanalysis/security abstracts"
+}

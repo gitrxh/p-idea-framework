@@ -46,8 +46,8 @@ def auc(rows: list[dict[str, Any]]) -> float | None:
 
 def summarize(rows: list[dict[str, Any]], year: int) -> dict[str, Any]:
     sub = [r for r in rows if r["year"] == year]
-    pairs_n0 = [(r["score"]["n0_innovation"], r["target"]["reviewer_average"]) for r in sub if r["target"].get("reviewer_average") is not None]
-    pairs_q = [(r["score"]["idea_quality_score"], r["target"]["reviewer_average"]) for r in sub if r["target"].get("reviewer_average") is not None]
+    pairs_n0 = [(r["score"]["n0_innovation"], r["target"]["review_average"]) for r in sub if r["target"].get("review_average") is not None]
+    pairs_q = [(r["score"]["idea_quality_score"], r["target"]["review_average"]) for r in sub if r["target"].get("review_average") is not None]
     eligible = [r for r in sub if r["target"].get("decision_label") in {"Accept", "Reject"}]
     return {"n_scored": len(sub), "n_reviewer_average": len(pairs_q), "n_primary_decision_subset": len(eligible), "n0_vs_reviewer_average": corr(pairs_n0), "idea_quality_vs_reviewer_average": corr(pairs_q), "n0_bootstrap": bootstrap(pairs_n0, 1000, 20261228 + year), "idea_quality_bootstrap": bootstrap(pairs_q, 1000, 20261228 + year), "decision_counts": {k: sum(r["target"].get("decision_label") == k for r in sub) for k in ("Accept", "Reject")}, "descriptive_decision_auc": auc(sub)}
 
@@ -58,7 +58,7 @@ def main() -> int:
     rows=[]; parser_counts={}
     for id_value, score in scores.items():
         parser_counts[score.get("parser_status", "missing")] = parser_counts.get(score.get("parser_status", "missing"), 0) + 1
-        if score.get("parser_status") != "ok" or id_value not in inputs or id_value not in targets: continue
+        if score.get("parser_status") not in {"ok", "split_after_error"} or score.get("n0_innovation") is None or id_value not in inputs or id_value not in targets: continue
         rows.append({"id": id_value, "year": int(inputs[id_value]["year"]), "score": score, "target": targets[id_value]})
     result={"protocol":"P-Idea v0.3 Codex abstract-only blind consistency","model":"gpt-6.3-astra","blind_input_fields":["title","abstract","keywords"],"held_out_fields":["reviewer_average","review_text","decision_label"],"score_role":"diagnostic_until_originality_calibration","p_accept_emitted":False,"score_rows":len(scores),"valid_joined_rows":len(rows),"parser_status_counts":parser_counts,"by_year":{str(y):summarize(rows,y) for y in (2026,2027)},"construct_warning":"reviewer_average is an overall rating proxy, not a direct human innovation label","evidence_completion":"missing for all abstract-only scores"}
     args.output.parent.mkdir(parents=True,exist_ok=True); args.output.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
