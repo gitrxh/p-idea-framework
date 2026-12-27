@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:14:34.885340+00:00",
-    "scope": "Round52 distributed debugging, embedded interlock and resource-constrained experiment design strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:16:19.700602+00:00",
+    "scope": "RPAI-01 Round24 protocol refinement audit",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -719,7 +719,8 @@
     {
       "id": "RPAI-01",
       "decision": "ZERO_ADD",
-      "reason": "Round25 independent tiny-policy deltas were near zero and far below the earlier hand-crafted 33.3pp result. ReCo/TGRL cover rollout concentration and gradient imbalance. Keep only as protocol/negative replication, with no new Idea Quality."
+      "reason": "Round25 independent tiny-policy deltas were near zero and far below the earlier hand-crafted 33.3pp result. ReCo/TGRL cover rollout concentration and gradient imbalance. Keep only as protocol/negative replication, with no new Idea Quality.",
+      "round24_update": "Manual gradient CPU v2 anti-aligned average +33.3pp, same/orthogonal 0pp, label shuffle +1.7pp, norm error <1e-16. ReCo/TGRL/gradient surgery are direct neighbors. Tiny decoder and real RLVR gates remain unpassed. Protocol-only, no new card or IQ upgrade."
     },
     {
       "id": "ROUND25-INTERACTION",
@@ -1285,6 +1286,11 @@
       "embedded_interlock": "STOP_OR_MERGE/zero-add",
       "resource_constrained_experiment_design": "STOP_OR_MERGE/zero-add",
       "score_changes": 0
+    },
+    "rpai_round24": {
+      "new_independent_cards": 0,
+      "score_changes": 0,
+      "decision": "provisional protocol only"
     }
   }
 }
