@@ -375,3 +375,9 @@
 - Multimodal negation/polarity is `STOP_OR_MERGE/zero-add`: polarity-blind negated holdout=0 versus polarity-aware=1.
 - Conditional error-result envelope is `STOP_OR_MERGE/zero-add`: success-only shifted success=.33213, unexpected failure=.4683 and error visibility=0, while conditional envelope=1.
 - Macro versus micro rare-label shift remains `pending strict dedup` as an evaluation-metric protocol issue and is not scored.
+
+
+## Round94 tool state, read-set and audio controls
+- Shared mutable tool-state isolation is `STOP_OR_MERGE/zero-add`: shallow/shared state overall=.30567 versus 1.0 for deep-copy or per-call factories.
+- NEW-R7-01 atomic read-set fence is an existing-card evidence refinement: naive inconsistency is 50.0%/66.6%, while version-vector and atomic controls have zero errors.
+- Audio untrusted-instruction priority remains `pending strict dedup` and is not scored.
