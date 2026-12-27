@@ -1386,6 +1386,24 @@
       "id": "SCIENTIFIC-FIGURE-DIRECTED-FLOW",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Undirected shortcut dev=1.0 but reverse=.4994, branch=.6322 and edge reversal=.5655; directed path=1.0. SciFigBench (arXiv:2610.27087) and the EMNLP 2026 official implementation directly cover directed scientific-figure flow."
+    },
+    {
+      "round": "Round11",
+      "id": "QUEUE-CENSOR-BARRIER-SWEEP",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Random enqueue with W=80 and quality positively correlated with length gives synchronized micro-batch C=1/2/4/8/16/32 mean bias about -0.00089/-0.00076/+0.00008/+0.00017/+0.00035/+0.00040, with long-candidate share about 0.25 and mean completion 4.9/7.1/10.8/17.6/32.2/64.0. Barrier bias and throughput cost depend jointly on W, latency and batch size, so synchronization is not uniformly slower. Merge into QUEUE-CENSOR regression and keep scores unchanged."
+    },
+    {
+      "round": "Round80",
+      "id": "VISUAL-EQUATION-ICON-BINDING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Default formula development accuracy=1.0 but unseen-count accuracy=.0820 and unbound permutation=.4956; label-bound control=1.0. Visual Math Equations EMNLP 2025, arXiv:2509.09013 and STEER arXiv:2609.13267 directly cover the family. Keep as visual-binding regression control."
+    },
+    {
+      "round": "Round80",
+      "id": "SHELL-COMMAND-TRANSPORT",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Nested-quote parser development accuracy=1.0 but holdout sensitive success=.1982 and exact state=.4364; shell-escape, typed-args and base64 controls=1.0. QuoteBench arXiv:2608.13547 and Microsoft CLI transport guidance directly cover the family. Keep as command-transport regression control."
     }
   ],
   "latest_update": {
@@ -1824,6 +1842,36 @@
       "sql_null_semantics": "STOP_OR_MERGE/zero-add",
       "optimizer_resume_integrity": "STOP_OR_MERGE/zero-add",
       "scientific_figure_directed_flow": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false
+    },
+    "round11_queue_barrier_sweep": {
+      "new_independent_cards": 0,
+      "decision": "STOP_OR_MERGE/zero-add",
+      "merge_target": "QUEUE-CENSOR-NEW",
+      "mean_bias_by_batch": {
+        "C1": -0.00089,
+        "C2": -0.00076,
+        "C4": 8e-05,
+        "C8": 0.00017,
+        "C16": 0.00035,
+        "C32": 0.0004
+      },
+      "long_candidate_share": 0.25,
+      "mean_completion_by_batch": {
+        "C1": 4.9,
+        "C2": 7.1,
+        "C4": 10.8,
+        "C8": 17.6,
+        "C16": 32.2,
+        "C32": 64.0
+      },
+      "scores_changed": false,
+      "note": "Barrier bias and throughput cost depend on W, latency and batch size; synchronization is not uniformly slower."
+    },
+    "round80": {
+      "new_independent_cards": 0,
+      "visual_equation_icon_binding": "STOP_OR_MERGE/zero-add",
+      "shell_command_transport": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
     }
   },

@@ -195,7 +195,7 @@
 - Test-order early-exit is `STOP_OR_MERGE/zero-add`. Visible-first hidden correctness is .6657/.6678 regression-free versus 1.0 for hidden-first. Merge into Round42–47 and BP-00 regression audits.
 
 
-## Round79 SQL optimizer and figure semantics audit audit
+## RPAI-01 manual-gradient CPU v2 audit
 - Manual gradient CPU v2 anti-aligned average is +33.3pp, same/orthogonal are 0pp and label shuffle is +1.7pp with norm error below 1e-16. ReCo/TGRL/gradient surgery are direct neighbors. Tiny-decoder and real-RLVR gates remain unpassed, so this stays protocol-only with no new card or Idea Quality upgrade.
 
 
@@ -234,3 +234,15 @@
 - SQL NULL three-valued semantics is `STOP_OR_MERGE/zero-add`: host boolean/coalesce accuracy=.3341 versus SQL3VL/IS DISTINCT FROM=1.0.
 - Optimizer resume integrity is `STOP_OR_MERGE/zero-add`: full resume loss=.000060 versus reset momentum=.013436 and reset schedule=.323607.
 - Scientific figure directed flow is `STOP_OR_MERGE/zero-add`: undirected shortcut fails reverse/branch/edge reversal while directed path remains 1.0.
+
+
+## Round11 queue barrier sweep
+- `QUEUE-CENSOR-BARRIER-SWEEP` remains `STOP_OR_MERGE/zero-add` and is merged into `QUEUE-CENSOR-NEW`.
+- With W=80 and random enqueue, synchronized micro-batch mean bias for C=1/2/4/8/16/32 is approximately -0.00089/-0.00076/+0.00008/+0.00017/+0.00035/+0.00040. Long-candidate share is about 0.25 and mean completion is 4.9/7.1/10.8/17.6/32.2/64.0.
+- Barrier bias and throughput cost depend jointly on W, latency and batch size. This does not support the claim that synchronization is always slower. No Idea Quality, Evidence Completion, status or award field changed.
+
+
+## Round80 visual equation binding and shell transport
+- Visual equation icon binding is `STOP_OR_MERGE/zero-add`: default formula development accuracy is 1.0, but unseen-count accuracy is .0820 and unbound permutation is .4956, while label-bound control is 1.0.
+- Shell command transport is `STOP_OR_MERGE/zero-add`: nested-quote parser development accuracy is 1.0, but holdout sensitive success is .1982 and exact state is .4364. Shell-escape, typed-args and base64 controls reach 1.0.
+- Both remain regression controls with direct literature coverage. No Idea Quality, Evidence Completion, status or award field changed.
