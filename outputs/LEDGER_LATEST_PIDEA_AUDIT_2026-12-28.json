@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:40:37.936771+00:00",
-    "scope": "Round63 migration completion strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:42:24.060456+00:00",
+    "scope": "Round63 discovery false-discovery and Round64 observability strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 79,
+    "zero_add_note_count": 81,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1176,6 +1176,18 @@
       "id": "MIGRATION-COMPLETION",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Migration-only behavior parity is .9801 while migration completion/full are 0; migration-aware completion=.9776, behavior=.8719 and full=.7161. SWE Refactor Bench, RoadmapBench and TimeMachine-bench directly cover migration completion. Merge into migration-completion regression."
+    },
+    {
+      "round": "Round63",
+      "id": "DISCOVERY-FALSE-DISCOVERY",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Null naive false discovery=.643 versus audited=.0513; one-signal naive FDR=.148 versus audited=.0106; unseen-signal audited FDR=.522. Merge into Round40/CogEEGAgent/adaptive-data-analysis selection-aware verification, with unseen-signal limitation retained."
+    },
+    {
+      "round": "Round64",
+      "id": "OBSERVABILITY-FAULT-SIGNAL",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Generic artifact signal=.9595 but runtime signal=.2201 and complete=.4143; fault-specific signal=.837 and complete=.7697. This is an existing observability/fault-signal mechanism. Keep as regression protocol pending strict literature audit of arXiv 2607.05785."
     }
   ],
   "latest_update": {
@@ -1508,6 +1520,12 @@
     "round63": {
       "new_independent_cards": 0,
       "migration_completion": "STOP_OR_MERGE/zero-add",
+      "score_changes": 0
+    },
+    "round63_64": {
+      "new_independent_cards": 0,
+      "discovery_false_discovery": "merged into selection-aware verification",
+      "observability_fault_signal": "STOP_OR_MERGE/zero-add",
       "score_changes": 0
     }
   },
