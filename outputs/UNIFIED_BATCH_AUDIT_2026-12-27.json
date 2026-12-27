@@ -37,7 +37,7 @@
       "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_05_cards.json",
       "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_06_cards.json",
       "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_B8_cards.json",
-      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-26\\c-users-zrx-documents-codex-2026-12-24-new-chat-2-2\\outputs\\p-idea-framework\\outputs\\current_ledger.cards.json"
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\p-idea-repo\\outputs\\current_ledger.cards.json"
     ],
     "score_files": [
       "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\ag3_batch_pidea_scores.json",
@@ -78,44 +78,55 @@
   "counts": {
     "card_files": 33,
     "score_files": 33,
-    "card_occurrences": 1196,
-    "unique_ids": 951,
-    "exact_duplicate_ids": 242,
-    "exact_duplicate_extra_occurrences": 245,
+    "card_occurrences": 1512,
+    "unique_ids": 1121,
+    "exact_duplicate_ids": 388,
+    "exact_duplicate_extra_occurrences": 391,
     "near_duplicate_candidates": 682,
-    "near_duplicate_merge_candidates": 0
+    "near_duplicate_merge_candidates": 680,
+    "near_duplicate_observe_candidates": 2,
+    "central_ledger_reported_near_duplicates": 1018
   },
   "overall": {
     "score_distribution": {
-      "n": 951,
+      "n": 1121,
       "min": 0.0,
-      "median": 17.5,
+      "median": 0.0,
       "max": 51.0,
-      "mean": 13.4038
+      "mean": 11.3711
     },
     "coverage_distribution": {
-      "n": 951,
+      "n": 1121,
       "min": 0.0,
-      "median": 0.25,
+      "median": 0.0,
       "max": 0.65,
-      "mean": 0.1891
+      "mean": 0.1604
     },
     "evidence_levels": {
-      "missing": 697,
-      "mock_only": 15,
+      "missing": 863,
+      "mock_only": 42,
       "single_model": 0,
       "cross_model": 0,
       "real_task": 0,
-      "unclassified": 239
+      "unclassified": 216
+    },
+    "evidence_levels_all_occurrences": {
+      "missing": 1018,
+      "mock_only": 42,
+      "single_model": 0,
+      "cross_model": 0,
+      "real_task": 0,
+      "unclassified": 452
     },
     "score_quality": {
       "novelty_only_unvalidated": 263,
-      "mixed_or_evidence_rated": 688
+      "mixed_or_evidence_rated": 858
     },
     "status_counts": {
-      "STOP_OR_MERGE": 951
+      "STOP_OR_MERGE": 1121
     },
     "invalid_cards": 27,
+    "invalid_card_occurrences": 66,
     "score_records_available": 515
   },
   "per_batch": {
@@ -750,7 +761,7 @@
         "mean": 27.8605
       },
       "evidence_levels": {
-        "unclassified": 86
+        "missing": 86
       },
       "score_quality": {
         "mixed_or_evidence_rated": 86
@@ -760,26 +771,26 @@
       }
     },
     "outputs/current_ledger.cards.json": {
-      "occurrences": 684,
-      "unique_ids_in_file": 684,
+      "occurrences": 1000,
+      "unique_ids_in_file": 1000,
       "score_distribution": {
-        "n": 684,
+        "n": 1000,
         "min": 0.0,
         "median": 0.0,
         "max": 51.0,
-        "mean": 9.9525
+        "mean": 10.1035
       },
       "evidence_levels": {
-        "missing": 529,
-        "unclassified": 140,
-        "mock_only": 15
+        "unclassified": 203,
+        "missing": 755,
+        "mock_only": 42
       },
       "score_quality": {
-        "mixed_or_evidence_rated": 589,
-        "novelty_only_unvalidated": 95
+        "mixed_or_evidence_rated": 845,
+        "novelty_only_unvalidated": 155
       },
       "status_counts": {
-        "STOP_OR_MERGE": 684
+        "STOP_OR_MERGE": 1000
       }
     }
   },
@@ -868,40 +879,40 @@
       "outputs/ap8_batch_pidea_cards.json",
       "outputs/current_ledger.cards.json"
     ],
-    "B9-MT-01": [
-      "outputs/b9_mt_pidea_cards.json",
+    "B9-AG-01": [
+      "outputs/b9_ag_pidea_cards.json",
       "outputs/current_ledger.cards.json"
     ],
-    "B9-MT-02": [
-      "outputs/b9_mt_pidea_cards.json",
+    "B9-AG-02": [
+      "outputs/b9_ag_pidea_cards.json",
       "outputs/current_ledger.cards.json"
     ],
-    "B9-MT-03": [
-      "outputs/b9_mt_pidea_cards.json",
+    "B9-AG-03": [
+      "outputs/b9_ag_pidea_cards.json",
       "outputs/current_ledger.cards.json"
     ],
-    "B9-MT-04": [
-      "outputs/b9_mt_pidea_cards.json",
+    "B9-AG-04": [
+      "outputs/b9_ag_pidea_cards.json",
       "outputs/current_ledger.cards.json"
     ],
-    "B9-MT-05": [
-      "outputs/b9_mt_pidea_cards.json",
+    "B9-AG-05": [
+      "outputs/b9_ag_pidea_cards.json",
       "outputs/current_ledger.cards.json"
     ],
-    "B9-MT-06": [
-      "outputs/b9_mt_pidea_cards.json",
+    "B9-AG-06": [
+      "outputs/b9_ag_pidea_cards.json",
       "outputs/current_ledger.cards.json"
     ],
-    "B9-MT-07": [
-      "outputs/b9_mt_pidea_cards.json",
+    "B9-AG-07": [
+      "outputs/b9_ag_pidea_cards.json",
       "outputs/current_ledger.cards.json"
     ],
-    "B9-MT-08": [
-      "outputs/b9_mt_pidea_cards.json",
+    "B9-AG-08": [
+      "outputs/b9_ag_pidea_cards.json",
       "outputs/current_ledger.cards.json"
     ],
-    "B9-MT-09": [
-      "outputs/b9_mt_pidea_cards.json",
+    "B9-AG-09": [
+      "outputs/b9_ag_pidea_cards.json",
       "outputs/current_ledger.cards.json"
     ]
   },
@@ -1919,6 +1930,7 @@
   ],
   "field_consistency": {
     "invalid_cards": 27,
+    "invalid_card_occurrences": 66,
     "examples": [
       {
         "id": "MEM-15",

@@ -46,6 +46,17 @@ class UnifiedBatchAuditTests(unittest.TestCase):
             self.assertEqual(report["overall"]["score_distribution"]["max"], 12.5)
             self.assertTrue(report["score_is_not_p_accept"])
 
+    def test_near_duplicate_merge_count_uses_conservative_rule(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory)
+            base = {"title": "same", "claim": "same claim", "closest_prior": [], "novelty": {"status": "missing"},
+                    "dimensions": {k: {"status": "missing", "score": None} for k in MODULE.DIMENSIONS}}
+            a = dict(base, id="A-1")
+            b = dict(base, id="A-2")
+            (root / "cards.json").write_text(json.dumps([a, b]), encoding="utf-8")
+            report = MODULE.audit([root], None)
+            self.assertEqual(report["counts"]["near_duplicate_merge_candidates"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

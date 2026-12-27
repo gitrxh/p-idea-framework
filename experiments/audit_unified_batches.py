@@ -172,6 +172,15 @@ def audit(roots: list[Path], ledger: Path | None) -> dict[str, Any]:
     unique_cards = list(authoritative.values())
     near = find_candidates(unique_cards)
     near_sorted = sorted(near, key=lambda row: row.get("token_jaccard", 0), reverse=True)
+    ledger_reported_near_duplicates = None
+    if ledger is not None and ledger.exists():
+        try:
+            ledger_payload = _load(ledger)
+            diagnostics = ledger_payload.get("ledger_diagnostics", {}) if isinstance(ledger_payload, dict) else {}
+            if isinstance(diagnostics, dict) and isinstance(diagnostics.get("duplicate_candidates"), list):
+                ledger_reported_near_duplicates = len(diagnostics["duplicate_candidates"])
+        except (OSError, json.JSONDecodeError):
+            ledger_reported_near_duplicates = None
 
     evidence_counts = Counter(row["evidence_level"] for row in records)
     quality_counts = Counter(row["score_quality"] for row in records)
@@ -192,6 +201,12 @@ def audit(roots: list[Path], ledger: Path | None) -> dict[str, Any]:
         }
 
     invalid = [row for row in records if row["validation_errors"]]
+    occurrence_validation_errors = [
+        {"id": ident, "errors": validate_card(card)}
+        for ident, _path, card in occurrences
+        if validate_card(card)
+    ]
+    occurrence_evidence_counts = Counter(_evidence(card) for _ident, _path, card in occurrences)
     return {
         "protocol": "P-Idea v0.2 unified batch audit",
         "snapshot_policy": "point-in-time freeze; future ledger additions are not included",
@@ -209,15 +224,19 @@ def audit(roots: list[Path], ledger: Path | None) -> dict[str, Any]:
             "exact_duplicate_ids": len(dup_ids),
             "exact_duplicate_extra_occurrences": sum(len(v) - 1 for v in dup_ids.values()),
             "near_duplicate_candidates": len(near_sorted),
-            "near_duplicate_merge_candidates": sum(1 for row in near_sorted if row.get("action") in {"merge", "review_alias_or_merge"}),
+            "near_duplicate_merge_candidates": sum(1 for row in near_sorted if row.get("suggestion") == "merge" or row.get("action") == "merge"),
+            "near_duplicate_observe_candidates": sum(1 for row in near_sorted if row.get("suggestion") == "observe" or row.get("action") == "review_alias_or_merge"),
+            "central_ledger_reported_near_duplicates": ledger_reported_near_duplicates,
         },
         "overall": {
             "score_distribution": _summary(score_values),
             "coverage_distribution": _summary(coverage_values),
             "evidence_levels": {key: evidence_counts.get(key, 0) for key in EVIDENCE_LEVELS},
+            "evidence_levels_all_occurrences": {key: occurrence_evidence_counts.get(key, 0) for key in EVIDENCE_LEVELS},
             "score_quality": dict(quality_counts),
             "status_counts": dict(status_counts),
             "invalid_cards": len(invalid),
+            "invalid_card_occurrences": len(occurrence_validation_errors),
             "score_records_available": len(score_by_id),
         },
         "per_batch": batch_summary,
@@ -225,6 +244,7 @@ def audit(roots: list[Path], ledger: Path | None) -> dict[str, Any]:
         "near_duplicate_examples": near_sorted[:50],
         "field_consistency": {
             "invalid_cards": len(invalid),
+            "invalid_card_occurrences": len(occurrence_validation_errors),
             "examples": [{"id": row["id"], "errors": row["validation_errors"]} for row in invalid[:20]],
             "machine_score_field": "idea_score",
             "legacy_label_warning": "legacy 'P-Idea score' labels must not be compared with machine idea_score unless explicitly mapped",
