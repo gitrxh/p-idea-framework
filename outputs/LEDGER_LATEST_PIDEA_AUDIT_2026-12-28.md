@@ -307,3 +307,8 @@
 - `NEW-R6-E08` is `STOP_OR_MERGE/zero-add` after strict near-neighbor review against calibration, routing and verifier-budget cards.
 - Domain-quantile routing improves over absolute by +0.226/+0.855/+1.704pp under offset shifts and +0.391/+1.134pp on holdout, but these are CPU sanity results below the 3pp promotion gate.
 - No Idea Quality or Evidence Completion score is added, and no model/LLM evidence is claimed.
+
+
+## Round89 tool argument root-type guard
+- Root-type guarding is `STOP_OR_MERGE/zero-add`: blind object-key access has holdout overall=.30285, shifted success=0 and unexpected crash=1.0, while type-guard-and-reject yields controlled outcome=1 with no crash.
+- This remains a tool-input regression control with direct engineering coverage. No Idea Quality, Evidence Completion, status or award field changed.

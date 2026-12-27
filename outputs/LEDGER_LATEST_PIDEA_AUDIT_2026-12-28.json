@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 136,
+    "zero_add_note_count": 137,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1519,6 +1519,12 @@
       "id": "NEW-R6-E08-CROSS-DOMAIN-SCORE-SCALE-ROUTING-INVERSION",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "CPU sanity only. With verifier offset shifts -0.15/-0.30/-0.45, domain-quantile routing improves over absolute by +0.226/+0.855/+1.704pp, with holdout +0.391/+1.134pp at -0.20/-0.35; absolute routing misallocates 80.4%/74.7% of calls to domain B. Existing calibration, model-routing and verifier-budget cards cover the mechanism family, gains are below the 3pp promotion gate and no LLM/model evidence is present. Merge as calibration/routing protocol refinement with no IQ/EC upgrade."
+    },
+    {
+      "round": "Round89",
+      "id": "TOOL-ARGUMENT-ROOT-TYPE-GUARD",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "In 60×1000 CPU replay, development root objects make all policies 1.0. Holdout arrays/null/numbers/strings gives blind object-key access overall=.30285, shifted success=0 and unexpected crash=1.0, while type-guard-and-reject has controlled outcome=1 with no crash or clean false alarm. SWE-agent #1500, OpenAI Agents JS #723 and tool-call-audit directly cover the family. Keep as tool-input regression control."
     }
   ],
   "latest_update": {
@@ -2065,6 +2071,11 @@
         "routing",
         "verifier-budget"
       ]
+    },
+    "round89": {
+      "new_independent_cards": 0,
+      "tool_argument_root_type_guard": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false
     }
   },
   "protocol_pending_notes": [
