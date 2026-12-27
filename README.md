@@ -86,4 +86,5 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 
 See outputs/IDEA_BENCHMARK_MULTIMODEL_CALIBRATION.md for the two-model Codex calibration and docs/public_review_calibration_protocol.md for the public ICLR review-alignment protocol. Human originality/contribution annotation is an optional construct-validity layer.
 
+The runnable public-review evaluator is `experiments/evaluate_public_review_alignment.py`; its latest snapshot result is `outputs/IDEA_BENCHMARK_PUBLIC_REVIEW_ALIGNMENT.json`.
 

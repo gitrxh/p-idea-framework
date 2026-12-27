@@ -54,3 +54,17 @@ Human labels are useful when the project needs a direct originality or
 contribution construct. They are optional for the review-alignment benchmark.
 If collected, experts must be blinded to model scores and reviewer targets, and
 the human results must be reported separately as `human_expert`.
+
+## Reproducible evaluator
+
+Run `experiments/evaluate_public_review_alignment.py` with score, blind-input, and target JSONL files. The evaluator assigns each paper ID to `train`, `calibration`, or `test` with a SHA-256 split. It reports score coverage, review-target coverage, reviewer disagreement, per-year and per-area test metrics, and a machine-readable status. A calibrated status is diagnostic for the fixed public snapshot and does not change abstract-only evidence gates.
+
+```powershell
+python experiments/evaluate_public_review_alignment.py `
+  --scores F:\pidea_iclr_outputs\iclr_full_codex_scores.jsonl `
+  --inputs F:\pidea_iclr_outputs\iclr2026_main_score_inputs.jsonl F:\pidea_iclr_outputs\iclr2027_score_inputs.jsonl `
+  --targets F:\pidea_iclr_outputs\iclr2026_targets.jsonl F:\pidea_iclr_outputs\iclr2027_targets.jsonl `
+  --output outputs\IDEA_BENCHMARK_PUBLIC_REVIEW_ALIGNMENT.json `
+  --markdown outputs\IDEA_BENCHMARK_PUBLIC_REVIEW_ALIGNMENT.md
+```
+

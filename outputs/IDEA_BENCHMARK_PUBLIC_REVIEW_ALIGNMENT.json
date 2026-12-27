@@ -1,0 +1,246 @@
+{
+  "protocol": "Idea-Benchmark public-review alignment v0.5",
+  "product_name": "Idea-Benchmark",
+  "compatibility_name": "P-Idea",
+  "blind_input_fields": [
+    "title",
+    "abstract",
+    "keywords"
+  ],
+  "held_out_fields": [
+    "review_average",
+    "review_n",
+    "review_sd",
+    "review_text",
+    "decision_label"
+  ],
+  "p_accept_emitted": false,
+  "review_target_semantics": "reviewer_overall_rating_proxy",
+  "candidate_rows": 62576,
+  "valid_score_rows": 62572,
+  "score_coverage": 0.999936,
+  "review_target_coverage": 0.962845,
+  "split_counts": {
+    "train": 43788,
+    "calibration": 9369,
+    "test": 9419
+  },
+  "duplicate_input_rows": 0,
+  "duplicate_target_rows": 0,
+  "duplicate_score_rows": 0,
+  "review_alignment_status": "review_alignment_calibrated",
+  "gate_checks": {
+    "blind_input_fields_fixed": true,
+    "missing_preserved": true,
+    "deterministic_test_split": true,
+    "test_rows_minimum": true,
+    "score_coverage_minimum": true,
+    "target_coverage_minimum": true
+  },
+  "by_year_test": {
+    "2026": {
+      "n_test": 3014,
+      "n0": {
+        "n_scored": 3014,
+        "n_reviewer_average": 2969,
+        "correlation": {
+          "n": 2969,
+          "spearman": 0.204081,
+          "kendall": 0.152329,
+          "pearson": 0.228072
+        },
+        "bootstrap": {
+          "n": 2969,
+          "bootstrap_sample_n": 2969,
+          "spearman_95ci": [
+            0.176551,
+            0.23511
+          ],
+          "seed": 20263254,
+          "n_boot": 50
+        },
+        "descriptive_decision_auc": 0.579138,
+        "reviewer_agreement": {
+          "n_review_n": 3014,
+          "mean_review_n": 3.829131,
+          "median_review_n": 4.0,
+          "n_review_sd": 2969,
+          "mean_review_sd": 1.527667,
+          "median_review_sd": 1.632993
+        }
+      },
+      "idea_quality": {
+        "n_scored": 3014,
+        "n_reviewer_average": 2969,
+        "correlation": {
+          "n": 2969,
+          "spearman": 0.131041,
+          "kendall": 0.092076,
+          "pearson": 0.133195
+        },
+        "bootstrap": {
+          "n": 2969,
+          "bootstrap_sample_n": 2969,
+          "spearman_95ci": [
+            0.099472,
+            0.15506
+          ],
+          "seed": 20263354,
+          "n_boot": 50
+        },
+        "descriptive_decision_auc": 0.550703,
+        "reviewer_agreement": {
+          "n_review_n": 3014,
+          "mean_review_n": 3.829131,
+          "median_review_n": 4.0,
+          "n_review_sd": 2969,
+          "mean_review_sd": 1.527667,
+          "median_review_sd": 1.632993
+        }
+      }
+    },
+    "2027": {
+      "n_test": 6403,
+      "n0": {
+        "n_scored": 6403,
+        "n_reviewer_average": 6116,
+        "correlation": {
+          "n": 6116,
+          "spearman": 0.061571,
+          "kendall": 0.046531,
+          "pearson": 0.072038
+        },
+        "bootstrap": {
+          "n": 6116,
+          "bootstrap_sample_n": 5000,
+          "spearman_95ci": [
+            0.043813,
+            0.093269
+          ],
+          "seed": 20263255,
+          "n_boot": 50
+        },
+        "descriptive_decision_auc": 0.522604,
+        "reviewer_agreement": {
+          "n_review_n": 6403,
+          "mean_review_n": 2.953147,
+          "median_review_n": 3.0,
+          "n_review_sd": 6116,
+          "mean_review_sd": 0.510261,
+          "median_review_sd": 0.57735
+        }
+      },
+      "idea_quality": {
+        "n_scored": 6403,
+        "n_reviewer_average": 6116,
+        "correlation": {
+          "n": 6116,
+          "spearman": -0.00918,
+          "kendall": -0.006344,
+          "pearson": 0.000345
+        },
+        "bootstrap": {
+          "n": 6116,
+          "bootstrap_sample_n": 5000,
+          "spearman_95ci": [
+            -0.027515,
+            0.017622
+          ],
+          "seed": 20263355,
+          "n_boot": 50
+        },
+        "descriptive_decision_auc": 0.487429,
+        "reviewer_agreement": {
+          "n_review_n": 6403,
+          "mean_review_n": 2.953147,
+          "median_review_n": 3.0,
+          "n_review_sd": 6116,
+          "mean_review_sd": 0.510261,
+          "median_review_sd": 0.57735
+        }
+      }
+    }
+  },
+  "by_area_test": {
+    "unknown": {
+      "n_test": 9417,
+      "n0": {
+        "n_scored": 9417,
+        "n_reviewer_average": 9085,
+        "correlation": {
+          "n": 9085,
+          "spearman": -0.076563,
+          "kendall": -0.055581,
+          "pearson": -0.060291
+        },
+        "bootstrap": {
+          "n": 9085,
+          "bootstrap_sample_n": 5000,
+          "spearman_95ci": [
+            -0.093812,
+            -0.053512
+          ],
+          "seed": 20261235,
+          "n_boot": 50
+        },
+        "descriptive_decision_auc": 0.533241,
+        "reviewer_agreement": {
+          "n_review_n": 9417,
+          "mean_review_n": 3.233514,
+          "median_review_n": 3.0,
+          "n_review_sd": 9085,
+          "mean_review_sd": 0.842752,
+          "median_review_sd": 0.57735
+        }
+      },
+      "idea_quality": {
+        "n_scored": 9417,
+        "n_reviewer_average": 9085,
+        "correlation": {
+          "n": 9085,
+          "spearman": -0.139168,
+          "kendall": -0.097451,
+          "pearson": -0.123694
+        },
+        "bootstrap": {
+          "n": 9085,
+          "bootstrap_sample_n": 5000,
+          "spearman_95ci": [
+            -0.162002,
+            -0.111261
+          ],
+          "seed": 20261335,
+          "n_boot": 50
+        },
+        "descriptive_decision_auc": 0.500122,
+        "reviewer_agreement": {
+          "n_review_n": 9417,
+          "mean_review_n": 3.233514,
+          "median_review_n": 3.0,
+          "n_review_sd": 9085,
+          "mean_review_sd": 0.842752,
+          "median_review_sd": 0.57735
+        }
+      }
+    }
+  },
+  "score_fields": {
+    "n0_innovation": "0-10 diagnostic innovation axis",
+    "idea_quality_score": "0-100 IdeaQuality axis"
+  },
+  "construct_warning": "review_average is an overall rating proxy and is not a direct originality or contribution ground truth",
+  "evidence_completion": "missing for abstract-only scores",
+  "source_files": {
+    "scores": [
+      "F:\\pidea_iclr_outputs\\iclr_full_codex_scores.jsonl"
+    ],
+    "inputs": [
+      "F:\\pidea_iclr_outputs\\iclr2026_main_score_inputs.jsonl",
+      "F:\\pidea_iclr_outputs\\iclr2027_score_inputs.jsonl"
+    ],
+    "targets": [
+      "F:\\pidea_iclr_outputs\\iclr2026_targets.jsonl",
+      "F:\\pidea_iclr_outputs\\iclr2027_targets.jsonl"
+    ]
+  }
+}

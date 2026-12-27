@@ -9,7 +9,7 @@ reviewer-model training. Each record has three independent sections.
 - `held_out_target` contains reviewer average, reviewer disagreement metadata,
   and a categorical decision label after scoring.
 
-`reviewer_average` is labelled `reviewer_overall_rating_proxy`. ICLR does not
+`reviewer_average` is labelled `reviewer_overall_rating_proxy` and `calibration_target` is `public_iclr_review_alignment`. ICLR does not
 publish a direct human originality ground truth for every paper. A model trained
 on this target learns agreement with overall review rating, not a validated
 innovation construct. Decision labels remain metadata for error analysis and
@@ -29,3 +29,6 @@ Build command
   --output F:\pidea_iclr_outputs\pidea_iclr_reviewer_dataset.jsonl `
   --summary outputs\PIDEA_ICLR_REVIEWER_DATASET_SUMMARY.json
 ```
+
+
+Public-review alignment is the primary external calibration route. Human double annotation is optional and is reserved for direct originality/contribution construct validity.

@@ -14,12 +14,13 @@
     "validation": 6288
   },
   "score_model": "gpt-6.3-astra",
-  "target_warning": "reviewer_average is an overall-rating proxy, not a human innovation ground truth",
-  "decision_warning": "decision_label is held-out categorical metadata and must not be converted to P(Accept)",
-  "output": "F:\\pidea_iclr_outputs\\pidea_iclr_reviewer_dataset.jsonl",
+  "calibration_target": "public_iclr_review_alignment",
   "input_filter": {
     "iclr2026": "track == main, 19,814 rows",
     "iclr2026_excluded_non_main": 2934,
     "iclr2027": "public paperlist rows, 42,762 rows"
-  }
+  },
+  "target_warning": "reviewer_average is an overall-rating proxy, not a human innovation ground truth",
+  "decision_warning": "decision_label is held-out categorical metadata and must not be converted to P(Accept)",
+  "output": "F:\\pidea_iclr_outputs\\pidea_iclr_reviewer_dataset.jsonl"
 }

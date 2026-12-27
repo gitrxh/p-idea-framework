@@ -39,6 +39,7 @@ def main() -> int:
     ap.add_argument("--summary", type=Path, required=True)
     args = ap.parse_args()
     inputs = read_jsonl(args.inputs); targets = read_jsonl(args.targets); scores = read_jsonl([args.scores])
+    score_models = sorted({str(row.get("model")) for row in scores.values() if row.get("model")})
     counts = {"input_rows": len(inputs), "target_rows": len(targets), "score_rows": len(scores), "joined": 0, "missing_target": 0, "invalid_score": 0}
     split_counts: dict[str, int] = {}
     args.output.parent.mkdir(parents=True, exist_ok=True)
@@ -56,13 +57,16 @@ def main() -> int:
                 "split": split,
                 "blind_input": {"title": source.get("title", ""), "abstract": source.get("abstract", ""), "keywords": source.get("keywords", [])},
                 "p_idea": {"model": score.get("model"), "score_type": score.get("score_type"), "n0_innovation": score.get("n0_innovation"), "idea_quality_score": score.get("idea_quality_score"), "dimensions": score.get("dimensions"), "evidence_completion": None, "status": score.get("status"), "calibration_status": score.get("calibration_status"), "primary_ranking_eligible": False},
-                "held_out_target": {"label_type": "reviewer_overall_rating_proxy", "reviewer_average": target.get("review_average"), "reviewer_scale": "1-10" if year == 2026 else "1-4", "reviewer_n": target.get("review_n"), "reviewer_sd": target.get("review_sd"), "decision_label": target.get("decision_label"), "decision_source": target.get("decision_source")},
+                "held_out_target": {"label_type": "reviewer_overall_rating_proxy", "calibration_target": "public_iclr_review_alignment", "reviewer_average": target.get("review_average"), "reviewer_scale": "1-10" if year == 2026 else "1-4", "reviewer_n": target.get("review_n"), "reviewer_sd": target.get("review_sd"), "decision_label": target.get("decision_label"), "decision_source": target.get("decision_source")},
                 "provenance": {"input_fields": ["title", "abstract", "keywords"], "review_text_in_input": False, "decision_in_input": False, "source_revision": target.get("source_revision"), "source_sha256": target.get("source_sha256")},
             }
             out.write(json.dumps(record, ensure_ascii=False) + "\n"); counts["joined"] += 1
-    summary = {"dataset": "P-Idea ICLR 2026/2027 Codex reviewer calibration", "counts": counts, "split_counts": split_counts, "score_model": "gpt-6.3-astra", "target_warning": "reviewer_average is an overall-rating proxy, not a human innovation ground truth", "decision_warning": "decision_label is held-out categorical metadata and must not be converted to P(Accept)", "output": str(args.output)}
+    summary = {"dataset": "P-Idea ICLR 2026/2027 Codex reviewer calibration", "counts": counts, "split_counts": split_counts, "score_model": score_models[0] if len(score_models) == 1 else score_models, "calibration_target": "public_iclr_review_alignment", "input_filter": {"iclr2026": "track == main, 19,814 rows", "iclr2026_excluded_non_main": 2934, "iclr2027": "public paperlist rows, 42,762 rows"}, "target_warning": "reviewer_average is an overall-rating proxy, not a human innovation ground truth", "decision_warning": "decision_label is held-out categorical metadata and must not be converted to P(Accept)", "output": str(args.output)}
     args.summary.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False, indent=2)); return 0
 
 
 if __name__ == "__main__": raise SystemExit(main())
+
+
+

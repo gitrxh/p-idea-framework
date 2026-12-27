@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Idea-Benchmark public review alignment result",
+  "type": "object",
+  "required": ["protocol", "review_alignment_status", "candidate_rows", "score_coverage", "review_target_coverage", "gate_checks", "by_year_test", "p_accept_emitted"],
+  "properties": {
+    "protocol": {"type": "string"},
+    "product_name": {"const": "Idea-Benchmark"},
+    "review_alignment_status": {"enum": ["review_alignment_calibrated", "review_alignment_incomplete"]},
+    "candidate_rows": {"type": "integer", "minimum": 0},
+    "score_coverage": {"type": "number", "minimum": 0, "maximum": 1},
+    "review_target_coverage": {"type": "number", "minimum": 0, "maximum": 1},
+    "p_accept_emitted": {"const": false},
+    "gate_checks": {"type": "object"},
+    "split_counts": {"type": "object"},
+    "by_year_test": {"type": "object"},
+    "by_area_test": {"type": "object"}
+  }
+}
