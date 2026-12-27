@@ -38,6 +38,7 @@ To avoid mixing workflow outcomes into the primary label, we also restricted the
 3. evidence completion 在盲评分中保持 missing，不能把没有实验证据误写成 0 或验证完成。
 4. 接受/拒绝区分只做描述性 AUC，绝不输出 P(Accept)。
 5. 完整逐论文结果已压缩保存到 `F:\pidea_iclr_outputs\ICLR_2026_2027_FULL_PUBLIC_REVIEW_VALIDATION.json.gz`，仓库内保留本摘要和 provenance，避免把 160 MB 原始输出写入 Git。
+6. structural baseline 使用全量摘要的词频做无监督归一化，属于 transductive baseline，不是冻结的 prior-literature novelty map。
 
 ## 下一步 / Next step
 

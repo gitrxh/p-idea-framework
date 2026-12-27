@@ -43,6 +43,10 @@ gate until all of the following are recorded.
 5. The score remains separate from evidence completion and acceptance
    decisions.
 
+The current structural baseline also uses corpus-wide token frequencies. This
+is unsupervised transductive normalization, not a prior-literature novelty map,
+and it must be replaced by a frozen prior corpus before any prospective use.
+
 ## Current decision
 
 Keep the structural proxy as a reproducible baseline only. Use the existing
