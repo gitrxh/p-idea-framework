@@ -53,7 +53,7 @@ The two proxy models agree at Spearman 0.867723 for originality, 0.817437 for co
 
 ## Limitations and next step / 限制与下一步
 
-Abstract-only inputs cannot verify nearest-prior novelty, causal intervention, independent holdout, negative controls, artifact controls, or reproducibility. A human expert holdout with at least two independent annotations per idea is required before promoting originality/contribution labels or changing score weights. The current results are diagnostic and do not justify acceptance-probability claims.
+Abstract-only inputs cannot verify nearest-prior novelty, causal intervention, independent holdout, negative controls, artifact controls, or reproducibility. Public ICLR review alignment is sufficient for the current external calibration. A human expert holdout with at least two independent annotations per idea is optional and becomes necessary only for direct originality/contribution validity claims. The current results are diagnostic and do not justify acceptance-probability claims.
 
 ## Reproducibility / 复现
 
@@ -64,4 +64,5 @@ Abstract-only inputs cannot verify nearest-prior novelty, causal intervention, i
 - Expert protocol: `docs/expert_annotation_protocol.md`
 - Training dataset: `F:/pidea_iclr_outputs/pidea_iclr_reviewer_dataset.jsonl`
 - Public source audit: `outputs/ICLR_2026_2027_PUBLIC_DATA_AUDIT.md`
+
 

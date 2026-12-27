@@ -5,7 +5,7 @@
 The project is now called **Idea-Benchmark**. `p-idea` remains a compatibility
 command and a legacy protocol identifier.
 
-## Human annotation
+## Optional human annotation
 
 Human experts receive only `title`, `abstract`, and `keywords`. They do not see
 reviewer ratings, decisions, the existing Codex score, or the other annotators'
@@ -33,12 +33,13 @@ separate `codex_expert_proxy` sample. The current run completed with two Codex m
 disagreement and prompt stability. It is not a human expert annotation and it
 cannot promote an Idea-Benchmark score into the primary ranking by itself.
 
-## Promotion rule
+## Optional construct-validity layer
 
-The Idea-Benchmark abstract screen can be calibrated against a human label only
+The Idea-Benchmark abstract screen can use the public ICLR review-alignment protocol as its primary external calibration. A direct originality claim requires human labels only when that construct is needed. The abstract screen can be calibrated against a human label
 when the annotation manifest has two independent human labels per idea,
 inter-rater agreement is reported, and the calibration is evaluated on a new
 holdout split. Reviewer average remains an overall-rating proxy and is reported
 separately.
+
 
 

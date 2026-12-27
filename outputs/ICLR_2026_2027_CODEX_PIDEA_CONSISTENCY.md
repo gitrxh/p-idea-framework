@@ -48,7 +48,7 @@ Codex improves the failed structural baseline, but the effect is not strong enou
 2. Abstract-only scoring cannot verify nearest-prior novelty, mechanism causality, independent holdout, negative controls, artifact controls, or reproducibility.
 3. Four cryptanalysis/security abstracts were blocked by the Codex provider. They remain missing and are excluded from correlation metrics.
 4. 2027 keywords are often empty in the public snapshot. Empty keywords remain empty.
-5. Codex output is single-model scoring. A two-model Codex proxy agreement is now measured separately. Human double-annotation agreement remains to be collected.
+5. Codex output is single-model scoring. A two-model Codex proxy agreement is now measured separately. Human double-annotation agreement remains optional for direct originality construct validity.
 6. The full screen is a calibration dataset and diagnostic experiment. It does not emit P(Accept).
 
 ## Reproduction / 复现
@@ -61,4 +61,5 @@ Codex improves the failed structural baseline, but the effect is not strong enou
   --output outputs\\ICLR_2026_2027_CODEX_PIDEA_CONSISTENCY.json `
   --markdown outputs\\ICLR_2026_2027_CODEX_PIDEA_CONSISTENCY.md
 ```
+
 

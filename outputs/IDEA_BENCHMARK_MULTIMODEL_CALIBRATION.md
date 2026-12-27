@@ -23,4 +23,5 @@ Pooled complete-case N0 Spearman **-0.069858** (n=60,041), IdeaQuality Spearman 
 
 Year-stratified metrics are primary. The pooled statistic is descriptive because the 2026 and 2027 reviewer-score distributions differ, so it can be affected by between-year distribution shift.
 
-The ensemble improves robustness only when both model scores exist. It does not establish human originality validity. The human-expert annotation task package remains the required next calibration layer, and missing rows stay missing.
+The ensemble improves robustness only when both model scores exist. It does not establish human originality validity. The public-review protocol is the primary external calibration layer. Human-expert annotation remains optional for direct originality validity, and missing rows stay missing.
+

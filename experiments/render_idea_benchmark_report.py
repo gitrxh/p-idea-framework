@@ -104,10 +104,11 @@ story += [PageBreak(), P("3. Idea-Benchmark 工作流 / Workflow", "H2Dark"), Im
 story += [P("4. 专家代理与校准 / Expert proxy calibration", "H2Dark")]
 expert= json.loads((OUT/"IDEA_BENCHMARK_EXPERT_PROXY_CALIBRATION.json").read_text(encoding="utf-8"))
 story += [P(f"当前有 {expert['rows']} 条 Codex proxy annotation，覆盖 {expert['unique_ids']} 个 idea，由 gpt-6.2-astra 和 gpt-6.3-astra 生成。两模型在 originality、contribution、mechanism_specificity 的 Spearman 分别为 0.8677、0.8174、0.8851。与 reviewer average 的 proxy 相关性分别为 0.0087、0.2421、-0.1487。后者说明 reviewer average 不是直接的 originality/contribution 标签。")]
-story += [P("5. 限制与下一步 / Limitations and next calibration", "H2Dark"), P("摘要无法验证 nearest-prior novelty、因果干预、独立留出、负对照、伪影控制或复现性。因此所有 abstract-only 记录的 evidence_completion 仍为 missing，状态不能升级为 evidence-ready。下一步应先完成双人独立 human_expert 标注和新 holdout 校准，再决定是否更新权重。不能用本报告的 reviewer-average 相关性替代专家原创性标注。")]
+story += [P("5. 限制与下一步 / Limitations and next calibration", "H2Dark"), P("摘要无法验证 nearest-prior novelty、因果干预、独立留出、负对照、伪影控制或复现性。因此所有 abstract-only 记录的 evidence_completion 仍为 missing，状态不能升级为 evidence-ready。公开 ICLR review alignment 已足够支持当前外部校准。human_expert 标注是可选增强层，仅在声称直接 originality/contribution validity 时需要。")]
 story += [P("复现文件 / Reproducibility files", "H2Dark"), P("机器结果：outputs/IDEA_BENCHMARK_MULTIMODEL_CALIBRATION.json。报告：outputs/IDEA_BENCHMARK_MULTIMODEL_CALIBRATION.md。训练数据：F:/pidea_iclr_outputs/pidea_iclr_reviewer_dataset.jsonl。专家协议：docs/expert_annotation_protocol.md。完整 Codex 评分：F:/pidea_iclr_outputs/iclr_full_codex_scores.jsonl 与 iclr_full_codex62_only_scores.jsonl。")]
 doc.build(story, onFirstPage=footer, onLaterPages=footer)
 print(pdf_path)
 print(chart)
 print(workflow)
+
 

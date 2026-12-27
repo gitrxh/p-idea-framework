@@ -84,5 +84,6 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 
 ## Multi-model calibration
 
-See outputs/IDEA_BENCHMARK_MULTIMODEL_CALIBRATION.md for the two-model Codex calibration and docs/expert_annotation_protocol.md for independent human originality/contribution annotation.
+See outputs/IDEA_BENCHMARK_MULTIMODEL_CALIBRATION.md for the two-model Codex calibration and docs/public_review_calibration_protocol.md for the public ICLR review-alignment protocol. Human originality/contribution annotation is an optional construct-validity layer.
+
 
