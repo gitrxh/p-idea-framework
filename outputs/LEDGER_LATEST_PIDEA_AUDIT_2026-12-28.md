@@ -407,3 +407,9 @@
 ### BATCH005 long-context follow-up
 - Provisional IQ remains 74 and EC updates to 36. In the input-conditioned position model, L8 plus unseen 50% combinations are unstable. Role-conditioned mean error worsens and permutation does not yield a clean reversal.
 - Do not keep stacking symbolic toys. The next step is a real tiny transformer gate, otherwise stop this branch. Main scores and award status remain unchanged.
+
+
+## Round95–96 pairing, CSV and finalization controls
+- Tool-call ID pairing is `STOP_OR_MERGE/zero-add`: strict unique pairing=1 while permissive pairing has silent misbinding=.35175.
+- CSV quoted-field parsing is `STOP_OR_MERGE/zero-add`: naive parser fails special/unseen malformed holdouts, while RFC4180-style handling=1.
+- Progress/finalization is an existing TCC-family evidence refinement. Terminal-only or monotone terminal logic preserves final-before-late-progress.

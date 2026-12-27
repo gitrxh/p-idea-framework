@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 160,
+    "zero_add_note_count": 163,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1664,6 +1664,24 @@
       "id": "LONG-VIDEO-KEYFRAME-COVERAGE",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "First-4 keyframes score 1 on early development but late holdout=.4968 with coverage=0; uniform/random are about .56 with coverage≈.12. KFS-Bench, Moment-Video and adaptive/query-conditioned keyframe sampling directly cover the family. Keep as long-video coverage regression protocol."
+    },
+    {
+      "round": "Round96",
+      "id": "TOOL-CALL-ID-PAIRING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "ID-only pairing shifted success=0 and overall=.297; permissive last-write/alias is .252/.475 with silent misbinding=.35175, while strict unique pairing=1 across classes. Hermes #55626, Strata #11891, gpt-oss #308 and Autogen #2722 directly cover tool-call ID pairing. Keep as strict-pairing regression control."
+    },
+    {
+      "round": "Round95",
+      "id": "CSV-QUOTED-FIELD-PARSER",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Naive simple parser scores 1 on development but special holdout exact=.299, unseen malformed exact=.099 and unsafe malformed=.0999; RFC4180-style robust parser=1. Keep as CSV/parser regression control under RFC-style coverage."
+    },
+    {
+      "round": "Round96",
+      "id": "PROGRESS-FINALIZATION-LATE-EVENT",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing progress/finalization TCC-family evidence refinement. Last-event policy mixes progress-only abort, final-only, late progress and error-progress, while terminal-only/monotone-terminal preserves final-before-late-progress. No independent IQ upgrade."
     }
   ],
   "latest_update": {
@@ -2368,6 +2386,13 @@
       "major_or_best_paper": false,
       "finding": "long-context/unseen composition not robust",
       "next_decision": "use real tiny transformer or stop symbolic toy accumulation"
+    },
+    "round95_96": {
+      "new_independent_cards": 0,
+      "tool_call_id_pairing": "STOP_OR_MERGE/zero-add",
+      "csv_quoted_field_parser": "STOP_OR_MERGE/zero-add",
+      "progress_finalization": "existing-card evidence refinement",
+      "scores_changed": false
     }
   },
   "protocol_pending_notes": [
