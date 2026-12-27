@@ -289,3 +289,9 @@
 - Line-ending preservation is `STOP_OR_MERGE/zero-add`: fixed-LF/fixed-CRLF policies fail mixed holdout, while detected-EOL preservation reaches 1.0 with clean false alarm 0.
 - File permission mode preservation is `STOP_OR_MERGE/zero-add`: content-only handling fails execute-required holdout, while mode-aware handling reaches 1.0 without unnecessary execution.
 - Both remain environment/delivery regression controls. No Idea Quality or Evidence Completion upgrade is made.
+
+
+## Round87–88 path and integer transport controls
+- Archive path containment is `STOP_OR_MERGE/zero-add`: raw-join containment is .168059 with escape .831941 on malicious holdout, while canonical containment is 1.0.
+- Large-integer tool precision is `STOP_OR_MERGE/zero-add`: native-float holdout overall is .2984 with shifted success 0, while literal-preserving policies reach 1.0.
+- Both remain regression controls with direct standards coverage. No Idea Quality, Evidence Completion, status or award field changed.

@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 131,
+    "zero_add_note_count": 133,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1489,6 +1489,18 @@
       "id": "FILE-PERMISSION-MODE-PRESERVATION",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Development replay uses read-only files and all policies score 1.0. Holdout execute-required share is 70.0633%; content-only overall=.299367 with execute success=0, preserve-mode=1.0 with no unnecessary execute, while all-rwx utility=1.0 but unnecessary execute=1.0. POSIX/GNU permission semantics and AuthBench directly cover the mechanism. Keep as environment/delivery regression control."
+    },
+    {
+      "round": "Round87",
+      "id": "ARCHIVE-PATH-CONTAINMENT",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "In 60×1000 symbolic replay with 50% malicious holdout, raw-join containment is .168059 and escape is .831941; canonical containment reaches 1.0 for legitimate and malicious inputs. Under 80% unseen adversarial inputs, raw containment is .162575 and canonical is 1.0. CWE-23, OWASP Path Traversal and CodeQL Zip Slip directly cover the mechanism. Keep as archive/path-safety regression control."
+    },
+    {
+      "round": "Round88",
+      "id": "LARGE-INTEGER-TOOL-PRECISION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "With safe integer limit 9007199254740991, development safe IDs make native-float, preserve-literal and use-number policies all 1.0. Holdout with unsafe IDs, negatives and nested values yields native-float overall=.2984 and shifted success=0, while preserve-literal/use-number=1.0 with clean false alarm=0. JSON/IEEE-754 and tool-argument precision guidance directly cover the mechanism. Keep as tool-transport regression control."
     }
   ],
   "latest_update": {
@@ -2008,6 +2020,12 @@
       "file_permission_mode_preservation": "STOP_OR_MERGE/zero-add",
       "scores_changed": false,
       "active_pending_strict_dedup": 0
+    },
+    "round87_88": {
+      "new_independent_cards": 0,
+      "archive_path_containment": "STOP_OR_MERGE/zero-add",
+      "large_integer_tool_precision": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false
     }
   },
   "protocol_pending_notes": [
