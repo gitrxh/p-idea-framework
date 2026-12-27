@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 168,
+    "zero_add_note_count": 170,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1712,6 +1712,18 @@
       "id": "APP-SD11-MISSINGNESS-STATE-REPLAY",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Existing missingness-state evidence refinement. Missing-as-zero yields MNAR safe_action=0; mean-impute normal treatment=1 but safe=0; state-unknown yields safe_action=1 and normal treatment=0 under MCAR/MAR/MNAR. Prior 100×1000 smoke showed MCAR naive/IPW≈1.007 and MAR naive=.906 versus mechanism-aware=1.014 with no sign flip. Code-only CPU evidence has no LLM or award implication."
+    },
+    {
+      "round": "Round96",
+      "id": "JSON-DUPLICATE-KEY-GUARD",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Last-write-wins JSON parsing has holdout exact=.1489 and unsafe duplicate=.8511; duplicate-heavy exact=.1989 and unsafe=.8011. Strict reject improves exact to .8499/.7993 across stated cases. RFC8259 and parser-divergence literature directly cover duplicate-key semantics. Keep as JSON parser regression control."
+    },
+    {
+      "round": "VS3-05",
+      "id": "VS3-05-REPLAY-NONDETERMINISM-EVENT-SCHEDULING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing card refinement with explicit causal phase exposure. Non-commutative event machine mismatch is 47.21% on development and 57.56% unseen under random arrival, while phase-normalized/canonical is 0%; a 35% additive commutative control is 0 for all strategies, excluding a generic async explanation. No IQ upgrade."
     }
   ],
   "latest_update": {
@@ -2443,6 +2455,12 @@
       "evidence_update": "existing missingness-state card",
       "scores_changed": false,
       "llm_evidence": false
+    },
+    "round96_json_vs305": {
+      "new_independent_cards": 0,
+      "json_duplicate_key_guard": "STOP_OR_MERGE/zero-add",
+      "vs3_05_event_scheduling": "existing-card refinement / STOP_OR_MERGE",
+      "scores_changed": false
     }
   },
   "protocol_pending_notes": [

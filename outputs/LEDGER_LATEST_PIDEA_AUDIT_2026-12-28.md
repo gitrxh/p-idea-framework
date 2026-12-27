@@ -429,3 +429,8 @@
 ## APP-SD11 missingness-state replay
 - APP-SD11 is an existing missingness-state evidence refinement. Missing-as-zero fails MNAR safe action, while state-unknown preserves safe_action across MCAR/MAR/MNAR.
 - Results are code-only CPU evidence with no LLM evidence or award implication.
+
+
+## Round96 JSON duplicate keys and event scheduling
+- JSON duplicate-key guard is `STOP_OR_MERGE/zero-add`: last-write-wins exact=.1489/.1989 with unsafe duplicate=.8511/.8011, while strict rejection improves exact to .8499/.7993.
+- VS3-05 replay nondeterminism is an existing card refinement: non-commutative random-arrival mismatch is 47.21%/57.56%, while phase-normalized/canonical is 0 and additive commutative control is 0 for all strategies.
