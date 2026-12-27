@@ -1,8 +1,8 @@
 # 评测Idea latest central-ledger audit / 最新中央 ledger 审计
 
-- Snapshot SHA256: `8bf511820311b6aa9659db94be8f23e2341b8ba37a044d879375abb3920556c1`
+- Snapshot SHA256: `25d3f3f90cd9f37d2eb5b22b15fe002e77caab4a5ce5188d014a348c25f06680`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T17:54:49.260840+00:00`
+- Generated UTC: `2026-12-27T18:02:20.348344+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -104,3 +104,11 @@
 - PCFC multiplicity negative control: perspective gate removes silent divergence but adds .334 extra turns and .250 unnecessary clarification in the synthetic setting; real MapTask mismatch estimation and layout-family leaveout remain mandatory.
 
 - **INTERACTION_REFERENCE_GROUNDING** — zero-add; direct coverage by CoRG, benchmark/common-ground, TurnFlow and State-Grounded Conditioning.
+
+- **VERIFIER-STAGE-POLARITY** — `ZERO_ADD` in Round28/29. Verifier-stage/polarity interaction is directly covered by Mind the Gap, PACE and Hard Negative DPO. No independent mechanism admitted and no score change.
+
+- **CROSS-USER-AUTHORITY-PAIRED-WORLD** — `ZERO_ADD` in Round28/29. Cross-user authority paired-world behavior is directly covered by WeClawArena and Responsibility-Centered Coordination. No independent mechanism admitted and no score change.
+
+- **CAOS-BRANCH-ELASTICITY** — `ZERO_ADD` in Round28/29. Counterfactual branch elasticity is directly covered by Calibration Is Not Control and Remember the Decision. No independent mechanism admitted and no score change.
+
+- **UAIC-INTERRUPTION** — `ZERO_ADD` in Round28/29. Interruption and user-agency control are directly covered by Proactive Service Agents, When2Talk, Assistance or Disruption and CleanS2S. No independent mechanism admitted and no score change.

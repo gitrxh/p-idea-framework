@@ -3,10 +3,10 @@
   "product_name": "评测Idea",
   "snapshot": {
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-    "source_sha256": "8bf511820311b6aa9659db94be8f23e2341b8ba37a044d879375abb3920556c1",
-    "source_last_write_utc": "2026-12-27T17:53:47.746493+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:54:49.260840+00:00",
-    "scope": "Round26 strict literature dedup plus PCFC HCRC MapTask real-data proxy refresh",
+    "source_sha256": "25d3f3f90cd9f37d2eb5b22b15fe002e77caab4a5ce5188d014a348c25f06680",
+    "source_last_write_utc": "2026-12-27T17:54:51.024621+00:00",
+    "snapshot_generated_utc": "2026-12-27T18:02:20.348344+00:00",
+    "scope": "Round28/29 strict literature dedup with PCFC HCRC proxy refresh",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 5
+    "zero_add_note_count": 9
   },
   "rows": [
     {
@@ -654,6 +654,30 @@
       "id": "INTERACTION_REFERENCE_GROUNDING",
       "decision": "ZERO_ADD",
       "reason": "Paired-world interaction reference grounding is directly covered by CoRG, benchmark/common-ground, TurnFlow and State-Grounded Conditioning. No independent mechanism admitted."
+    },
+    {
+      "round": "Round28/29",
+      "id": "VERIFIER-STAGE-POLARITY",
+      "decision": "ZERO_ADD",
+      "reason": "Verifier-stage/polarity interaction is directly covered by Mind the Gap, PACE and Hard Negative DPO. No independent mechanism admitted and no score change."
+    },
+    {
+      "round": "Round28/29",
+      "id": "CROSS-USER-AUTHORITY-PAIRED-WORLD",
+      "decision": "ZERO_ADD",
+      "reason": "Cross-user authority paired-world behavior is directly covered by WeClawArena and Responsibility-Centered Coordination. No independent mechanism admitted and no score change."
+    },
+    {
+      "round": "Round28/29",
+      "id": "CAOS-BRANCH-ELASTICITY",
+      "decision": "ZERO_ADD",
+      "reason": "Counterfactual branch elasticity is directly covered by Calibration Is Not Control and Remember the Decision. No independent mechanism admitted and no score change."
+    },
+    {
+      "round": "Round28/29",
+      "id": "UAIC-INTERRUPTION",
+      "decision": "ZERO_ADD",
+      "reason": "Interruption and user-agency control are directly covered by Proactive Service Agents, When2Talk, Assistance or Disruption and CleanS2S. No independent mechanism admitted and no score change."
     }
   ],
   "latest_update": {
@@ -666,6 +690,17 @@
     "evidence_completion_raw_score": 78.82,
     "evidence_completion_coverage": 0.85,
     "status_unchanged": "STOP_OR_MERGE/protocol refinement",
-    "note": "HCRC MapTask v2.2 provides a cross-speaker uptake proxy with stable layout-family leaveout, not repair-success or action-oracle evidence. Count audit retained raw blocks, duplicate blocks and unique aligned references."
+    "note": "HCRC MapTask v2.2 provides a cross-speaker uptake proxy with stable layout-family leaveout, not repair-success or action-oracle evidence. Count audit retained raw blocks, duplicate blocks and unique aligned references.",
+    "round28_29_strict_dedup": {
+      "new_independent_cards": 0,
+      "score_changes": 0,
+      "zero_add_ids": [
+        "VERIFIER-STAGE-POLARITY",
+        "CROSS-USER-AUTHORITY-PAIRED-WORLD",
+        "CAOS-BRANCH-ELASTICITY",
+        "UAIC-INTERRUPTION"
+      ],
+      "decision": "record zero-add only"
+    }
   }
 }
