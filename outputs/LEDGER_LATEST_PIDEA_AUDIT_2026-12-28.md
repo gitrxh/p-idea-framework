@@ -455,3 +455,8 @@
 ## Round97 region retrieval and Round29 negative-space
 - Region/page visual retrieval is now `STOP_OR_MERGE/zero-add`: page fails dilution, unseen-size and shuffled holdouts while region succeeds, with direct RegionRAG/REVIVE/HierDoc coverage and overlap to existing ledger cards.
 - Round29 application/scientific/data negative-space found no independent mechanism across the listed families. Keep protocol-only coverage.
+
+
+## Round98 tie-aware ranking and semantic dedup
+- Tie-aware top-k ranking is `STOP_OR_MERGE/zero-add`: favorable/adversarial tie precision@3 is 1/.333 and tie-aware expected=.667, with unseen expected=.556.
+- VS3-07 is an existing-card refinement. The broad dedup-harm claim is narrowed to contract-dependent dedup, with typed contract errors 0/0.

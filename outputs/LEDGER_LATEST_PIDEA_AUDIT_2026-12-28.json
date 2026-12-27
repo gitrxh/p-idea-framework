@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 176,
+    "zero_add_note_count": 178,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1760,6 +1760,18 @@
       "id": "APPLICATION-SCIENTIFIC-DATA-NEGATIVE-SPACE",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Negative-space audit found no independent mechanism across notebook hidden state, join keys, grain/denominator, units, time windows, region retrieval and structured outputs. Keep as protocol-only coverage with no score or award upgrade."
+    },
+    {
+      "round": "Round98",
+      "id": "TIE-AWARE-TOPK-RANKING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Unique-score development is all 1, but holdout tie cutoff stable precision@3 is favorable=1, adversarial=.333 and tie-aware expected=.667; unseen tie expected=.556. Microsoft tie-aware IR and Tie Handling Is Part of Evaluation Protocol directly cover the metric issue. Keep as ranking regression control."
+    },
+    {
+      "round": "VS3-07",
+      "id": "VS3-07-SEMANTIC-TOOL-DEDUP",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing-card refinement with narrowed claim. Naive semantic dedup sequence errors are 45.00%/45.16%, no-dedup idempotent overexecution is 54.996%/54.84%, and typed contract is 0/0. Broad harm is unsupported; retain only the contract-dependent dedup protocol."
     }
   ],
   "latest_update": {
@@ -2524,6 +2536,12 @@
       "application_scientific_data_negative_space": "STOP_OR_MERGE/zero-add",
       "scores_changed": false,
       "active_pending_strict_dedup": 2
+    },
+    "round98_vs307": {
+      "new_independent_cards": 0,
+      "tie_aware_topk_ranking": "STOP_OR_MERGE/zero-add",
+      "vs3_07_semantic_tool_dedup": "existing-card refinement, contract-dependent claim",
+      "scores_changed": false
     }
   },
   "protocol_pending_notes": [
