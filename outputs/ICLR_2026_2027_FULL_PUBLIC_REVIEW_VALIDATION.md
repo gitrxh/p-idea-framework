@@ -24,6 +24,13 @@ The blind scorer uses only `title`, `abstract`, and `keywords`. `primary_area` i
 
 These results show that the lexical structural proxy does not reproduce reviewer ranking. It is recorded as a failed baseline and must not be presented as the final P-Idea innovation capability.
 
+### Accept/Reject primary subset
+
+为避免把 Withdraw/Desk Reject 混入主标签，另计算只保留最终 Accept/Reject 且有 reviewer average 的子集。ICLR 2026 n=13,696，N0 Spearman=0.002411；ICLR 2027 n=32,932，N0 Spearman=0.001141。该过滤没有改变结论。
+
+To avoid mixing workflow outcomes into the primary label, we also restricted the analysis to final Accept/Reject rows with a reviewer average. ICLR 2026 has n=13,696 and N0 Spearman=0.002411. ICLR 2027 has n=32,932 and N0 Spearman=0.001141. The conclusion is unchanged.
+
+
 ## 解释限制 / Limitations
 
 1. abstract-only structural proxy 不是专家标注的创新性评分。

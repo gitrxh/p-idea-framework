@@ -39,6 +39,12 @@
         "Reject": 8345,
         "Accept": 5351,
         "Desk Reject": 908
+      },
+      "primary_decision_label_subset_n": 13696,
+      "n0_vs_reviewer_average_on_accept_reject_only": {
+        "spearman": 0.002411,
+        "kendall": 0.001674,
+        "pearson": -0.000411
       }
     },
     "2027": {
@@ -63,6 +69,12 @@
         "Reject": 22056,
         "missing_decision": 9811,
         "Conditional Accept": 19
+      },
+      "primary_decision_label_subset_n": 32932,
+      "n0_vs_reviewer_average_on_accept_reject_only": {
+        "spearman": 0.001141,
+        "kendall": 0.000778,
+        "pearson": 0.001842
       }
     }
   },
