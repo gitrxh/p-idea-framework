@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T20:13:02.834506+00:00",
-    "scope": "Round75 compositional equivalence strict dedup",
+    "snapshot_generated_utc": "2026-12-27T20:16:26.267396+00:00",
+    "scope": "Round76 inference and compiler diagnostics strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 103,
+    "zero_add_note_count": 105,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1320,6 +1320,18 @@
       "id": "COMPOSITIONAL-EQUIVALENCE-HOLDOUT",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Direct shortcut accuracy on equivalent compositions is 1.0, but non-equivalent holdout is 0 and random is .5001; stepwise is about .949. Evaluating Compositional Generalization in Transformers (arXiv:2611.13498), Skill Taxonomy Guided Synthesis (arXiv:2601.03676) and compositional data-to-text (arXiv:2312.02748) directly cover the family. Keep as equivalence-aware split regression."
+    },
+    {
+      "round": "Round76",
+      "id": "AGENT-AGNOSTIC-INFERENCE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Null-dev naive reject=.6387 versus randomization=.0250; null-holdout 50 candidates naive=.9243 versus calibrated=.0249. Agent-Agnostic Inference (arXiv:2612.30056), Audited Discovery (arXiv:2612.23740) and Fisher randomization directly cover agent-level inference. Keep as regression control."
+    },
+    {
+      "round": "Round76",
+      "id": "INCREMENTAL-COMPILER-DIAGNOSTICS",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Local-only cross-file fault success=.6666, dependency-aware/two-step async=1.0 and delayed full/no-check=0. Trellis (arXiv:2605.15238), Type-Error Ablation (arXiv:2606.01522) and REDO directly cover compiler diagnostics. Keep as regression control."
     }
   ],
   "latest_update": {
@@ -1726,6 +1738,12 @@
     "round75": {
       "new_independent_cards": 0,
       "compositional_equivalence": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false
+    },
+    "round76": {
+      "new_independent_cards": 0,
+      "agent_agnostic_inference": "STOP_OR_MERGE/zero-add",
+      "incremental_compiler_diagnostics": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
     }
   },
