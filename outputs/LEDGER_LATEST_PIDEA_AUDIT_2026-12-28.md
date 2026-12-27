@@ -252,3 +252,10 @@
 ## Round81 chart axis scale and stream reassembly
 - Chart-axis-scale is `STOP_OR_MERGE/zero-add`: linear-axis development accuracy is 1.0, but log-axis holdout linear accuracy is 0, while axis-scale-aware control is 1.0. This is a chart regression control with direct public coverage.
 - Stream chunk reassembly remains `pending strict dedup` and is not scored. No card, Idea Quality, Evidence Completion, status or award field is created or changed.
+
+
+## Round81–82 stream, subgroup and OCR controls
+- Stream chunk reassembly is now `STOP_OR_MERGE/zero-add`: naive streamed holdout success is .2020 versus .7970 for indexed accumulator/final-state handling. Public streaming protocols directly cover the family.
+- Intersectional subgroup aggregation is `STOP_OR_MERGE/zero-add`: prevalence-specialist overall=.9315 but equal-intersection holdout=.8198 and worst=.404, while balanced control worst=.855.
+- OCR meta-reasoning is `STOP_OR_MERGE/zero-add`: forward policy overall is about .446, with deduction=1.0, induction=0 and abduction about .333.
+- All three remain regression controls. No Idea Quality, Evidence Completion, status or award field changed.

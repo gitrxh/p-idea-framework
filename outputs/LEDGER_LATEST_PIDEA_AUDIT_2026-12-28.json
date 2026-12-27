@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 118,
+    "zero_add_note_count": 121,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -77,7 +77,7 @@
       "OBSERVE": 4
     },
     "status_count_policy": "status_counts is novelty-ranking status. systems_watch_status_counts includes APP-EVAL-CACHE as a narrow systems watch.",
-    "protocol_pending_note_count": 1
+    "protocol_pending_note_count": 0
   },
   "rows": [
     {
@@ -1411,6 +1411,24 @@
       "id": "CHART-AXIS-SCALE",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Linear-axis development accuracy=1.0 but log-axis holdout linear accuracy=0; axis-scale-aware control=1.0. EncQA (arXiv:2508.04650), ChartQA (arXiv:2203.10244) and ChartMuseum (arXiv:2505.13444) directly cover chart understanding and scale semantics. Keep as chart-axis regression control."
+    },
+    {
+      "round": "Round81-82",
+      "id": "STREAM-CHUNK-REASSEMBLY",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Holdout naive streamed success=.2020 versus indexed accumulator/final-state=.7970. Official OpenAI Agents SDK streaming guidance, LangChain structured streaming and Agent Chat Protocol directly cover the family. Resolve the pending item as a regression control with no independent card."
+    },
+    {
+      "round": "Round81-82",
+      "id": "INTERSECTIONAL-SUBGROUP-AGGREGATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Prevalence-specialist development overall=.9315 but equal-intersection holdout=.8198 and worst=.404; balanced control overall=.858 and worst=.855. ComFair and intersectional fairness literature directly cover the mechanism family. Keep as subgroup-aggregation regression control."
+    },
+    {
+      "round": "Round81-82",
+      "id": "OCR-META-REASONING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Forward policy development/holdout overall is about .446, with deduction=1.0, induction=0 and abduction about .333; typed control=1.0. OCR-MetaReasoning Benchmark (arXiv:2608.30678), EMNLP 2026 and the official repository directly cover the direction. Keep as OCR reasoning regression control."
     }
   ],
   "latest_update": {
@@ -1886,15 +1904,24 @@
       "chart_axis_scale": "STOP_OR_MERGE/zero-add",
       "stream_chunk_reassembly": "pending strict dedup, not scored",
       "scores_changed": false
+    },
+    "round81_82": {
+      "new_independent_cards": 0,
+      "stream_chunk_reassembly": "STOP_OR_MERGE/zero-add",
+      "intersectional_subgroup_aggregation": "STOP_OR_MERGE/zero-add",
+      "ocr_meta_reasoning": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false,
+      "active_pending_strict_dedup": 0
     }
   },
   "protocol_pending_notes": [
     {
       "round": "Round81",
       "id": "STREAM-CHUNK-REASSEMBLY",
-      "status": "pending_strict_dedup",
-      "decision": "not_scored",
-      "reason": "Stream chunk reassembly JSON has not received a strict literature-dedup report. Preserve missing and do not create a card or score."
+      "status": "resolved_zero_add",
+      "decision": "STOP_OR_MERGE/zero-add",
+      "reason": "Stream chunk reassembly JSON has not received a strict literature-dedup report. Preserve missing and do not create a card or score.",
+      "resolved_round": "Round81-82"
     }
   ]
 }
