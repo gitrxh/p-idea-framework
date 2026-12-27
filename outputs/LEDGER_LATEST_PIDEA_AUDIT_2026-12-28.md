@@ -439,3 +439,8 @@
 ## APP-SD12 grain and denominator witness
 - APP-SD12 is an existing application grain/denominator evidence refinement. Naive row-rate fails mixed and missing-grain holdouts, while grain-witness correctness/flag=1.0.
 - Keep as protocol evidence only. No IQ or Evidence Completion upgrade.
+
+
+## VS5-10 per-task reward normalization
+- VS5-10 is an existing-card refinement. Argmax reversal is 0% across raw/global/per-task normalization; only fixed normalized-gain threshold budget gating changes allocation.
+           - The claim is narrowed to threshold-based gating. No IQ or Evidence Completion upgrade is made.

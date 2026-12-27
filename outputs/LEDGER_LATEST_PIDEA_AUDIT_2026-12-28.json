@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 171,
+    "zero_add_note_count": 172,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1730,6 +1730,12 @@
       "id": "APP-SD12-GRAIN-DENOMINATOR-WITNESS",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Existing application grain/denominator card evidence refinement. Across 10×1000 CPU cases with mixed user/session, event/session and missing-grain holdouts, naive row-rate is wrong while grain-witness correctness/flag is 1.0; row-count-only fails under missing grain. Keep as protocol evidence only with no IQ/EC upgrade."
+    },
+    {
+      "round": "VS5-10",
+      "id": "VS5-10-PER-TASK-REWARD-NORMALIZATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing reward-normalization card refinement. Across 50×1000 synthetic scale shifts, raw/global/per-task argmax is unchanged=0% reversal. Differences appear only under fixed normalized-gain threshold budget gating: deep allocation raw/global/per-task=10.69/25.00%, 92.68/52.20% and 95.78/95.78%, with utility following allocation. Broad preference-reversal claim is unsupported; keep the narrow threshold-gating protocol with no IQ upgrade."
     }
   ],
   "latest_update": {
@@ -2472,6 +2478,12 @@
       "new_independent_cards": 0,
       "decision": "STOP_OR_MERGE/zero-add",
       "evidence_update": "existing grain/denominator application card",
+      "scores_changed": false
+    },
+    "vs5_10_reward_normalization": {
+      "new_independent_cards": 0,
+      "decision": "STOP_OR_MERGE/zero-add",
+      "narrowed_claim": "threshold-based budget gating",
       "scores_changed": false
     }
   },
