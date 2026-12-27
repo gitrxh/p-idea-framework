@@ -355,9 +355,7 @@
         "status": {
           "enum": [
             "missing",
-            "rated",
-            "partial",
-            "blocked"
+            "rated"
           ]
         },
         "score": {

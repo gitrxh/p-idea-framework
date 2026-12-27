@@ -50,7 +50,9 @@ GATES = [
     "artifact_controls", "reproducibility",
 ]
 GATE_VALUES = {"pass", "partial", "fail", "unknown"}
-CRITICAL_GATES = set(GATES) - {"nearest_prior_map"}
+# Novelty grounding is a hard gate. A missing nearest-prior map can otherwise
+# let a high novelty number pass through without traceable comparison evidence.
+CRITICAL_GATES = set(GATES)
 REQUIRED_CARD_FIELDS = {
     "id", "title", "claim", "closest_prior", "novelty", "dimensions", "gates", "scope",
 }
@@ -59,6 +61,11 @@ DIMENSION_FIELDS = tuple(name for name in WEIGHTS if name != "novelty") + ("valu
 
 def _number(value: Any, default: float = 0.0) -> float:
     return float(value) if isinstance(value, (int, float)) and not isinstance(value, bool) else default
+
+
+def _strict_bool(value: Any) -> bool:
+    """Read only real booleans as true/false."""
+    return value if isinstance(value, bool) else False
 
 
 def validate_card(card: Any) -> list[str]:
@@ -103,6 +110,16 @@ def validate_card(card: Any) -> list[str]:
     scope = card.get("scope")
     if "scope" in card and not isinstance(scope, dict):
         errors.append("scope must be an object")
+    elif isinstance(scope, dict):
+        for name in ("model_families", "task_families", "independent_dimensions"):
+            if name in scope and (not isinstance(scope[name], (int, float)) or isinstance(scope[name], bool)):
+                errors.append(f"scope.{name} must be numeric")
+        for name in ("independent_holdout", "causal_intervention", "strong_baseline"):
+            if name in scope and not isinstance(scope[name], bool):
+                errors.append(f"scope.{name} must be boolean")
+    novelty_obj = card.get("novelty")
+    if isinstance(novelty_obj, dict) and "status" in novelty_obj and novelty_obj["status"] not in {"missing", "rated"}:
+        errors.append("novelty.status must be missing or rated")
     idea_type = card.get("idea_type")
     execution_mode = card.get("execution_mode")
     if idea_type is not None and idea_type not in {"research", "application"}:
@@ -200,9 +217,9 @@ def _scope_flags(scope: dict[str, Any]) -> dict[str, bool]:
         "two_model_families": int(_number(scope.get("model_families"))) >= 2,
         "two_task_families": int(_number(scope.get("task_families"))) >= 2,
         "third_independent_dimension": int(_number(scope.get("independent_dimensions"))) >= 3,
-        "independent_holdout": bool(scope.get("independent_holdout", False)),
-        "causal_intervention": bool(scope.get("causal_intervention", False)),
-        "strong_baseline": bool(scope.get("strong_baseline", False)),
+        "independent_holdout": _strict_bool(scope.get("independent_holdout", False)),
+        "causal_intervention": _strict_bool(scope.get("causal_intervention", False)),
+        "strong_baseline": _strict_bool(scope.get("strong_baseline", False)),
     }
 
 
@@ -299,6 +316,31 @@ def _dual_axis_scores(card: dict[str, Any], novelty: int, gates: dict[str, str])
         "reproducibility": _gate_component(gates, "reproducibility"),
     }
     evidence_raw, evidence_conservative, evidence_details = _axis_from_components(evidence_components, EVIDENCE_COMPLETION_WEIGHTS)
+    def axis_status(details: dict[str, Any]) -> str:
+        rated_weight = sum(float(cell["weight"]) for cell in details.values() if cell.get("status") == "rated")
+        if rated_weight <= 0:
+            return "missing"
+        if rated_weight < 100:
+            return "partial"
+        return "complete"
+    evidence_gate_states = [gates[name] for name in ("causal_intervention", "independent_holdout", "negative_control", "artifact_controls", "reproducibility")]
+    if any(state in {"fail", "unknown"} for state in evidence_gate_states):
+        evidence_gate_status = "blocked"
+    elif any(state == "partial" for state in evidence_gate_states):
+        evidence_gate_status = "partial"
+    else:
+        evidence_gate_status = "complete"
+    evidence_score_status = axis_status(evidence_details)
+    if evidence_score_status != "missing" and evidence_gate_status in {"blocked", "partial"}:
+        evidence_score_status = evidence_gate_status
+    for name, gate_name in {
+        "causal_intervention": "causal_intervention",
+        "independent_holdout": "independent_holdout",
+        "negative_control": "negative_control",
+        "artifact_controls": "artifact_controls",
+        "reproducibility": "reproducibility",
+    }.items():
+        evidence_details[name]["source_gate_status"] = gates[gate_name]
     return {
         # Quality is reported as the evidence-conditioned raw axis so an
         # unfinished experiment does not silently become a low-quality idea.
@@ -307,10 +349,13 @@ def _dual_axis_scores(card: dict[str, Any], novelty: int, gates: dict[str, str])
         "idea_quality_raw_score": quality_raw,
         "idea_quality_conservative_score": quality_conservative,
         "idea_quality_coverage": round(sum(v["weight"] for v in quality_details.values() if v["status"] == "rated") / 100.0, 3),
+        "idea_quality_score_status": axis_status(quality_details),
         "idea_quality_details": quality_details,
         "evidence_completion_score": evidence_conservative,
         "evidence_completion_raw_score": evidence_raw,
         "evidence_completion_coverage": round(sum(v["weight"] for v in evidence_details.values() if v["status"] == "rated") / 100.0, 3),
+        "evidence_completion_score_status": evidence_score_status,
+        "evidence_gate_status": evidence_gate_status,
         "evidence_completion_details": evidence_details,
     }
 
@@ -369,13 +414,14 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
     # The v0.3 primary axes govern the oral gate. The legacy composite is
     # retained as a diagnostic and must not silently veto a two-axis decision.
     oral_requirements = novelty >= 7 and (idea_quality is None or idea_quality >= 85) and (evidence_completion is None or evidence_completion >= 85) and all_pass and broad_scope and all(flags[k] for k in ("independent_holdout", "causal_intervention", "strong_baseline"))
+    mechanism_blocked = any(gates[g] in {"fail", "unknown"} for g in ("mechanism_causality", "causal_intervention", "falsifiability"))
     if gates["duplicate_check"] == "fail":
         status = "STOP_OR_MERGE"
-    elif idea_quality is not None and idea_quality >= 70 and evidence_completion is not None and evidence_completion < 55:
+    elif idea_quality is not None and idea_quality >= 70 and evidence_completion is not None and evidence_completion < 55 and not mechanism_blocked:
         status = "IDEA_PROMISING_EVIDENCE_MISSING"
     elif conservative <= 40:
         status = "STOP_OR_MERGE"
-    elif evidence_completion is not None and evidence_completion >= 70 and idea_quality is not None and idea_quality < 55:
+    elif evidence_completion is not None and evidence_completion >= 70 and idea_quality is not None and idea_quality < 55 and not (critical_fail or critical_unknown):
         status = "EVIDENCE_READY"
     elif idea_quality is not None and idea_quality >= 70 and evidence_completion is not None and evidence_completion >= 70 and (critical_fail or critical_unknown or not all_pass):
         status = "HIGH_SCORE_BLOCKED"
@@ -394,22 +440,31 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
     failed_gates = [gate for gate, value in gates.items() if value == "fail"]
     unknown_gates = [gate for gate, value in gates.items() if value == "unknown"]
     partial_gates = [gate for gate, value in gates.items() if value == "partial"]
+    novelty_grounding_status = gates["nearest_prior_map"]
+    novelty_grounding_blocked = novelty_grounding_status in {"fail", "unknown"}
+    # A missing prior map is a novelty-grounding blocker once an idea has a
+    # high-quality signal. Keep low-score cards compatible with the legacy
+    # audit, while preventing a promising/high-score card from hiding this
+    # specific gap among non-blocking diagnostics.
+    high_signal = conservative >= 70 or (idea_quality is not None and idea_quality >= 70)
     # Expose concrete evidence gaps so HIGH_SCORE_BLOCKED is actionable.
-    # Only critical gates can block a status. nearest_prior_map is retained in
-    # the audit lists, but its unknown state does not independently trigger a
-    # status block under the protocol.
     blocking_gates = [
         gate for gate in GATES
         if gate in CRITICAL_GATES and (gate in failed_gates or gate in unknown_gates)
     ]
+    if novelty_grounding_blocked and high_signal and "nearest_prior_map" not in blocking_gates:
+        blocking_gates.append("nearest_prior_map")
     return status, {
         "score_band": "low" if conservative < 55 else "moderate" if conservative < 70 else "high" if conservative < 85 else "very_high",
         "evidence_band": "sparse" if not flags["independent_holdout"] else "complete" if all_pass else "developing",
         "gate_band": "failed" if critical_fail else "complete" if all_pass else "partial",
         "critical_fail": critical_fail, "critical_unknown": critical_unknown, "all_gates_pass": all_pass,
+        "mechanism_blocked": mechanism_blocked,
         "failed_gates": failed_gates, "unknown_gates": unknown_gates,
         "partial_gates": partial_gates, "blocking_gates": blocking_gates,
         "blocking_gate_count": len(blocking_gates),
+        "novelty_grounding_status": novelty_grounding_status,
+        "novelty_grounding_blocked": novelty_grounding_blocked,
         "broad_scope": broad_scope, "oral_bp_requirements_met": oral_requirements,
         "scope_flags": flags,
     }
@@ -440,13 +495,21 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
     layers["score_quality"] = "novelty_only_unvalidated" if novelty_only else "mixed_or_evidence_rated"
     layers["primary_axes"] = {
         "idea_quality_score": dual_axis["idea_quality_score"],
+        "idea_quality_score_status": dual_axis["idea_quality_score_status"],
         "evidence_completion_score": dual_axis["evidence_completion_score"],
+        "evidence_completion_score_status": dual_axis["evidence_completion_score_status"],
+        "evidence_gate_status": dual_axis["evidence_gate_status"],
         "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility.",
     }
     result: dict[str, Any] = {
         "protocol": VERSION, "id": card.get("id"), "title": card.get("title"),
         "stage": card.get("stage", "idea"),
         "p_accept_innovation": {"score_0_10": novelty, **novelty_meta},
+        "score_scale": {
+            "idea_quality": {"min": 0, "max": 100, "unit": "percent", "interpretation": "descriptive ordinal score"},
+            "evidence_completion": {"min": 0, "max": 100, "unit": "percent", "interpretation": "descriptive completion score"},
+            "n0_innovation": {"min": 0, "max": 10, "unit": "points", "percent_equivalent": True},
+        },
         "idea_score": round(conservative_score, 2), "raw_score": round(raw_score, 2),
         "conservative_score": round(conservative_score, 2), "coverage": round(coverage, 3),
         "legacy_composite": {"idea_score": round(conservative_score, 2), "raw_score": round(raw_score, 2), "coverage": round(coverage, 3), "note": "Compatibility composite. Do not use as the sole primary ranking."},
@@ -454,10 +517,13 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
         "idea_quality_raw_score": dual_axis["idea_quality_raw_score"],
         "idea_quality_conservative_score": dual_axis["idea_quality_conservative_score"],
         "idea_quality_coverage": dual_axis["idea_quality_coverage"],
+        "idea_quality_score_status": dual_axis["idea_quality_score_status"],
         "idea_quality_details": dual_axis["idea_quality_details"],
         "evidence_completion_score": dual_axis["evidence_completion_score"],
         "evidence_completion_raw_score": dual_axis["evidence_completion_raw_score"],
         "evidence_completion_coverage": dual_axis["evidence_completion_coverage"],
+        "evidence_completion_score_status": dual_axis["evidence_completion_score_status"],
+        "evidence_gate_status": dual_axis["evidence_gate_status"],
         "evidence_completion_details": dual_axis["evidence_completion_details"],
         "status": status, "status_layers": layers, "dimensions": details,
         "gates": gates, "scope": card.get("scope", {}) or {},

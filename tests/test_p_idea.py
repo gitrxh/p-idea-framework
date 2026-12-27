@@ -78,6 +78,35 @@ class PIdeaTests(unittest.TestCase):
         self.assertEqual(result["idea_quality_details"]["mechanism"]["status"], "invalid")
         self.assertNotIn("mechanism", [k for k, v in result["idea_quality_details"].items() if v["status"] == "rated"])
 
+    def test_axis_status_metadata_distinguishes_missing_from_zero(self):
+        result = p_idea.score_card(p_idea.template(), include_sensitivity=False)
+        self.assertEqual(result["idea_quality_score_status"], "partial")
+        self.assertEqual(result["evidence_completion_score_status"], "missing")
+        self.assertEqual(result["status_layers"]["primary_axes"]["evidence_completion_score_status"], "missing")
+
+    def test_partial_evidence_gate_is_not_called_complete(self):
+        value = card()
+        value["gates"] = {gate: "pass" for gate in p_idea.GATES}
+        value["gates"]["independent_holdout"] = "partial"
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertEqual(result["evidence_gate_status"], "partial")
+        self.assertEqual(result["evidence_completion_score_status"], "partial")
+        self.assertEqual(result["evidence_completion_details"]["independent_holdout"]["source_gate_status"], "partial")
+
+    def test_high_signal_missing_prior_map_is_a_novelty_grounding_blocker(self):
+        value = card()
+        value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 2}
+        for key in p_idea.WEIGHTS:
+            if key != "novelty":
+                value["dimensions"][key] = {"status": "rated", "score": 5, "evidence": ["e"]}
+        value["dimensions"]["value"] = {"status": "rated", "score": 5, "evidence": ["e"]}
+        value["gates"] = {gate: "pass" for gate in p_idea.GATES}
+        value["gates"]["nearest_prior_map"] = "unknown"
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertEqual(result["status"], "HIGH_SCORE_BLOCKED")
+        self.assertTrue(result["status_layers"]["novelty_grounding_blocked"])
+        self.assertIn("nearest_prior_map", result["status_layers"]["blocking_gates"])
+
     def test_application_card_requires_code_only_audit_contract(self):
         value = card(idea_type="application", execution_mode="code_only")
         result = p_idea.score_card(value)
@@ -109,6 +138,10 @@ class PIdeaTests(unittest.TestCase):
         value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 1}
         for key, score in {"mechanism": 4, "falsifiability": 4, "value": 4, "feasibility": 4}.items():
             value["dimensions"][key] = {"status": "rated", "score": score, "evidence": ["idea-level justification"]}
+        # The idea-quality/evidence-separation assertion assumes the causal
+        # mechanism itself is specified. Other evidence gates remain missing.
+        for gate in ("mechanism_causality", "causal_intervention", "falsifiability"):
+            value["gates"][gate] = "pass"
         result = p_idea.score_card(value)
         self.assertGreaterEqual(result["idea_quality_score"], 70)
         self.assertLess(result["evidence_completion_score"], 55)
@@ -152,7 +185,24 @@ class PIdeaTests(unittest.TestCase):
         value["gates"]["nearest_prior_map"] = "unknown"
         result = p_idea.score_card(value)
         self.assertIn("nearest_prior_map", result["status_layers"]["unknown_gates"])
-        self.assertNotIn("nearest_prior_map", result["status_layers"]["blocking_gates"])
+        self.assertIn("nearest_prior_map", result["status_layers"]["blocking_gates"])
+
+    def test_string_false_scope_value_is_invalid_and_not_true(self):
+        value = card()
+        value["scope"]["independent_holdout"] = "false"
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertFalse(result["input_validation"]["valid"])
+        self.assertFalse(result["status_layers"]["scope_flags"]["independent_holdout"])
+
+    def test_mechanism_failure_blocks_promising_label(self):
+        value = p_idea.template()
+        value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 1}
+        for key, score in {"mechanism": 4, "falsifiability": 4, "value": 4, "feasibility": 4}.items():
+            value["dimensions"][key] = {"status": "rated", "score": score, "evidence": ["idea-level justification"]}
+        value["gates"]["mechanism_causality"] = "fail"
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertNotEqual(result["status"], "IDEA_PROMISING_EVIDENCE_MISSING")
+        self.assertTrue(result["status_layers"]["mechanism_blocked"])
 
     def test_oral_candidate_requires_every_hard_gate_and_scope(self):
         value = card()
@@ -189,6 +239,8 @@ class PIdeaTests(unittest.TestCase):
             payload = json.loads(output.read_text(encoding="utf-8"))
             self.assertTrue(payload["score_is_not_p_accept"])
             self.assertIn("weight_sensitivity", payload)
+            self.assertEqual(payload["score_scale"]["idea_quality"]["max"], 100)
+            self.assertEqual(payload["score_scale"]["evidence_completion"]["unit"], "percent")
 
     def test_load_cards_accepts_ledger_envelope(self):
         value = {"protocol": "ledger adapter", "cards": [card(id="wrapped")], "ledger_diagnostics": {"n_cards": 1}}
