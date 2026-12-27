@@ -465,3 +465,8 @@
 ## BATCH-001 GNS adaptive batch
 - BATCH-001 is recorded separately as `PROVISIONAL_CPU_ONLY` with IQ=68 and EC=22. Adaptive batching helps under nonstationary noise but fixed large batch is a strong stationary counterexample.
 - The claim is narrowed to token-budget-matched adaptive batching under nonstationary noise. Main scores remain unchanged and no BP/Oral upgrade is allowed.
+
+
+## VS3-08 and BATCH-003 curvature control
+- VS3-08 is an existing calibration refinement: cluster-aware shrink improves a diagnostic error but worsens Brier and leaves accuracy unchanged, so the remedy is not promoted.
+- BATCH-003 is `PROVISIONAL_CPU_ONLY` with IQ=66 and EC=20. Layerwise curvature helps only under heterogeneous curvature, while equal-curvature is a strong counterexample. Main scores remain unchanged.

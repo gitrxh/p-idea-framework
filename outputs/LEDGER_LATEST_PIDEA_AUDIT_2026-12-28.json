@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 178,
+    "zero_add_note_count": 179,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -78,7 +78,7 @@
     },
     "status_count_policy": "status_counts is novelty-ranking status. systems_watch_status_counts includes APP-EVAL-CACHE as a narrow systems watch.",
     "protocol_pending_note_count": 2,
-    "provisional_cpu_only_count": 2
+    "provisional_cpu_only_count": 3
   },
   "rows": [
     {
@@ -1772,6 +1772,12 @@
       "id": "VS3-07-SEMANTIC-TOOL-DEDUP",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Existing-card refinement with narrowed claim. Naive semantic dedup sequence errors are 45.00%/45.16%, no-dedup idempotent overexecution is 54.996%/54.84%, and typed contract is 0/0. Broad harm is unsupported; retain only the contract-dependent dedup protocol."
+    },
+    {
+      "round": "VS3-08",
+      "id": "VS3-08-DELEGATED-CONFIDENCE-LAUNDERING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing correlated-evaluator/calibration refinement. Shared error is .3/.8 on development/holdout; naive high-confidence wrong is 5.66%/15.48% with mean wrong confidence .792/.816. Cluster-aware shrink reduces calibration error to .03/0% but worsens Brier .1135→.1249 and .1492→.1720 with unchanged accuracy. The proposed remedy is not supported."
     }
   ],
   "latest_update": {
@@ -2556,6 +2562,20 @@
         "reverse-GNS control",
         "learned optimizer or transformer"
       ]
+    },
+    "vs3_08_batch003": {
+      "new_independent_cards": 0,
+      "vs3_08": "STOP_OR_MERGE/zero-add",
+      "batch003_provisional_idea_quality": 66,
+      "batch003_provisional_evidence_completion": 20,
+      "batch003_status": "PROVISIONAL_CPU_ONLY",
+      "main_score_table_changed": false,
+      "major_or_best_paper": false,
+      "next_minimal_validation": [
+        "learned optimizer",
+        "heterogeneous task holdout",
+        "equal-curvature negative control"
+      ]
     }
   },
   "protocol_pending_notes": [
@@ -2660,6 +2680,21 @@
         "reverse_gns_control",
         "learned_optimizer_or_transformer",
         "cross_task_external_validity"
+      ],
+      "major_or_best_paper": false
+    },
+    {
+      "round": "BATCH-003",
+      "id": "BATCH-003-HESSIAN-TRACE-LAYERWISE-LR",
+      "idea_quality_score": 66,
+      "evidence_completion_score": 20,
+      "status": "PROVISIONAL_CPU_ONLY",
+      "reason": "100-seed 2D quadratic. Heterogeneous curvature (1,100) makes global LR=.05 diverge while layerwise inverse-curvature loss=6e-7; equal curvature (10,10) makes global=3.15e-7 better than layerwise=5.86e-7. AdaHessian and curvature-aware optimization directly cover the broad family.",
+      "blocking_gates": [
+        "learned_optimizer",
+        "heterogeneous_task_holdout",
+        "equal_curvature_negative_control",
+        "cross_model_external_validity"
       ],
       "major_or_best_paper": false
     }
