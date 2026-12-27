@@ -224,6 +224,16 @@ class PIdeaTests(unittest.TestCase):
         self.assertIn("independent_holdout", result["status_layers"]["blocking_gates"])
         self.assertIn("strong_baseline", result["status_layers"]["blocking_gates"])
 
+    def test_moderate_quality_is_observe_when_legacy_composite_is_low(self):
+        value = card()
+        value["novelty"]["core"] = {"new_problem": 1, "new_paradigm": 0, "insight": 2, "new_scenario": 1, "new_algorithm": 0}
+        for key, score in {"mechanism": 3.5, "falsifiability": 3.5, "value": 3, "feasibility": 4}.items():
+            value["dimensions"][key] = {"status": "rated", "score": score, "evidence": ["idea-level rationale"]}
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertGreaterEqual(result["idea_quality_score"], 55)
+        self.assertLessEqual(result["conservative_score"], 40)
+        self.assertEqual(result["status"], "OBSERVE")
+
     def test_gate_audit_separates_unknown_partial_and_failed(self):
         value = card()
         value["gates"] = {gate: "pass" for gate in p_idea.GATES}

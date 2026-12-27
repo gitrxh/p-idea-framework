@@ -508,7 +508,12 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
         # “promising but blocked” and “merge/stop”.
         status = "HIGH_SCORE_BLOCKED"
     elif conservative <= 40:
-        status = "STOP_OR_MERGE"
+        # The legacy composite treats every missing evidence cell as zero. Do
+        # not let that diagnostic veto a moderately credible idea. Keep truly
+        # weak ideas in STOP_OR_MERGE, while ideas with an independently
+        # assessed quality axis of at least 55 remain OBSERVE until evidence
+        # improves.
+        status = "OBSERVE" if idea_quality is not None and idea_quality >= 55 else "STOP_OR_MERGE"
     elif evidence_completion is not None and evidence_completion >= 70 and idea_quality is not None and idea_quality < 55 and not (critical_fail or critical_unknown):
         status = "EVIDENCE_READY"
     elif idea_quality is not None and idea_quality >= 70 and evidence_completion is not None and evidence_completion >= 70 and (critical_fail or critical_unknown or not all_pass):

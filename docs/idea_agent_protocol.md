@@ -86,6 +86,10 @@ audit trail.
   failed or unknown.
 - `STOP_OR_MERGE` means the card is invalid, duplicated, or too weak to continue.
 
+The legacy composite is diagnostic. When it is low only because evidence cells
+are missing, a card with `idea_quality_score >= 55` remains `OBSERVE` instead of
+being silently stopped.
+
 The agent output includes `analysis`, `score_input`, and `score_result` so a
 reviewer can audit every judgment. A result is never a paper acceptance
 prediction. The current ICLR public-review calibration measures alignment with
