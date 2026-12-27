@@ -28,6 +28,9 @@ P-Idea 不输出完整论文的 `P(Accept)`。只有形成完整论文并准备�
 - `p_accept_innovation.score_0_10` 只代表 P-Accept 的创新性分量。它不是接收概率。
 - `raw_score` 在已有评分权重上归一化，`coverage` 是被 `rated` 字段覆盖的权重比例。
 - `conservative_score` 把缺失项按零计入总分，`idea_score` 是其兼容别名。
+- 当前主报告使用双轴。`idea_quality_score` 衡量 novelty、机制、可证伪性、理论/应用价值和可行性，使用已评分质量维度的 raw 轴，不因为实验尚未完成而自动压低。`idea_quality_coverage` 和 `idea_quality_conservative_score` 记录质量字段缺失。`evidence_completion_score` 衡量 evidence readiness、breadth、baseline、因果干预、独立留出、负控、伪影控制和可复现性。
+- `idea_score/raw_score/conservative_score/coverage` 保留为 `legacy_composite` 兼容字段，不能作为唯一主排序。
+- 双轴状态会区分 `IDEA_PROMISING_EVIDENCE_MISSING`、`EVIDENCE_READY`、`HIGH_SCORE_BLOCKED` 和 `STOP_OR_MERGE`。
 - `status: missing` 与 `status: rated, score: 0` 含义不同。前者不计入 `raw_score` 的分母，后者是有证据的零分并计入覆盖率。
 - 越界或非数值的 `status: rated` 会在输出中标成 `invalid`，不计入 `coverage`，便于修复输入卡片。
 - 每个非零分数应附 `evidence`。没有证据时保留 `missing`，不要用零分掩盖缺失。

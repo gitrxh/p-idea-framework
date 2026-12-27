@@ -200,6 +200,10 @@
         },
         "feasibility": {
           "$ref": "#/$defs/dimension"
+        },
+        "value": {
+          "$ref": "#/$defs/dimension",
+          "description": "Theoretical or application value. Keep separate from safety/evaluation value."
         }
       }
     },

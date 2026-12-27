@@ -88,6 +88,17 @@ class PIdeaTests(unittest.TestCase):
         self.assertEqual(result["execution_mode"], "code_only")
         self.assertEqual(result["application_audit"]["runnable_script"]["path"], "scripts/run.py")
 
+    def test_dual_axis_keeps_idea_quality_separate_from_missing_evidence(self):
+        value = p_idea.template()
+        value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 1}
+        for key, score in {"mechanism": 4, "falsifiability": 4, "value": 4, "feasibility": 4}.items():
+            value["dimensions"][key] = {"status": "rated", "score": score, "evidence": ["idea-level justification"]}
+        result = p_idea.score_card(value)
+        self.assertGreaterEqual(result["idea_quality_score"], 70)
+        self.assertLess(result["evidence_completion_score"], 55)
+        self.assertEqual(result["status"], "IDEA_PROMISING_EVIDENCE_MISSING")
+        self.assertIn("legacy_composite", result)
+
     def test_alias_causal_intervention_keeps_old_cards_usable(self):
         value = card(gates={"causal_intervention": "pass"})
         result = p_idea.score_card(value)

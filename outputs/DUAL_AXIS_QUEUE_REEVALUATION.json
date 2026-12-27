@@ -1,0 +1,3422 @@
+{
+  "protocol": "P-Idea v0.3 dual-axis",
+  "score_is_not_p_accept": true,
+  "provenance": {
+    "source_files": [
+      "examples\\current_queue_cards.json"
+    ],
+    "occurrences": 14,
+    "unique_ids": 14,
+    "incomplete_selected_ids": [],
+    "selection_policy": "single input"
+  },
+  "items": [
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "contamination_matched_gain_controls",
+      "title": "Matched-gain controls for contamination identifiability",
+      "stage": "pilot",
+      "p_accept_innovation": {
+        "score_0_10": 7,
+        "route": "strict_novelty_ruler",
+        "base": 7.0,
+        "penalty": 0.0
+      },
+      "idea_score": 72.5,
+      "raw_score": 72.5,
+      "conservative_score": 72.5,
+      "coverage": 1.0,
+      "legacy_composite": {
+        "idea_score": 72.5,
+        "raw_score": 72.5,
+        "coverage": 1.0,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 72.94,
+      "idea_quality_raw_score": 72.94,
+      "idea_quality_conservative_score": 62.0,
+      "idea_quality_coverage": 0.85,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 7.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 77.0,
+      "evidence_completion_raw_score": 77.0,
+      "evidence_completion_coverage": 1.0,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "HIGH_SCORE_BLOCKED",
+      "status_layers": {
+        "score_band": "high",
+        "evidence_band": "sparse",
+        "gate_band": "partial",
+        "critical_fail": false,
+        "critical_unknown": false,
+        "all_gates_pass": false,
+        "failed_gates": [],
+        "unknown_gates": [],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline",
+          "artifact_controls"
+        ],
+        "blocking_gates": [],
+        "blocking_gate_count": 0,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": true,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": true,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 72.94,
+          "evidence_completion_score": 77.0,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 7,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 1
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "pass",
+        "causal_intervention": "pass",
+        "falsifiability": "pass",
+        "negative_control": "pass",
+        "independent_holdout": "partial",
+        "cross_task_external_validity": "partial",
+        "strong_baseline": "partial",
+        "artifact_controls": "partial",
+        "reproducibility": "pass"
+      },
+      "scope": {
+        "model_families": 1,
+        "task_families": 2,
+        "independent_dimensions": 2,
+        "independent_holdout": false,
+        "causal_intervention": true,
+        "strong_baseline": false
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "transfer_neuron_causal_bridge",
+      "title": "Transfer-neuron causal bridge for factual editing",
+      "stage": "idea",
+      "p_accept_innovation": {
+        "score_0_10": 7,
+        "route": "strict_novelty_ruler",
+        "base": 7.0,
+        "penalty": 0.0
+      },
+      "idea_score": 20.5,
+      "raw_score": 68.33,
+      "conservative_score": 20.5,
+      "coverage": 0.3,
+      "legacy_composite": {
+        "idea_score": 20.5,
+        "raw_score": 68.33,
+        "coverage": 0.3,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 67.5,
+      "idea_quality_raw_score": 67.5,
+      "idea_quality_conservative_score": 27.0,
+      "idea_quality_coverage": 0.4,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 7.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 7.5,
+      "evidence_completion_raw_score": 50.0,
+      "evidence_completion_coverage": 0.15,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "STOP_OR_MERGE",
+      "status_layers": {
+        "score_band": "low",
+        "evidence_band": "sparse",
+        "gate_band": "partial",
+        "critical_fail": false,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [],
+        "unknown_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "falsifiability",
+          "artifact_controls",
+          "reproducibility"
+        ],
+        "blocking_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "blocking_gate_count": 6,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": false,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 67.5,
+          "evidence_completion_score": 7.5,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 7,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "partial",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 0,
+        "task_families": 0,
+        "independent_dimensions": 0
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "language_reasoning_routing_collapse",
+      "title": "Language-dependent routing collapse in reasoning",
+      "stage": "idea",
+      "p_accept_innovation": {
+        "score_0_10": 5,
+        "route": "strict_novelty_ruler",
+        "base": 5.0,
+        "penalty": 0.0
+      },
+      "idea_score": 16.5,
+      "raw_score": 55.0,
+      "conservative_score": 16.5,
+      "coverage": 0.3,
+      "legacy_composite": {
+        "idea_score": 16.5,
+        "raw_score": 55.0,
+        "coverage": 0.3,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 57.5,
+      "idea_quality_raw_score": 57.5,
+      "idea_quality_conservative_score": 23.0,
+      "idea_quality_coverage": 0.4,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 7.5,
+      "evidence_completion_raw_score": 50.0,
+      "evidence_completion_coverage": 0.15,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "STOP_OR_MERGE",
+      "status_layers": {
+        "score_band": "low",
+        "evidence_band": "sparse",
+        "gate_band": "partial",
+        "critical_fail": false,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [],
+        "unknown_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "falsifiability",
+          "artifact_controls",
+          "reproducibility"
+        ],
+        "blocking_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "blocking_gate_count": 6,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": false,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 57.5,
+          "evidence_completion_score": 7.5,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 5,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "partial",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 0,
+        "task_families": 0,
+        "independent_dimensions": 0
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "multilingual_confidence_hidden_state",
+      "title": "Multilingual confidence signal in hidden states",
+      "stage": "observe",
+      "p_accept_innovation": {
+        "score_0_10": 4,
+        "route": "strict_novelty_ruler",
+        "base": 4.0,
+        "penalty": 0.0
+      },
+      "idea_score": 28.0,
+      "raw_score": 31.11,
+      "conservative_score": 28.0,
+      "coverage": 0.9,
+      "legacy_composite": {
+        "idea_score": 28.0,
+        "raw_score": 31.11,
+        "coverage": 0.9,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 36.47,
+      "idea_quality_raw_score": 36.47,
+      "idea_quality_conservative_score": 31.0,
+      "idea_quality_coverage": 0.85,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 24.5,
+      "evidence_completion_raw_score": 35.0,
+      "evidence_completion_coverage": 0.7,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "rated",
+          "score": 0.0,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "STOP_OR_MERGE",
+      "status_layers": {
+        "score_band": "low",
+        "evidence_band": "sparse",
+        "gate_band": "failed",
+        "critical_fail": true,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [
+          "mechanism_causality",
+          "independent_holdout"
+        ],
+        "unknown_gates": [
+          "causal_intervention",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "falsifiability",
+          "artifact_controls",
+          "reproducibility"
+        ],
+        "blocking_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "blocking_gate_count": 5,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": false,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 36.47,
+          "evidence_completion_score": 24.5,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 4,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 1
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "fail",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "pass",
+        "independent_holdout": "fail",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "partial",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 1,
+        "task_families": 1,
+        "independent_dimensions": 1
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "cross_modal_task_vector_invariance",
+      "title": "Cross-modal task-vector invariance",
+      "stage": "idea",
+      "p_accept_innovation": {
+        "score_0_10": 6,
+        "route": "strict_novelty_ruler",
+        "base": 6.0,
+        "penalty": 0.0
+      },
+      "idea_score": 17.0,
+      "raw_score": 56.67,
+      "conservative_score": 17.0,
+      "coverage": 0.3,
+      "legacy_composite": {
+        "idea_score": 17.0,
+        "raw_score": 56.67,
+        "coverage": 0.3,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 55.0,
+      "idea_quality_raw_score": 55.0,
+      "idea_quality_conservative_score": 22.0,
+      "idea_quality_coverage": 0.4,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 6.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 2.5,
+      "evidence_completion_raw_score": 50.0,
+      "evidence_completion_coverage": 0.05,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "STOP_OR_MERGE",
+      "status_layers": {
+        "score_band": "low",
+        "evidence_band": "sparse",
+        "gate_band": "partial",
+        "critical_fail": false,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [],
+        "unknown_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline",
+          "artifact_controls"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "falsifiability",
+          "reproducibility"
+        ],
+        "blocking_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline",
+          "artifact_controls"
+        ],
+        "blocking_gate_count": 7,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": false,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 55.0,
+          "evidence_completion_score": 2.5,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 6,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 0,
+        "task_families": 0,
+        "independent_dimensions": 0
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "shared_visual_evidence_subspace",
+      "title": "Shared visual evidence subspace",
+      "stage": "idea",
+      "p_accept_innovation": {
+        "score_0_10": 7,
+        "route": "strict_novelty_ruler",
+        "base": 7.0,
+        "penalty": 0.0
+      },
+      "idea_score": 19.5,
+      "raw_score": 65.0,
+      "conservative_score": 19.5,
+      "coverage": 0.3,
+      "legacy_composite": {
+        "idea_score": 19.5,
+        "raw_score": 65.0,
+        "coverage": 0.3,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 62.5,
+      "idea_quality_raw_score": 62.5,
+      "idea_quality_conservative_score": 25.0,
+      "idea_quality_coverage": 0.4,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 7.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 2.5,
+      "evidence_completion_raw_score": 50.0,
+      "evidence_completion_coverage": 0.05,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "STOP_OR_MERGE",
+      "status_layers": {
+        "score_band": "low",
+        "evidence_band": "sparse",
+        "gate_band": "partial",
+        "critical_fail": false,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [],
+        "unknown_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline",
+          "artifact_controls"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "falsifiability",
+          "reproducibility"
+        ],
+        "blocking_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline",
+          "artifact_controls"
+        ],
+        "blocking_gate_count": 7,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": false,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 62.5,
+          "evidence_completion_score": 2.5,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 7,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "unknown",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 0,
+        "task_families": 0,
+        "independent_dimensions": 0
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "entity_attribute_binding_loop",
+      "title": "Entity–attribute binding loop",
+      "stage": "idea",
+      "p_accept_innovation": {
+        "score_0_10": 7,
+        "route": "strict_novelty_ruler",
+        "base": 7.0,
+        "penalty": 0.0
+      },
+      "idea_score": 20.5,
+      "raw_score": 68.33,
+      "conservative_score": 20.5,
+      "coverage": 0.3,
+      "legacy_composite": {
+        "idea_score": 20.5,
+        "raw_score": 68.33,
+        "coverage": 0.3,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 67.5,
+      "idea_quality_raw_score": 67.5,
+      "idea_quality_conservative_score": 27.0,
+      "idea_quality_coverage": 0.4,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 7.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 7.5,
+      "evidence_completion_raw_score": 50.0,
+      "evidence_completion_coverage": 0.15,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "STOP_OR_MERGE",
+      "status_layers": {
+        "score_band": "low",
+        "evidence_band": "sparse",
+        "gate_band": "partial",
+        "critical_fail": false,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [],
+        "unknown_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "falsifiability",
+          "artifact_controls",
+          "reproducibility"
+        ],
+        "blocking_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "blocking_gate_count": 6,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": false,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 67.5,
+          "evidence_completion_score": 7.5,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 7,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "partial",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 0,
+        "task_families": 0,
+        "independent_dimensions": 0
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "cot_cross_language_causal_faithfulness",
+      "title": "Cross-language causal faithfulness of chain of thought",
+      "stage": "idea",
+      "p_accept_innovation": {
+        "score_0_10": 5,
+        "route": "strict_novelty_ruler",
+        "base": 5.0,
+        "penalty": 0.0
+      },
+      "idea_score": 16.5,
+      "raw_score": 55.0,
+      "conservative_score": 16.5,
+      "coverage": 0.3,
+      "legacy_composite": {
+        "idea_score": 16.5,
+        "raw_score": 55.0,
+        "coverage": 0.3,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 57.5,
+      "idea_quality_raw_score": 57.5,
+      "idea_quality_conservative_score": 23.0,
+      "idea_quality_coverage": 0.4,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 7.5,
+      "evidence_completion_raw_score": 50.0,
+      "evidence_completion_coverage": 0.15,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "STOP_OR_MERGE",
+      "status_layers": {
+        "score_band": "low",
+        "evidence_band": "sparse",
+        "gate_band": "partial",
+        "critical_fail": false,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [],
+        "unknown_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "falsifiability",
+          "artifact_controls",
+          "reproducibility"
+        ],
+        "blocking_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "blocking_gate_count": 6,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": false,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 57.5,
+          "evidence_completion_score": 7.5,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 5,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "partial",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 0,
+        "task_families": 0,
+        "independent_dimensions": 0
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "refusal_cross_lingual_asymmetry",
+      "title": "Cross-lingual refusal asymmetry",
+      "stage": "pilot",
+      "p_accept_innovation": {
+        "score_0_10": 5,
+        "route": "strict_novelty_ruler",
+        "base": 5.0,
+        "penalty": 0.0
+      },
+      "idea_score": 34.5,
+      "raw_score": 38.33,
+      "conservative_score": 34.5,
+      "coverage": 0.9,
+      "legacy_composite": {
+        "idea_score": 34.5,
+        "raw_score": 38.33,
+        "coverage": 0.9,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 42.35,
+      "idea_quality_raw_score": 42.35,
+      "idea_quality_conservative_score": 36.0,
+      "idea_quality_coverage": 0.85,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 23.5,
+      "evidence_completion_raw_score": 33.57,
+      "evidence_completion_coverage": 0.7,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "rated",
+          "score": 0.0,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "STOP_OR_MERGE",
+      "status_layers": {
+        "score_band": "low",
+        "evidence_band": "sparse",
+        "gate_band": "failed",
+        "critical_fail": true,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [
+          "mechanism_causality",
+          "independent_holdout"
+        ],
+        "unknown_gates": [
+          "causal_intervention",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "negative_control",
+          "artifact_controls",
+          "reproducibility"
+        ],
+        "blocking_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "blocking_gate_count": 5,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": false,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 42.35,
+          "evidence_completion_score": 23.5,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 5,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 1
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "fail",
+        "causal_intervention": "unknown",
+        "falsifiability": "pass",
+        "negative_control": "partial",
+        "independent_holdout": "fail",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "partial",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 1,
+        "task_families": 1,
+        "independent_dimensions": 1
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "data_order_lag_response_matrix",
+      "title": "Data-order lag and mixture response matrix",
+      "stage": "idea",
+      "p_accept_innovation": {
+        "score_0_10": 6,
+        "route": "strict_novelty_ruler",
+        "base": 6.0,
+        "penalty": 0.0
+      },
+      "idea_score": 17.0,
+      "raw_score": 56.67,
+      "conservative_score": 17.0,
+      "coverage": 0.3,
+      "legacy_composite": {
+        "idea_score": 17.0,
+        "raw_score": 56.67,
+        "coverage": 0.3,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 55.0,
+      "idea_quality_raw_score": 55.0,
+      "idea_quality_conservative_score": 22.0,
+      "idea_quality_coverage": 0.4,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 6.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 7.5,
+      "evidence_completion_raw_score": 50.0,
+      "evidence_completion_coverage": 0.15,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "STOP_OR_MERGE",
+      "status_layers": {
+        "score_band": "low",
+        "evidence_band": "sparse",
+        "gate_band": "partial",
+        "critical_fail": false,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [],
+        "unknown_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "falsifiability",
+          "artifact_controls",
+          "reproducibility"
+        ],
+        "blocking_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline"
+        ],
+        "blocking_gate_count": 6,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": false,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 55.0,
+          "evidence_completion_score": 7.5,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 6,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 0
+        },
+        "falsifiability": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "evidence_readiness": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 0
+        },
+        "breadth": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "baseline_separation": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "partial",
+        "reproducibility": "partial"
+      },
+      "scope": {
+        "model_families": 0,
+        "task_families": 0,
+        "independent_dimensions": 0
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "internal_mechanism_identifiability",
+      "title": "Internal mechanism identifiability under function-equivalent circuits",
+      "stage": "idea",
+      "p_accept_innovation": {
+        "score_0_10": 8,
+        "route": "analytical_diagnostic_route",
+        "base": 8.0,
+        "penalty": 0.0,
+        "gate_a_sum": 5.0,
+        "gate_a_passed": true
+      },
+      "idea_score": 55.0,
+      "raw_score": 55.0,
+      "conservative_score": 55.0,
+      "coverage": 1.0,
+      "legacy_composite": {
+        "idea_score": 55.0,
+        "raw_score": 55.0,
+        "coverage": 1.0,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 72.94,
+      "idea_quality_raw_score": 72.94,
+      "idea_quality_conservative_score": 62.0,
+      "idea_quality_coverage": 0.85,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 8.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 22.5,
+      "evidence_completion_raw_score": 30.0,
+      "evidence_completion_coverage": 0.75,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "IDEA_PROMISING_EVIDENCE_MISSING",
+      "status_layers": {
+        "score_band": "moderate",
+        "evidence_band": "sparse",
+        "gate_band": "partial",
+        "critical_fail": false,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [],
+        "unknown_gates": [
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline",
+          "reproducibility"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "mechanism_causality",
+          "causal_intervention",
+          "falsifiability",
+          "artifact_controls"
+        ],
+        "blocking_gates": [
+          "negative_control",
+          "independent_holdout",
+          "cross_task_external_validity",
+          "strong_baseline",
+          "reproducibility"
+        ],
+        "blocking_gate_count": 5,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": false,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 72.94,
+          "evidence_completion_score": 22.5,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 8,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 1
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "partial",
+        "causal_intervention": "partial",
+        "falsifiability": "partial",
+        "negative_control": "unknown",
+        "independent_holdout": "unknown",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "unknown",
+        "artifact_controls": "partial",
+        "reproducibility": "unknown"
+      },
+      "scope": {
+        "model_families": 0,
+        "task_families": 0,
+        "independent_dimensions": 0
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "source_arbitration",
+      "title": "Source arbitration under parametric, retrieved, tool and episodic conflict",
+      "stage": "pilot",
+      "p_accept_innovation": {
+        "score_0_10": 7,
+        "route": "strict_novelty_ruler",
+        "base": 7.0,
+        "penalty": 0.0
+      },
+      "idea_score": 66.5,
+      "raw_score": 66.5,
+      "conservative_score": 66.5,
+      "coverage": 1.0,
+      "legacy_composite": {
+        "idea_score": 66.5,
+        "raw_score": 66.5,
+        "coverage": 1.0,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 65.88,
+      "idea_quality_raw_score": 65.88,
+      "idea_quality_conservative_score": 56.0,
+      "idea_quality_coverage": 0.85,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 7.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 54.0,
+      "evidence_completion_raw_score": 63.53,
+      "evidence_completion_coverage": 0.85,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "OBSERVE",
+      "status_layers": {
+        "score_band": "moderate",
+        "evidence_band": "sparse",
+        "gate_band": "partial",
+        "critical_fail": false,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [],
+        "unknown_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "cross_task_external_validity"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "falsifiability",
+          "negative_control",
+          "independent_holdout",
+          "strong_baseline",
+          "artifact_controls"
+        ],
+        "blocking_gates": [
+          "mechanism_causality",
+          "causal_intervention",
+          "cross_task_external_validity"
+        ],
+        "blocking_gate_count": 3,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": true,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 65.88,
+          "evidence_completion_score": 54.0,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 7,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 1
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "unknown",
+        "causal_intervention": "unknown",
+        "falsifiability": "partial",
+        "negative_control": "partial",
+        "independent_holdout": "partial",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "partial",
+        "reproducibility": "pass"
+      },
+      "scope": {
+        "model_families": 1,
+        "task_families": 2,
+        "independent_dimensions": 2,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "serialization_format_interface",
+      "title": "Serialization and format interface sensitivity",
+      "stage": "pilot",
+      "p_accept_innovation": {
+        "score_0_10": 5,
+        "route": "strict_novelty_ruler",
+        "base": 5.0,
+        "penalty": 0.0
+      },
+      "idea_score": 46.5,
+      "raw_score": 46.5,
+      "conservative_score": 46.5,
+      "coverage": 1.0,
+      "legacy_composite": {
+        "idea_score": 46.5,
+        "raw_score": 46.5,
+        "coverage": 1.0,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 47.06,
+      "idea_quality_raw_score": 47.06,
+      "idea_quality_conservative_score": 40.0,
+      "idea_quality_coverage": 0.85,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 61.5,
+      "evidence_completion_raw_score": 61.5,
+      "evidence_completion_coverage": 1.0,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "STOP_OR_MERGE",
+      "status_layers": {
+        "score_band": "low",
+        "evidence_band": "sparse",
+        "gate_band": "failed",
+        "critical_fail": true,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [
+          "mechanism_causality"
+        ],
+        "unknown_gates": [
+          "strong_baseline"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "causal_intervention",
+          "independent_holdout",
+          "cross_task_external_validity"
+        ],
+        "blocking_gates": [
+          "mechanism_causality",
+          "strong_baseline"
+        ],
+        "blocking_gate_count": 2,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": true,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": false,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 47.06,
+          "evidence_completion_score": 61.5,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 5,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 1.0,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 1
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "fail",
+        "causal_intervention": "partial",
+        "falsifiability": "pass",
+        "negative_control": "pass",
+        "independent_holdout": "partial",
+        "cross_task_external_validity": "partial",
+        "strong_baseline": "unknown",
+        "artifact_controls": "pass",
+        "reproducibility": "pass"
+      },
+      "scope": {
+        "model_families": 1,
+        "task_families": 3,
+        "independent_dimensions": 2,
+        "independent_holdout": false,
+        "causal_intervention": false,
+        "strong_baseline": false
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    },
+    {
+      "protocol": "P-Idea v0.2",
+      "id": "verifier_budget",
+      "title": "Verifier budget and candidate-diversity allocation",
+      "stage": "pilot",
+      "p_accept_innovation": {
+        "score_0_10": 8,
+        "route": "strict_novelty_ruler",
+        "base": 8.0,
+        "penalty": 0.0
+      },
+      "idea_score": 68.0,
+      "raw_score": 68.0,
+      "conservative_score": 68.0,
+      "coverage": 1.0,
+      "legacy_composite": {
+        "idea_score": 68.0,
+        "raw_score": 68.0,
+        "coverage": 1.0,
+        "note": "Compatibility composite. Do not use as the sole primary ranking."
+      },
+      "idea_quality_score": 80.0,
+      "idea_quality_raw_score": 80.0,
+      "idea_quality_conservative_score": 68.0,
+      "idea_quality_coverage": 0.85,
+      "idea_quality_details": {
+        "novelty": {
+          "status": "rated",
+          "score": 8.0,
+          "max": 10.0,
+          "weight": 30.0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 25.0
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "value": {
+          "status": "missing",
+          "score": null,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 10.0
+        }
+      },
+      "evidence_completion_score": 58.0,
+      "evidence_completion_raw_score": 58.0,
+      "evidence_completion_coverage": 1.0,
+      "evidence_completion_details": {
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 20.0
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "causal_intervention": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 15.0
+        },
+        "independent_holdout": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "negative_control": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "artifact_controls": {
+          "status": "rated",
+          "score": 2.5,
+          "max": 5.0,
+          "weight": 10.0
+        },
+        "reproducibility": {
+          "status": "rated",
+          "score": 5.0,
+          "max": 5.0,
+          "weight": 5.0
+        }
+      },
+      "status": "OBSERVE",
+      "status_layers": {
+        "score_band": "moderate",
+        "evidence_band": "sparse",
+        "gate_band": "partial",
+        "critical_fail": false,
+        "critical_unknown": true,
+        "all_gates_pass": false,
+        "failed_gates": [],
+        "unknown_gates": [
+          "cross_task_external_validity"
+        ],
+        "partial_gates": [
+          "duplicate_check",
+          "nearest_prior_map",
+          "negative_control",
+          "independent_holdout",
+          "strong_baseline",
+          "artifact_controls"
+        ],
+        "blocking_gates": [
+          "cross_task_external_validity"
+        ],
+        "blocking_gate_count": 1,
+        "broad_scope": false,
+        "oral_bp_requirements_met": false,
+        "scope_flags": {
+          "two_model_families": false,
+          "two_task_families": true,
+          "third_independent_dimension": false,
+          "independent_holdout": false,
+          "causal_intervention": true,
+          "strong_baseline": false
+        },
+        "score_quality": "mixed_or_evidence_rated",
+        "primary_axes": {
+          "idea_quality_score": 80.0,
+          "evidence_completion_score": 58.0,
+          "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility."
+        }
+      },
+      "dimensions": {
+        "novelty": {
+          "status": "rated",
+          "score": 8,
+          "max": 10,
+          "weight": 25.0,
+          "evidence_count": 0
+        },
+        "mechanism": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 20.0,
+          "evidence_count": 1
+        },
+        "falsifiability": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "evidence_readiness": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 15.0,
+          "evidence_count": 1
+        },
+        "breadth": {
+          "status": "rated",
+          "score": 2.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "baseline_separation": {
+          "status": "rated",
+          "score": 3.0,
+          "max": 5.0,
+          "weight": 10.0,
+          "evidence_count": 1
+        },
+        "feasibility": {
+          "status": "rated",
+          "score": 4.0,
+          "max": 5.0,
+          "weight": 5.0,
+          "evidence_count": 1
+        }
+      },
+      "gates": {
+        "duplicate_check": "partial",
+        "nearest_prior_map": "partial",
+        "mechanism_causality": "pass",
+        "causal_intervention": "pass",
+        "falsifiability": "pass",
+        "negative_control": "partial",
+        "independent_holdout": "partial",
+        "cross_task_external_validity": "unknown",
+        "strong_baseline": "partial",
+        "artifact_controls": "partial",
+        "reproducibility": "pass"
+      },
+      "scope": {
+        "model_families": 0,
+        "task_families": 3,
+        "independent_dimensions": 2,
+        "independent_holdout": false,
+        "causal_intervention": true,
+        "strong_baseline": false
+      },
+      "reviewer_disagreement": {
+        "n_reviewers": 0,
+        "status": "not_recorded",
+        "dimensions": {}
+      },
+      "input_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "execution_mode": null,
+      "application_audit": null,
+      "score_is_not_p_accept": true
+    }
+  ],
+  "summary": {
+    "n": 14,
+    "idea_quality": {
+      "min": 36.47,
+      "median": 60.0,
+      "max": 80.0,
+      "mean": 60.01
+    },
+    "evidence_completion": {
+      "min": 2.5,
+      "median": 15.0,
+      "max": 77.0,
+      "mean": 25.964
+    },
+    "status_counts": {
+      "HIGH_SCORE_BLOCKED": 1,
+      "STOP_OR_MERGE": 10,
+      "IDEA_PROMISING_EVIDENCE_MISSING": 1,
+      "OBSERVE": 2
+    },
+    "score_quality_counts": {
+      "mixed_or_evidence_rated": 14
+    },
+    "strata_counts": {
+      "top_quality_evidence_missing": 1,
+      "evidence_high_quality_ordinary": 0,
+      "both_axes_high_blocked": 1
+    },
+    "strata_examples": {
+      "top_quality_evidence_missing": [
+        "internal_mechanism_identifiability"
+      ],
+      "evidence_high_quality_ordinary": [],
+      "both_axes_high_blocked": [
+        "contamination_matched_gain_controls"
+      ]
+    },
+    "invalid_cards": 0
+  }
+}

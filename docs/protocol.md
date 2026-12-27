@@ -66,6 +66,12 @@ conservative_score = raw_score × coverage
 
 `raw_score` 说明现有证据支持的质量，`coverage` 说明还缺多少信息。筛选状态使用 `conservative_score`，避免一个只填了创新性而没有实验协议的 idea 得到虚高分。
 
+### v0.3 双轴评分
+
+v0.3 把主排序拆成两个互补轴。`idea_quality_score` 只衡量 idea 本身的质量，包含 novelty、机制、可证伪性、理论/应用价值和可行性。它使用已评分质量维度的 raw 轴，不因为实验尚未完成而自动把 idea 质量压低。`idea_quality_coverage` 和 `idea_quality_conservative_score` 显式记录质量字段缺失。`evidence_completion_score` 单独衡量证据完成度，包含 evidence readiness、breadth、baseline separation、causal intervention、independent holdout、negative control、artifact controls 和 reproducibility。
+
+旧的 `idea_score`、`raw_score`、`conservative_score` 和 `coverage` 仍然输出为 `legacy_composite`，用于兼容旧脚本和历史报告。新的主报告必须同时展示两个轴，不能只按旧 composite 排序。高 `idea_quality_score` 加低 `evidence_completion_score` 会进入 `IDEA_PROMISING_EVIDENCE_MISSING`。高证据完成度但普通 idea quality 会进入 `EVIDENCE_READY`。两个轴都高但关键门槛未通过会进入 `HIGH_SCORE_BLOCKED`。
+
 CLI 还会输出 `input_validation`。它检查必需字段、已评分维度的取值范围和门槛枚举值。输入问题会被记录为诊断信息，不会替代 `missing`、改变评分权重或自动修改状态。
 
 ## 硬门槛
