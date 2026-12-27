@@ -1,0 +1,229 @@
+{
+  "protocol": "P-Idea v0.3 dual-axis primary ranking",
+  "selection_rule": "Exclude novelty-only and quality_coverage < 0.85. Tied scores use a four-card-per-ID-family diversity cap. Invalid/status fields are reported but do not silently remove a quality-eligible idea from this requested quality ranking.",
+  "total_scored": 1271,
+  "eligible_count": 102,
+  "excluded_count": 1169,
+  "items": [
+    {
+      "rank": 1,
+      "family": "APP7A",
+      "id": "APP7A-01",
+      "title": "Equation-to-solver plan compiler",
+      "idea_quality_score": 76.47,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 0.0,
+      "evidence_coverage": 0.0,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 2,
+      "family": "APP7A",
+      "id": "APP7A-02",
+      "title": "Budgeted experiment chooser",
+      "idea_quality_score": 76.47,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 0.0,
+      "evidence_coverage": 0.0,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 3,
+      "family": "APP7A",
+      "id": "APP7A-03",
+      "title": "Process-window transfer for synthesis",
+      "idea_quality_score": 76.47,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 0.0,
+      "evidence_coverage": 0.0,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 4,
+      "family": "APP7A",
+      "id": "APP7A-04",
+      "title": "Reaction failure graph explainer",
+      "idea_quality_score": 76.47,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 0.0,
+      "evidence_coverage": 0.0,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 5,
+      "family": "APP7B",
+      "id": "APP7B-01",
+      "title": "Contract-to-test trace graph",
+      "idea_quality_score": 76.47,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 0.0,
+      "evidence_coverage": 0.0,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 6,
+      "family": "APP7B",
+      "id": "APP7B-02",
+      "title": "CI failure causal cluster queue",
+      "idea_quality_score": 76.47,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 0.0,
+      "evidence_coverage": 0.0,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 7,
+      "family": "APP7B",
+      "id": "APP7B-03",
+      "title": "Semantic diff risk budget",
+      "idea_quality_score": 76.47,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 0.0,
+      "evidence_coverage": 0.0,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 8,
+      "family": "APP7B",
+      "id": "APP7B-07",
+      "title": "Dependency-upgrade canary synthesizer",
+      "idea_quality_score": 76.47,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 0.0,
+      "evidence_coverage": 0.0,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 9,
+      "family": "AG3",
+      "id": "AG3-01",
+      "title": "Delegation-depth tax",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 10,
+      "family": "AG3",
+      "id": "AG3-02",
+      "title": "Subgoal-deadline inheritance",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 11,
+      "family": "AG3",
+      "id": "AG3-03",
+      "title": "Nested return-value flattening",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 12,
+      "family": "AG3",
+      "id": "AG3-04",
+      "title": "Fallback-chain semantic widening",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 13,
+      "family": "MEM",
+      "id": "MEM-01",
+      "title": "Eviction-harm asymmetry in episodic memory",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 14,
+      "family": "MEM",
+      "id": "MEM-02",
+      "title": "Semantic-address fragmentation",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 15,
+      "family": "MEM",
+      "id": "MEM-03",
+      "title": "Plan inertia under state drift",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 16,
+      "family": "MEM",
+      "id": "MEM-04",
+      "title": "Observation-cadence aliasing",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 17,
+      "family": "MEM2",
+      "id": "MEM2-01",
+      "title": "Memory-lease renewal storm",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 18,
+      "family": "MEM2",
+      "id": "MEM2-02",
+      "title": "Cross-subgoal queue priority inversion",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 19,
+      "family": "MEM2",
+      "id": "MEM2-03",
+      "title": "Asynchronous event reorder-buffer overflow",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    },
+    {
+      "rank": 20,
+      "family": "MEM2",
+      "id": "MEM2-04",
+      "title": "Execution-receipt ambiguity",
+      "idea_quality_score": 72.94,
+      "quality_coverage": 0.85,
+      "evidence_completion_score": 12.5,
+      "evidence_coverage": 0.25,
+      "status": "STOP_OR_MERGE"
+    }
+  ]
+}

@@ -463,6 +463,12 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
         status = "STOP_OR_MERGE"
     elif idea_quality is not None and idea_quality >= 70 and evidence_completion is not None and evidence_completion < 55 and not mechanism_blocked:
         status = "IDEA_PROMISING_EVIDENCE_MISSING"
+    elif idea_quality is not None and idea_quality >= 70 and (critical_fail or critical_unknown):
+        # A high-quality idea with an unverified or failed hard gate is
+        # blocked for evidence. Legacy conservative_score must not collapse
+        # this case into STOP_OR_MERGE, which loses the distinction between
+        # “promising but blocked” and “merge/stop”.
+        status = "HIGH_SCORE_BLOCKED"
     elif conservative <= 40:
         status = "STOP_OR_MERGE"
     elif evidence_completion is not None and evidence_completion >= 70 and idea_quality is not None and idea_quality < 55 and not (critical_fail or critical_unknown):
@@ -549,7 +555,7 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
         quality_exclusion_reason = None
     layers["quality_ranking_eligible"] = quality_ranking_eligible
     layers["quality_exclusion_reason"] = quality_exclusion_reason
-    layers["quality_ranking_policy"] = "exclude novelty-only and quality coverage below 0.85"
+    layers["quality_ranking_policy"] = "exclude novelty-only, input-invalid, and quality coverage below 0.85"
     layers["primary_axes"] = {
         "idea_quality_score": dual_axis["idea_quality_score"],
         "idea_quality_score_status": dual_axis["idea_quality_score_status"],
