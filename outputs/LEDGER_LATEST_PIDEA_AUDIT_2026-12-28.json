@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:17:34.531938+00:00",
-    "scope": "Round52 API state-diff and Round53 reference-free cleaning strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:18:46.462025+00:00",
+    "scope": "Round53 configuration variance strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 59,
+    "zero_add_note_count": 60,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1055,6 +1055,12 @@
       "id": "REFERENCE-FREE-CLEANING",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Under valid-extreme, aggressive valid preservation is 0 and context preservation is 1; mixed-unseen context preservation/recall is 1 while shuffled recall is .0478. Agentic Data Cleaning Without a Clean Reference directly covers reference-free cleaning. Keep as regression protocol."
+    },
+    {
+      "round": "Round53",
+      "id": "CONFIGURATION-VARIANCE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Configuration variance candidate is directly covered by Agents Are Systems and Harness-Bench. CPU results remain regression protocol only. Reference-free cleaning remains covered by Agentic Data Cleaning Without a Clean Reference. new_independent_cards=0."
     }
   ],
   "latest_update": {
@@ -1308,6 +1314,12 @@
       "new_independent_cards": 0,
       "api_state_diff": "STOP_OR_MERGE/zero-add",
       "reference_free_cleaning": "STOP_OR_MERGE/zero-add",
+      "score_changes": 0
+    },
+    "round53_configuration": {
+      "new_independent_cards": 0,
+      "configuration_variance": "STOP_OR_MERGE/zero-add",
+      "reference_free_cleaning": "existing zero-add",
       "score_changes": 0
     }
   }
