@@ -333,3 +333,9 @@
 ## BATCH002 lazy embedding lag
 - BATCH002 is a `STOP_OR_MERGE/zero-add` protocol refinement. Lazy updates improve stationary rare-row MSE (.00859→.00247) but fail abruptly shifted rare rows (.494 standard versus 5.749 lazy).
 - Provisional IQ=61 and EC=28 are recorded for traceability only and excluded from the main scored table. No Major or Best Paper upgrade is allowed.
+
+
+## Round90 perspective, branch isolation and BATCH016
+- Reference-frame perspective is `STOP_OR_MERGE/zero-add`: camera development=1, allocentric/hypothetical holdout=0, requested-frame=1 and shuffled-frame=.2498.
+- Copy-on-Write Branch Isolation is an existing-card evidence refinement: shallow contamination=100% versus 0% for copy-on-write/deep copy, with no IQ/EC upgrade.
+- BATCH016 block-alternating is `STOP_OR_MERGE/zero-add`. Provisional IQ=63 and EC=18 are excluded from the main table and cannot support BP/Oral.

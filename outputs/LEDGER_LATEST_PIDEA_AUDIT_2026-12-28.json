@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 140,
+    "zero_add_note_count": 143,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1543,6 +1543,24 @@
       "id": "BATCH002-LAZY-EMBEDDING-LAG",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Protocol refinement only. Stationary rare-row MSE changes from .00859 to .00247 with lazy updates while common rows remain .000599; after an abrupt shift at t=10000, t=11000 rare-row MSE is .494 for standard versus 5.749 for lazy. SparseAdam/lazy row updates, mechanistic grokking work (arXiv:2505.15624) and continual-pretraining rare-token scheduling directly cover the family. Provisional IQ=61 and EC=28 are not added to the main scored table, and Major/Best Paper criteria are not met."
+    },
+    {
+      "round": "Round90",
+      "id": "REFERENCE-FRAME-PERSPECTIVE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Camera policy development accuracy=1, but allocentric/hypothetical holdout=0; requested-frame policy=1 and shuffled-frame=.2498. LeRF, ViewSpatial-Bench, SpinBench and Beyond Recognition directly cover geometric perspective taking. This differs from PCFC but is covered by the existing perspective family. Keep as symbolic CPU protocol evidence only."
+    },
+    {
+      "round": "NEW-R6-E03",
+      "id": "COPY-ON-WRITE-BRANCH-ISOLATION-PROBE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "CPU sanity only: shallow contamination=100% and success=0, while copy-on-write/deep-copy contamination=0 and success=1. This is evidence for the existing state-isolation card, not an independent mechanism. No IQ/EC upgrade."
+    },
+    {
+      "round": "BATCH016",
+      "id": "BLOCK-ALTERNATING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Coupled target+1 final loss is 1.0 with simultaneous updates versus .0975 alternating; target-1 is .0975 for both, and uncoupled cases converge. Nakamura BCSC 2021, SAMT 2026 and ALBERT/layer-sharing directly cover the mechanism. Provisional IQ=63 and EC=18 are protocol-only, excluded from the main table and not eligible for BP/Oral."
     }
   ],
   "latest_update": {
@@ -2125,6 +2143,16 @@
       "main_table_upgrade": false,
       "major_or_best_paper": false,
       "scores_changed": false
+    },
+    "round90_r6e03_batch016": {
+      "new_independent_cards": 0,
+      "reference_frame_perspective": "STOP_OR_MERGE/zero-add",
+      "copy_on_write_branch_isolation": "existing-card evidence refinement only",
+      "block_alternating": "STOP_OR_MERGE/zero-add",
+      "block_alternating_provisional_iq": 63,
+      "block_alternating_provisional_ec": 18,
+      "scores_changed": false,
+      "major_or_oral": false
     }
   },
   "protocol_pending_notes": [
