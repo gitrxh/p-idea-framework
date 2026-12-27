@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:18:46.462025+00:00",
-    "scope": "Round53 configuration variance strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:20:43.091394+00:00",
+    "scope": "Round54/55 limitation, measurement error and error-message protocol audit",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 60,
+    "zero_add_note_count": 62,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1061,6 +1061,18 @@
       "id": "CONFIGURATION-VARIANCE",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Configuration variance candidate is directly covered by Agents Are Systems and Harness-Bench. CPU results remain regression protocol only. Reference-free cleaning remains covered by Agentic Data Cleaning Without a Clean Reference. new_independent_cards=0."
+    },
+    {
+      "round": "Round54",
+      "id": "LIMITATION-PROPAGATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Confounded/mixed naive overclaim is 1.0 while limitation-aware is 0. DISCERN, MisKnow and SciAgentArena directly cover limitation propagation and scientific-agent epistemic calibration."
+    },
+    {
+      "round": "Round55",
+      "id": "MEASUREMENT-ERROR-SHARED-BIAS",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Systematic shared bias across repeated reads has MAE about .25, while one-bad paired disagreement MAE is .0104. Wellocate, Stargazer, instrMCP and q-devBench directly cover instrument uncertainty and measurement error."
     }
   ],
   "latest_update": {
@@ -1321,6 +1333,21 @@
       "configuration_variance": "STOP_OR_MERGE/zero-add",
       "reference_free_cleaning": "existing zero-add",
       "score_changes": 0
+    },
+    "round54_55": {
+      "new_independent_cards": 0,
+      "limitation_propagation": "STOP_OR_MERGE/zero-add",
+      "measurement_error": "STOP_OR_MERGE/zero-add",
+      "error_message_affordance": "protocol-only pending dedup",
+      "score_changes": 0
     }
-  }
+  },
+  "protocol_pending_notes": [
+    {
+      "round": "Round54",
+      "id": "ERROR-MESSAGE-AFFORDANCE",
+      "decision": "PROTOCOL_ONLY_PENDING_DEDUP",
+      "reason": "Generic recovery=.4546 versus actionable error=.8413. Keep as tool-error recovery protocol while auditing arXiv 2609.35381, 2606.25819 and 2610.10062. No score or independent card until direct-neighbor audit completes."
+    }
+  ]
 }
