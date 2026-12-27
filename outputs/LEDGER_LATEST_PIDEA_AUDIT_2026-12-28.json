@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "2225566f33d580e2c5d6c55162f678259c3aeaada235b9e88ebcc30ad7e5e792",
     "source_last_write_utc": "2026-12-27T17:15:49.844129+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:18:03.280938+00:00",
-    "scope": "newest ledger additions through Round7 semantic state quotient dedup",
+    "snapshot_generated_utc": "2026-12-27T17:22:11.146767+00:00",
+    "scope": "newest ledger additions through QUEUE-CENSOR Round8 correction failure",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -151,14 +151,17 @@
       "id": "QUEUE-CENSOR-NEW",
       "title": "Informative verifier-queue censoring",
       "idea_quality_score": 58.0,
-      "evidence_completion_score": 33.5,
+      "evidence_completion_score": 27.0,
       "status": "OBSERVE",
       "blocking_gates": [
-        "cross_task_external_validity"
+        "cross_task_external_validity",
+        "strong_baseline",
+        "artifact_controls"
       ],
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
-      "next_minimal_validation": "Run a locked two-implementation queue simulator and then a tiny decoder or open-weight model with deadline truncation, pending-label and inverse-propensity controls; hold out quality-length correlation sign."
+      "next_minimal_validation": "Do not upgrade. Re-run with explicit positivity diagnostics, a correctly specified delay model, a strong censoring baseline and an independent implementation; stop if correction remains ineffective.",
+      "evidence_update": "Round8 age/length correction failed to reduce FIFO bias: W=80 -0.01571 to -0.01549 versus random -0.00053; W=20 -0.08875 to -0.08803 with support-set failure. Simple propensity correction is valid only with positive inclusion probability in every length stratum and a correct delay model."
     },
     {
       "id": "IF02-NARROW",

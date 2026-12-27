@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `2225566f33d580e2c5d6c55162f678259c3aeaada235b9e88ebcc30ad7e5e792`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T17:18:03.280938+00:00`
+- Generated UTC: `2026-12-27T17:22:11.146767+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -13,7 +13,7 @@
 | PARAM-PRESENCE-NEW | 61.00 | 71.00 | OBSERVE | cross_task_external_validity | Cross-schema/trace adapter gate complete; still lacks LLM/API external validity. |
 | CHRONO-KEY | 60.00 | 41.50 | STOP_OR_MERGE | cross_task_external_validity, duplicate_check, nearest_prior_map | Directly covered by CHRONOEXPERT/TKE-Bench; learned tiny-decoder gate also failed to transfer the toy geometry. Keep only as a negative replication protocol. |
 | EPG-NEW | 58.00 | 35.00 | OBSERVE | cross_task_external_validity | provisional independent candidate |
-| QUEUE-CENSOR-NEW | 58.00 | 33.50 | OBSERVE | cross_task_external_validity | provisional independent candidate |
+| QUEUE-CENSOR-NEW | 58.00 | 27.00 | OBSERVE | cross_task_external_validity, strong_baseline, artifact_controls | Round8 correction failed to reduce bias; support positivity is not established. |
 | IF02-NARROW | 57.00 | 36.50 | OBSERVE | cross_task_external_validity, artifact_controls | provisional independent candidate |
 | RARE-SPLIT-NEW | 56.50 | 40.00 | OBSERVE | cross_task_external_validity | provisional independent candidate |
 | FRTR-NEW | 54.00 | 30.00 | STOP_OR_MERGE | cross_task_external_validity, artifact_controls | provisional independent candidate |
@@ -43,7 +43,7 @@
 - **PARAM-PRESENCE-NEW** — IQ 61.00, EC 71.00, `OBSERVE`. Independent adapter mock is strong but still lacks LLM/API external validity. Run real/API trace replay with typed presence, zero/false/empty controls.
 - **CHRONO-KEY** — IQ 60.00, EC 41.50, `STOP_OR_MERGE` after direct CHRONOEXPERT/TKE-Bench coverage. Keep only as a replication protocol.
 - **EPG-NEW** — IQ 58.00, EC 35.00, `OBSERVE`. Evaluate on real tool traces with cost-sensitive unsafe-action and task-success metrics, two model families and unseen tools. Stop if post-hoc recovery ties at equal cost.
-- **QUEUE-CENSOR-NEW** — IQ 58.00, EC 33.50, `OBSERVE`. Run a locked two-implementation queue simulator and then a tiny decoder or open-weight model with deadline truncation, pending-label and inverse-propensity controls; hold out quality-length correlation sign.
+- **QUEUE-CENSOR-NEW** — IQ 58.00, EC 27.00, `OBSERVE`. Round8 age/length correction failed to reduce FIFO bias and W=20 has support-set failure. Treat propensity correction as unvalidated.
 - **IF02-NARROW** — IQ 57.00, EC 36.50, `OBSERVE`. Resolve calibration instability using a preregistered cost grid, matched action quality, real/API traces and a frozen hidden-preference holdout. Stop if gains remain below the prespecified threshold.
 - **RARE-SPLIT-NEW** — IQ 56.50, EC 40.00, `OBSERVE`. Add single-mode and two-mode negative controls under equal token budget, then test a tiny decoder with unseen rare-event modes. Stop if total coverage drops or gains vanish without a known target.
 
