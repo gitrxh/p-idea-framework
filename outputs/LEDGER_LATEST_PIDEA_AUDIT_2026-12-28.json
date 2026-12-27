@@ -3,13 +3,13 @@
   "product_name": "评测Idea",
   "snapshot": {
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-    "source_sha256": "3b7c3758883f88322f0a3cdb4a5adf31b2d4c4ea1000506793f2698e83ac5c47",
-    "source_last_write_utc": "2026-12-27T16:30:10.431476+00:00",
-    "snapshot_generated_utc": "2026-12-27T16:32:02.944895+00:00",
-    "scope": "newest ledger additions through APP-ET-01 and IF-04 literature correction",
-    "n_rows": 25,
-    "n_scored": 10,
-    "n_strict_merged": 15
+    "source_sha256": "badcf434057409148bbfa1592569316f3e6cfde33cacaf72552e2b3b4588583e",
+    "source_last_write_utc": "2026-12-27T16:57:14.517711+00:00",
+    "snapshot_generated_utc": "2026-12-27T17:00:21.891941+00:00",
+    "scope": "newest ledger additions through IF-05, evaluator-cache control, CHRONO-KEY and RESIDUAL-REACTIVATION",
+    "n_rows": 29,
+    "n_scored": 11,
+    "n_strict_merged": 18
   },
   "policy": {
     "missing_is_not_zero": true,
@@ -20,8 +20,8 @@
   },
   "summary": {
     "status_counts": {
-      "STOP_OR_MERGE": 20,
-      "OBSERVE": 5
+      "STOP_OR_MERGE": 23,
+      "OBSERVE": 6
     },
     "score_ranges": {
       "idea_quality_score": {
@@ -32,7 +32,7 @@
       "evidence_completion_score": {
         "min": 23.5,
         "median": 33.5,
-        "max": 40.0
+        "max": 41.5
       }
     },
     "strict_merge_ids": [
@@ -41,12 +41,15 @@
       "APP-ET-01",
       "APP-ET-02",
       "APP-ET-14",
+      "APP-EVAL-CACHE",
       "APP-SD-11",
       "COMMITMENT-CONTROLLER",
       "IF-01",
       "IF-03",
+      "IF-05",
       "MEM-14",
       "MEM5-11",
+      "RESIDUAL-REACTIVATION",
       "SEARCH-AGE",
       "SEM-COVER",
       "SFT-REPAIRABILITY",
@@ -54,6 +57,7 @@
     ],
     "provisional_keep_ids": [
       "PARAM-PRESENCE-NEW",
+      "CHRONO-KEY",
       "EPG-NEW",
       "QUEUE-CENSOR-NEW",
       "IF02-NARROW",
@@ -107,6 +111,19 @@
       "score_source": "structured_codex_single_model",
       "duplicate_audit": "provisional; no exact ID collision in this batch",
       "next_minimal_validation": "Run an independent adapter implementation and real/API trace replay with typed presence, zero/false/empty controls. Stop if the effect is duplicate serialization loss or disappears under explicit presence checks."
+    },
+    {
+      "id": "CHRONO-KEY",
+      "title": "Temporal key-collinearity overwrite in sequential knowledge editing",
+      "idea_quality_score": 60.0,
+      "evidence_completion_score": 41.5,
+      "status": "OBSERVE",
+      "blocking_gates": [
+        "cross_task_external_validity"
+      ],
+      "score_source": "structured_codex_single_model",
+      "duplicate_audit": "strict public-neighbor search pending; key-collinearity appears narrower than generic sequential editing but remains mock-only",
+      "next_minimal_validation": "Run a tiny decoder with two independent implementations, matched random-key/random-order/value/update-norm controls, unseen edit counts and a real/open-weight editing holdout. Stop if orthogonal/random controls tie or the effect disappears with matched exposure."
     },
     {
       "id": "EPG-NEW",
@@ -284,6 +301,23 @@
       "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
     },
     {
+      "id": "APP-EVAL-CACHE",
+      "title": "Prefix-dependent non-commutative evaluator-cache state",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check",
+        "nearest_prior_map"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Refinement of the existing evaluator-cache card. The new result narrows the claim to prefix-dependent non-commutative state; it is not a generic caching mechanism.",
+      "nearest_aliases": "existing evaluator-cache card; ACL 2024 and EMNLP 2026 cache neighbors",
+      "next_minimal_validation": "Keep as a cache-key/order audit only. Require real replay and explicit cache-key/state inspection."
+    },
+    {
       "id": "APP-SD-11",
       "title": "Missingness sensitivity",
       "idea_quality_score": null,
@@ -350,6 +384,23 @@
       "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
     },
     {
+      "id": "IF-05",
+      "title": "Prediction exposure audit",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check",
+        "nearest_prior_map"
+      ],
+      "score_source": "not_scored_after_strict_merge",
+      "merge_reason": "Public neighbors cover user-assistant bias and stated-preference versus downstream behavior. Keep only the exposed-query agreement versus hidden query-family/unexposed-attribute measurement protocol.",
+      "nearest_aliases": "User-Assistant Bias; When Do LLM Preferences Predict Downstream Behavior; Model-Free Preference Elicitation",
+      "next_minimal_validation": "Do not promote as a mechanism. Use real user or API traces with frozen hidden preference labels."
+    },
+    {
       "id": "MEM-14",
       "title": "Repair-debt holdout",
       "idea_quality_score": null,
@@ -380,6 +431,24 @@
       "merge_reason": "Existing retrieval starvation watchlist. Explicit relevance oracle makes this protocol-only.",
       "nearest_aliases": "MEM5-11",
       "next_minimal_validation": "Do not run as an independent card. If retained, test only the narrow protocol increment against the named parent card."
+    },
+    {
+      "id": "RESIDUAL-REACTIVATION",
+      "title": "Residual reactivation after multi-hop knowledge editing",
+      "idea_quality_score": null,
+      "evidence_completion_score": null,
+      "idea_quality_status": "missing",
+      "evidence_completion_status": "missing",
+      "status": "STOP_OR_MERGE",
+      "blocking_gates": [
+        "duplicate_check",
+        "mechanism_causality",
+        "negative_control"
+      ],
+      "score_source": "negative_result",
+      "merge_reason": "Tiny-decoder mechanism-specific controls were indistinguishable from matched random and overfit controls. Treat as a negative result, not a surviving mechanism.",
+      "nearest_aliases": "sequential editing residual-path family",
+      "next_minimal_validation": "No independent follow-up unless a new control-separated mechanism is specified."
     },
     {
       "id": "SEARCH-AGE",
