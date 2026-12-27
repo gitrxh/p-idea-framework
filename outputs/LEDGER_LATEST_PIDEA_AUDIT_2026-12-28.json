@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:11:50.970491+00:00",
-    "scope": "Round51 scientific checkpoint-gated QC strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:14:34.885340+00:00",
+    "scope": "Round52 distributed debugging, embedded interlock and resource-constrained experiment design strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 54,
+    "zero_add_note_count": 57,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1024,6 +1024,24 @@
       "id": "SCIENTIFIC-CHECKPOINT-QC",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "On unseen mix, naive unsafe=.4302 versus checkpoint unsafe=0 with good=.9048, cost=1.35 and hold=.0952; shuffled unsafe=.2903. AI-Agent Controlled ToF-SIMS (PACE-SIMS) directly exposes the same accept/correct/retry/hold workflow, with MatToolBench and OSWorld-Science adjacent. Merge into scientific-agent checkpoint regression."
+    },
+    {
+      "round": "Round52",
+      "id": "DISTRIBUTED-DEBUGGING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Distributed-only symptom root-cause accuracy is .5011 versus 1.0 with trace context, with local null 1.0 for both. DistDebug-Bench and DDBench directly cover distributed causal attribution. Keep as cross-service diagnostic regression control."
+    },
+    {
+      "round": "Round52",
+      "id": "EMBEDDED-CLOSED-LOOP-INTERLOCK",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Unsafe-only command-only safe behavior is .4994 versus 1.0 with interlock, while command functional pass is 1.0 for both. Closed-loop evaluation of LLM agents for embedded software and IoT-SkillsBench directly cover actuator interlocks and behavior-level safety."
+    },
+    {
+      "round": "Round52",
+      "id": "RESOURCE-CONSTRAINED-EXPERIMENT-DESIGN",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Greedy in-domain accuracy=.5/coverage=.75 versus oracle 1.0/1.0; unseen-budget both are .25/.5; shuffled greedy=.5627. MaD Physics directly covers informative measurement under quality/quantity constraints, PACE-SIMS covers checkpoint-gated autonomous scientific measurement, and OSWorld-Science covers artifact-based scientific software evaluation. Keep only a set-cover regression protocol."
     }
   ],
   "latest_update": {
@@ -1259,6 +1277,13 @@
     "round51_scientific_qc": {
       "new_independent_cards": 0,
       "scientific_checkpoint_qc": "STOP_OR_MERGE/zero-add",
+      "score_changes": 0
+    },
+    "round52": {
+      "new_independent_cards": 0,
+      "distributed_debugging": "STOP_OR_MERGE/zero-add",
+      "embedded_interlock": "STOP_OR_MERGE/zero-add",
+      "resource_constrained_experiment_design": "STOP_OR_MERGE/zero-add",
       "score_changes": 0
     }
   }
