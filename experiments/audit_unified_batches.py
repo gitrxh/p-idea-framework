@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import statistics
 import sys
 from collections import Counter, defaultdict
@@ -59,6 +60,10 @@ def _evidence(card: dict[str, Any]) -> str:
 
 def _number(value: Any) -> float | None:
     return float(value) if isinstance(value, (int, float)) and not isinstance(value, bool) else None
+
+
+def _norm_text(value: Any) -> str:
+    return re.sub(r"\s+", " ", str(value or "").strip().lower())
 
 
 def _discover(roots: list[Path], ledger: Path | None) -> tuple[list[tuple[Path, list[dict[str, Any]]]], list[tuple[Path, list[dict[str, Any]]]]]:
@@ -123,15 +128,23 @@ def audit(roots: list[Path], ledger: Path | None) -> dict[str, Any]:
                 by_id[ident].append({"source": source, "card": row})
                 by_source[source].append(ident)
 
-    score_by_id: dict[str, dict[str, Any]] = {}
-    score_source_by_id: dict[str, str] = {}
+    score_occurrences: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for path, rows in score_files:
         source = path.parent.name + "/" + path.name
         for row in rows:
             ident = row.get("id")
-            if ident and ident not in score_by_id:
-                score_by_id[str(ident)] = row
-                score_source_by_id[str(ident)] = source
+            if ident:
+                score_occurrences[str(ident)].append({"source": source, "row": row})
+    score_by_id = {ident: rows[0]["row"] for ident, rows in score_occurrences.items()}
+    score_source_by_id = {ident: rows[0]["source"] for ident, rows in score_occurrences.items()}
+    score_conflicts: dict[str, list[dict[str, Any]]] = {}
+    for ident, rows in score_occurrences.items():
+        signatures = {
+            (row["row"].get("idea_score"), row["row"].get("coverage"), row["row"].get("status"))
+            for row in rows
+        }
+        if len(signatures) > 1:
+            score_conflicts[ident] = rows
 
     # Central ledger is the preferred card occurrence. Otherwise retain the
     # first source occurrence and report all exact duplicates separately.
@@ -169,6 +182,15 @@ def audit(roots: list[Path], ledger: Path | None) -> dict[str, Any]:
         })
 
     dup_ids = {ident: [r["source"] for r in rows] for ident, rows in by_id.items() if len(rows) > 1}
+    card_conflicts = {
+        ident: [
+            {"source": row["source"], "title": row["card"].get("title"), "claim": row["card"].get("claim")}
+            for row in rows
+        ]
+        for ident, rows in by_id.items()
+        if len({_norm_text(row["card"].get("title")) for row in rows}) > 1
+        or len({_norm_text(row["card"].get("claim")) for row in rows}) > 1
+    }
     unique_cards = list(authoritative.values())
     near = find_candidates(unique_cards)
     near_sorted = sorted(near, key=lambda row: row.get("token_jaccard", 0), reverse=True)
@@ -238,9 +260,16 @@ def audit(roots: list[Path], ledger: Path | None) -> dict[str, Any]:
             "invalid_cards": len(invalid),
             "invalid_card_occurrences": len(occurrence_validation_errors),
             "score_records_available": len(score_by_id),
+            "score_conflict_ids": len(score_conflicts),
+            "card_conflict_ids": len(card_conflicts),
         },
         "per_batch": batch_summary,
         "exact_duplicate_examples": dict(list(dup_ids.items())[:30]),
+        "score_conflict_examples": {
+            ident: [{"source": row["source"], "idea_score": row["row"].get("idea_score"), "coverage": row["row"].get("coverage"), "status": row["row"].get("status")} for row in rows]
+            for ident, rows in list(score_conflicts.items())[:20]
+        },
+        "card_conflict_examples": dict(list(card_conflicts.items())[:20]),
         "near_duplicate_examples": near_sorted[:50],
         "field_consistency": {
             "invalid_cards": len(invalid),

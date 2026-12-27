@@ -19,7 +19,9 @@ Snapshot date 2026-12-27. This is a point-in-time freeze of the four idea-factor
 - Central ledger adapter near-duplicate candidates 1018
 - Automatic merges performed 0
 - Score records available 515, invalid unique cards 27, invalid card occurrences 66
-- Full test suite 34 passed
+- Full test suite 35 passed
+- Conflicting score-file IDs 0
+- Conflicting card title/claim IDs 233
 
 ## 1000-unique-ID check
 
@@ -74,13 +76,13 @@ The refreshed central ledger adapter contains exactly 1,000 rows and 1,000 uniqu
 | `outputs/current_ledger.cards.json` | 1000 | 1000 | 0.0 / 0.0 / 51.0 / 10.1035 | {'unclassified': 203, 'missing': 755, 'mock_only': 42} | {'STOP_OR_MERGE': 1000} |
 ## Field consistency
 
-The consistency pass found 27 invalid authoritative unique cards and 66 invalid card occurrences. These are retained for audit and are not silently repaired.
+The consistency pass found 27 invalid authoritative unique cards and 66 invalid card occurrences. It also found 233 IDs whose duplicate card representations disagree in title or claim. These records are retained for audit and are not silently repaired.
 
 Machine score field is `idea_score`. Legacy prose labels such as `P-Idea score` are not compared to that field without an explicit mapping.
 
 ## Self-audit findings and changes
 
-P-Idea now labels novelty-only scores as `novelty_only_unvalidated`, forces malformed cards into `STOP_OR_MERGE` even when their novelty component is high, and preserves input-validation errors. The near-duplicate audit now separates high-confidence merge suggestions from medium-confidence observe suggestions. No cards are auto-merged.
+P-Idea now labels novelty-only scores as `novelty_only_unvalidated`, forces malformed cards into `STOP_OR_MERGE` even when their novelty component is high, preserves input-validation errors, and reports conflicting duplicate card content. The near-duplicate audit now separates high-confidence merge suggestions from medium-confidence observe suggestions. No cards are auto-merged.
 
 Most cards still have no independent mechanism, causal, holdout, cross-task, strong-baseline, artifact-control, or reproducibility evidence. All unified records remain `STOP_OR_MERGE`. A nonzero IdeaScore reflects rated idea dimensions and does not establish empirical validation.
 

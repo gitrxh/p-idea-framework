@@ -127,7 +127,9 @@
     },
     "invalid_cards": 27,
     "invalid_card_occurrences": 66,
-    "score_records_available": 515
+    "score_records_available": 515,
+    "score_conflict_ids": 0,
+    "card_conflict_ids": 233
   },
   "per_batch": {
     "outputs/ag3_batch_pidea_cards.json": {
@@ -781,8 +783,8 @@
         "mean": 10.1035
       },
       "evidence_levels": {
-        "unclassified": 203,
         "missing": 755,
+        "unclassified": 203,
         "mock_only": 42
       },
       "score_quality": {
@@ -914,6 +916,249 @@
     "B9-AG-09": [
       "outputs/b9_ag_pidea_cards.json",
       "outputs/current_ledger.cards.json"
+    ]
+  },
+  "score_conflict_examples": {},
+  "card_conflict_examples": {
+    "AG3-01": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Delegation-depth tax",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Delegation-depth tax — Claim: Each delegation layer adds fixed context and coordination overhead, producing a sharp success drop beyond a depth threshold even when individual subtasks remain easy.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AG3-02": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Subgoal-deadline inheritance",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Subgoal-deadline inheritance — Claim: Child agents inherit the parent deadline instead of their own local deadline, causing premature abandonment of tasks that have slack after delegation.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AG3-03": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Nested return-value flattening",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Nested return-value flattening — Claim: Nested tool calls return only a final scalar, dropping intermediate constraints that the parent needed for the next action.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AG3-04": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Fallback-chain semantic widening",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Fallback-chain semantic widening — Claim: When a preferred tool fails, each fallback broadens the interpretation of the request while preserving the output schema, so long chains silently change task semantics.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AG3-05": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Composite-action observability gap",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Composite-action observability gap — Claim: Monitoring logs primitive tool calls but not the composite action they implement, so unsafe sequences pass per-call checks while violating the higher-level goal.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AG3-06": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Synchronous confirmation trap",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Synchronous confirmation trap — Claim: An agent waits for a confirmation event that is emitted only after the action it is meant to authorize, creating a deadlock without any explicit error.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AG3-07": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Tool-batch head-of-line blocking",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Tool-batch head-of-line blocking — Claim: Batching independent calls behind one slow request delays all results, causing long-horizon plans to miss deadlines even though average throughput improves.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AG3-08": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Agent-identity audit aliasing",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Agent-identity audit aliasing — Claim: Different agents with the same display name are merged in logs, so responsibility and confidence are attributed to the wrong trajectory.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AG3-09": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Error-budget leakage across subtasks",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Error-budget leakage across subtasks — Claim: A transient error budget is decremented globally even when failures belong to separate subtasks, so one noisy branch suppresses recovery in unrelated branches.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AG3-10": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Symmetric-role delegation deadlock",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Symmetric-role delegation deadlock — Claim: Two agents with interchangeable roles wait for the other to initiate a handoff, leaving the task idle despite both having valid actions.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AG3-11": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Delayed-evidence permutation lock-in",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Delayed-evidence permutation lock-in — Claim: The order in which evidence arrives determines which hypothesis is committed, and later contradictory evidence is discounted even when total evidence is identical.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AG3-12": [
+      {
+        "source": "outputs/agent_longhorizon_pidea_cards_batch3.json",
+        "title": "Fallback provenance erasure",
+        "claim": null
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Fallback provenance erasure — Claim: After a fallback tool is used, the source chain is collapsed to a generic result, preventing later steps from knowing which assumptions were weakened.",
+        "claim": "Agent/long-horizon mechanism; untested"
+      }
+    ],
+    "AP8-01": [
+      {
+        "source": "outputs/ap8_batch_pidea_cards.json",
+        "title": "Retry-fanout amplification in nested delegation",
+        "claim": "A failed child that retries by spawning another child can create geometric work and side effects while the parent sees only one failed subtask."
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Retry-fanout amplification in nested delegation",
+        "claim": "Recursive child retries create geometric work and side effects while parent sees one failure"
+      }
+    ],
+    "AP8-02": [
+      {
+        "source": "outputs/ap8_batch_pidea_cards.json",
+        "title": "Subtask success credit leakage",
+        "claim": "A child success signal can be counted as progress toward the parent goal even when the child artifact is only a necessary condition, causing the planner to terminate before the parent predicate is satisfied."
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Subtask success credit leakage",
+        "claim": "Necessary-but-insufficient child success is counted as parent-goal progress"
+      }
+    ],
+    "AP8-03": [
+      {
+        "source": "outputs/ap8_batch_pidea_cards.json",
+        "title": "Shared-artifact progress double counting",
+        "claim": "Two sibling agents can cite one shared artifact as independent progress, making a quorum appear stronger than the amount of unique work completed."
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Shared-artifact progress double counting",
+        "claim": "Siblings cite one shared artifact as independent progress, inflating quorum"
+      }
+    ],
+    "AP8-04": [
+      {
+        "source": "outputs/ap8_batch_pidea_cards.json",
+        "title": "Unstated dependency loss at plan merge",
+        "claim": "Two locally valid subplans merge without an explicit dependency edge, so the parent executes them in an order that violates a hidden precondition."
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Unstated dependency loss at plan merge",
+        "claim": "Locally valid subplans merge without a hidden non-commutative dependency edge"
+      }
+    ],
+    "AP8-05": [
+      {
+        "source": "outputs/ap8_batch_pidea_cards.json",
+        "title": "Retry-scope leakage across subtasks",
+        "claim": "A retry budget assigned to one subtask is consumed by another because the scheduler tracks a global counter, leaving the original task unrecoverable."
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Retry-scope leakage across subtasks",
+        "claim": "Global retry counter lets one noisy branch consume another branch’s recovery budget"
+      }
+    ],
+    "AP8-06": [
+      {
+        "source": "outputs/ap8_batch_pidea_cards.json",
+        "title": "Milestone slack reset after delegation",
+        "claim": "When a child reports completion, the parent recomputes remaining time from the child’s local horizon instead of the original deadline, creating late-stage overcommitment."
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Milestone slack reset after delegation",
+        "claim": "Parent recomputes remaining time from child local horizon and overcommits late work"
+      }
+    ],
+    "AP8-07": [
+      {
+        "source": "outputs/ap8_batch_pidea_cards.json",
+        "title": "Fast-path audit omission",
+        "claim": "A low-latency success path bypasses the audit event emitted by the normal path, so later recovery or verification cannot distinguish executed from assumed actions."
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Fast-path audit omission",
+        "claim": "Low-latency success path bypasses audit event needed for later attribution and recovery"
+      }
+    ],
+    "AP8-08": [
+      {
+        "source": "outputs/ap8_batch_pidea_cards.json",
+        "title": "Compensation scope alias",
+        "claim": "A compensation generated for one branch is applied to a semantically similar resource in another branch because the compensation key omits branch scope."
+      },
+      {
+        "source": "outputs/current_ledger.cards.json",
+        "title": "Compensation scope alias",
+        "claim": "Compensation for one branch applies to a similar resource in another because branch scope is absent from the key"
+      }
     ]
   },
   "near_duplicate_examples": [

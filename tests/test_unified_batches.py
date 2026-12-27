@@ -57,6 +57,17 @@ class UnifiedBatchAuditTests(unittest.TestCase):
             report = MODULE.audit([root], None)
             self.assertEqual(report["counts"]["near_duplicate_merge_candidates"], 1)
 
+    def test_conflicting_score_files_are_reported(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory)
+            card = {"id": "A-1", "title": "a", "claim": "x", "closest_prior": [], "novelty": {"status": "missing"},
+                    "dimensions": {k: {"status": "missing", "score": None} for k in MODULE.DIMENSIONS}}
+            (root / "cards.json").write_text(json.dumps([card]), encoding="utf-8")
+            (root / "r1_scores.json").write_text(json.dumps([{"id": "A-1", "idea_score": 10, "coverage": 0.1, "status": "STOP_OR_MERGE"}]), encoding="utf-8")
+            (root / "r2_scores.json").write_text(json.dumps([{"id": "A-1", "idea_score": 20, "coverage": 0.2, "status": "OBSERVE"}]), encoding="utf-8")
+            report = MODULE.audit([root], None)
+            self.assertEqual(report["overall"]["score_conflict_ids"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()
