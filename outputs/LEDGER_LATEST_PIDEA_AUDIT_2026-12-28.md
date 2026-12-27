@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:32:34.304904+00:00`
+- Generated UTC: `2026-12-27T18:36:07.786966+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -170,3 +170,8 @@
 ## Round39 compensation and ownership audit
 - Compensation scope is `STOP_OR_MERGE/zero-add`. Full rollback loses 0.4008 valid effects, while dependency-scoped compensation preserves them with 0.02011 residual under 10% scope misclassification.
 - Delegated repair ownership is `STOP_OR_MERGE/zero-add` and merges into AP6-08/authority audit. Transcript-only owner routing is about .5012 versus owner-aware 1.0, with direct public coverage.
+
+
+## Round40 section evidence and selection-aware verification
+- Section-scoped evidence is `STOP_OR_MERGE/zero-add` and merges into BP-00 surface-validity audit. Claim-support rises from .6909 to .9705 and cross-section leakage falls from 30.91% to 2.95%, with direct public coverage.
+- Selection-aware verification is `STOP_OR_MERGE/zero-add`. Discovery-data reuse false-positive is .4833 versus .0833 under participant-disjoint/precommitted replay. Bonferroni control is zero, while CogEEGAgent and adaptive data analysis directly cover the family.
