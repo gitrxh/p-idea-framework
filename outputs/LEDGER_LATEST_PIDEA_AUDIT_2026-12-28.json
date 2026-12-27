@@ -2359,6 +2359,15 @@
       "permutation_invariant_set_rows": "STOP_OR_MERGE/zero-add",
       "long_video_keyframe_coverage": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
+    },
+    "batch005_long_context_followup": {
+      "provisional_idea_quality": 74,
+      "provisional_evidence_completion": 36,
+      "status": "PROVISIONAL_CPU_ONLY",
+      "main_score_table_changed": false,
+      "major_or_best_paper": false,
+      "finding": "long-context/unseen composition not robust",
+      "next_decision": "use real tiny transformer or stop symbolic toy accumulation"
     }
   },
   "protocol_pending_notes": [
@@ -2430,7 +2439,7 @@
       "round": "BATCH005",
       "id": "BATCH005-HEAD-SPECIFIC-ATTENTION-ENTROPY",
       "idea_quality_score": 74,
-      "evidence_completion_score": 34,
+      "evidence_completion_score": 36,
       "status": "PROVISIONAL_CPU_ONLY",
       "reason": "Role-conditioned attention targets reduce no-target MSE (.003270) to .000167, about 19.6x, but head roles are oracle/symbolic and there is no learned transformer or natural-language holdout. Global entropy collapse/regularization is a direct neighbor.",
       "blocking_gates": [
@@ -2440,7 +2449,8 @@
         "cross_model_external_validity"
       ],
       "major_or_best_paper": false,
-      "follow_up_evidence": "Tiny 2-head symbolic decoder learns role probes: copy .000875→.000175, mean .002481→.000186, unseen 50%-mix .000176→.0000113; role permutation reverses gains to copy .001618, mean .005709, mix .000417."
+      "follow_up_evidence": "Input-conditioned position model at L4 with L8+unseen 50% holdout is unstable: none copy8=.1283/mean8=.000392/mix8=.0671; role copy8=.1255/mean8=.000873/mix8=.0619; permutation=.1270/.001071/.0627. Role-conditioned mean worsens and no clean permutation reversal appears.",
+      "decision_note": "Keep IQ=74 provisional, update EC=36. If continued, move to a real tiny transformer or stop symbolic toy accumulation."
     }
   ]
 }

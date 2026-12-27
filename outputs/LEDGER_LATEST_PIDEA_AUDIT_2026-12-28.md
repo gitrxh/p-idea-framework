@@ -402,3 +402,8 @@
 - Permutation-invariant set rows are `STOP_OR_MERGE/zero-add`: shuffled 5-row/.2009 and unseen 6-row/.1672 versus invariant-min=1.
 - Long-video keyframe coverage is `STOP_OR_MERGE/zero-add`: first-4 late holdout=.4968 with coverage=0, while uniform/random are about .56 with coverage≈.12.
 - No Idea Quality or Evidence Completion field changed.
+
+
+### BATCH005 long-context follow-up
+- Provisional IQ remains 74 and EC updates to 36. In the input-conditioned position model, L8 plus unseen 50% combinations are unstable. Role-conditioned mean error worsens and permutation does not yield a clean reversal.
+- Do not keep stacking symbolic toys. The next step is a real tiny transformer gate, otherwise stop this branch. Main scores and award status remain unchanged.
