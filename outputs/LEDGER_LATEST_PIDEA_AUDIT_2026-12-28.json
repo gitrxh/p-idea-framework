@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 158,
+    "zero_add_note_count": 160,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1652,6 +1652,18 @@
       "id": "NEW-R7-03-CONTEXT-KEYED-VERIFIER-MEMO",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Existing verifier memoization/context-card refinement. For 20 plans, text-only cache has development false accept=0/correct=1 but holdout false accept=.231 and correct=.554; context-keyed and no-cache holdout false accept=0/correct=1 with hits .94. CPU sanity only, so no IQ upgrade."
+    },
+    {
+      "round": "Round94",
+      "id": "PERMUTATION-INVARIANT-SET-ROWS",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Position-first sorted rows score 1 on development but fall to .2009 on shuffled 5-row and .1672 on unseen 6-row; invariant-min reaches 1. Deep Sets, Universal Approximation on Sets and permutation-invariant neural network literature directly cover the mechanism. Keep as set-order regression protocol."
+    },
+    {
+      "round": "Round95",
+      "id": "LONG-VIDEO-KEYFRAME-COVERAGE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "First-4 keyframes score 1 on early development but late holdout=.4968 with coverage=0; uniform/random are about .56 with coverage≈.12. KFS-Bench, Moment-Video and adaptive/query-conditioned keyframe sampling directly cover the family. Keep as long-video coverage regression protocol."
     }
   ],
   "latest_update": {
@@ -2340,6 +2352,12 @@
       "new_independent_cards": 0,
       "decision": "STOP_OR_MERGE/zero-add",
       "evidence_update": "existing verifier memoization/context card refinement",
+      "scores_changed": false
+    },
+    "round94_95_set_video": {
+      "new_independent_cards": 0,
+      "permutation_invariant_set_rows": "STOP_OR_MERGE/zero-add",
+      "long_video_keyframe_coverage": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
     }
   },

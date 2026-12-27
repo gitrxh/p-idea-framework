@@ -396,3 +396,9 @@
 
 ## NEW-R7-03 context-keyed verifier memo
 - NEW-R7-03 is an existing verifier memoization/context-card refinement and remains `STOP_OR_MERGE/zero-add`. Text-only cache holdout false accept=.231 and correct=.554, while context-keyed/no-cache holdout false accept=0 and correct=1.
+
+
+## Round94–95 set order and video coverage
+- Permutation-invariant set rows are `STOP_OR_MERGE/zero-add`: shuffled 5-row/.2009 and unseen 6-row/.1672 versus invariant-min=1.
+- Long-video keyframe coverage is `STOP_OR_MERGE/zero-add`: first-4 late holdout=.4968 with coverage=0, while uniform/random are about .56 with coverage≈.12.
+- No Idea Quality or Evidence Completion field changed.
