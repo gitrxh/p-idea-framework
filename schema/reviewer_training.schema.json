@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "P-Idea Reviewer Training Record",
+  "type": "object",
+  "required": ["id", "year", "split", "blind_input", "p_idea", "held_out_target", "provenance"],
+  "properties": {
+    "id": {"type": "string"},
+    "year": {"type": "integer", "enum": [2026, 2027]},
+    "split": {"type": "string", "enum": ["train", "validation", "test"]},
+    "blind_input": {"type": "object", "required": ["title", "abstract", "keywords"], "properties": {"title": {"type": "string"}, "abstract": {"type": "string"}, "keywords": {"type": "array"}}},
+    "p_idea": {"type": "object", "required": ["n0_innovation", "idea_quality_score", "evidence_completion"], "properties": {"n0_innovation": {"type": ["number", "null"]}, "idea_quality_score": {"type": ["number", "null"]}, "evidence_completion": {"type": "null"}, "primary_ranking_eligible": {"const": false}}},
+    "held_out_target": {"type": "object", "required": ["label_type", "reviewer_average"], "properties": {"label_type": {"const": "reviewer_overall_rating_proxy"}, "reviewer_average": {"type": ["number", "null"]}, "reviewer_scale": {"type": "string"}, "decision_label": {"type": ["string", "null"]}}},
+    "provenance": {"type": "object", "required": ["input_fields", "review_text_in_input", "decision_in_input"], "properties": {"input_fields": {"const": ["title", "abstract", "keywords"]}, "review_text_in_input": {"const": false}, "decision_in_input": {"const": false}}}
+  }
+}
