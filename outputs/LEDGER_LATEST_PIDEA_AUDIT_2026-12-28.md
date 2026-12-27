@@ -246,3 +246,8 @@
 - Visual equation icon binding is `STOP_OR_MERGE/zero-add`: default formula development accuracy is 1.0, but unseen-count accuracy is .0820 and unbound permutation is .4956, while label-bound control is 1.0.
 - Shell command transport is `STOP_OR_MERGE/zero-add`: nested-quote parser development accuracy is 1.0, but holdout sensitive success is .1982 and exact state is .4364. Shell-escape, typed-args and base64 controls reach 1.0.
 - Both remain regression controls with direct literature coverage. No Idea Quality, Evidence Completion, status or award field changed.
+
+
+## Round81 chart axis scale and stream reassembly
+- Chart-axis-scale is `STOP_OR_MERGE/zero-add`: linear-axis development accuracy is 1.0, but log-axis holdout linear accuracy is 0, while axis-scale-aware control is 1.0. This is a chart regression control with direct public coverage.
+- Stream chunk reassembly remains `pending strict dedup` and is not scored. No card, Idea Quality, Evidence Completion, status or award field is created or changed.

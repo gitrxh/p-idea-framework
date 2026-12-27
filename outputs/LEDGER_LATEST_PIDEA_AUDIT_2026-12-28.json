@@ -1404,6 +1404,12 @@
       "id": "SHELL-COMMAND-TRANSPORT",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Nested-quote parser development accuracy=1.0 but holdout sensitive success=.1982 and exact state=.4364; shell-escape, typed-args and base64 controls=1.0. QuoteBench arXiv:2608.13547 and Microsoft CLI transport guidance directly cover the family. Keep as command-transport regression control."
+    },
+    {
+      "round": "Round81",
+      "id": "CHART-AXIS-SCALE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Linear-axis development accuracy=1.0 but log-axis holdout linear accuracy=0; axis-scale-aware control=1.0. EncQA (arXiv:2508.04650), ChartQA (arXiv:2203.10244) and ChartMuseum (arXiv:2505.13444) directly cover chart understanding and scale semantics. Keep as chart-axis regression control."
     }
   ],
   "latest_update": {
@@ -1873,7 +1879,21 @@
       "visual_equation_icon_binding": "STOP_OR_MERGE/zero-add",
       "shell_command_transport": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
+    },
+    "round81": {
+      "new_independent_cards": 0,
+      "chart_axis_scale": "STOP_OR_MERGE/zero-add",
+      "stream_chunk_reassembly": "pending strict dedup, not scored",
+      "scores_changed": false
     }
   },
-  "protocol_pending_notes": []
+  "protocol_pending_notes": [
+    {
+      "round": "Round81",
+      "id": "STREAM-CHUNK-REASSEMBLY",
+      "status": "pending_strict_dedup",
+      "decision": "not_scored",
+      "reason": "Stream chunk reassembly JSON has not received a strict literature-dedup report. Preserve missing and do not create a card or score."
+    }
+  ]
 }
