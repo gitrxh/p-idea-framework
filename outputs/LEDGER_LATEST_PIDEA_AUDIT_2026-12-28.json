@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "9056088e5cc4eaf55031228bd5f1c41955ae20144a75ab19936a079369739d85",
     "source_last_write_utc": "2026-12-27T17:29:18.842706+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:29:59.150366+00:00",
-    "scope": "30 independent cards plus protocol merge, zero-add and PCFC real-data dedup notes",
+    "snapshot_generated_utc": "2026-12-27T17:33:38.886826+00:00",
+    "scope": "30 independent cards plus protocol merge and zero-add notes through RPAI-01",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 1,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 2
+    "zero_add_note_count": 3
   },
   "rows": [
     {
@@ -596,6 +596,11 @@
         "SSS-01"
       ],
       "reason": "Rank-2 concentrated edit is directly covered by DiKE, S2RKE, SEED, ROME and MEMIT. Keep only as a replication/control protocol."
+    },
+    {
+      "id": "RPAI-01",
+      "decision": "ZERO_ADD",
+      "reason": "Round25 independent tiny-policy deltas were near zero and far below the earlier hand-crafted 33.3pp result. ReCo/TGRL cover rollout concentration and gradient imbalance. Keep only as protocol/negative replication, with no new Idea Quality."
     }
   ]
 }
