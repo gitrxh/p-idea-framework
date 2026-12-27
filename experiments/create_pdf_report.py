@@ -106,7 +106,7 @@ def build_story(audit: dict) -> list:
     story = []
     story += [Spacer(1, 30 * mm), p("P-Idea v0.2", "title"), p("大模型研究 idea 的离线前置筛选报告", "subtitle")]
     story += [p("当前版本说明", "h2"), p("本报告说明 P-Idea 如何把创新性、机制、反例、证据和执行合同合并为一个可审计的 idea 阶段资源决策工具。它用于决定一个方向是否值得继续验证，不用于替代完整论文评审。", "callout")]
-    story += [p("报告快照", "h2"), table([["项目", "当前值"], ["协议版本", "P-Idea v0.2"], ["中央 ledger", "1,000 个唯一 ID"], ["统一源文件视图", f"{counts['unique_ids']} 个唯一 ID，{counts['card_occurrences']} 条记录"], ["测试", "35 passed"], ["接收概率", "本报告不计算"], ["最新提交", "d6ba938"],], [52 * mm, 118 * mm])]
+    story += [p("报告快照", "h2"), table([["项目", "当前值"], ["协议版本", "P-Idea v0.2"], ["中央 ledger", "1,000 个唯一 ID"], ["统一源文件视图", f"{counts['unique_ids']} 个唯一 ID，{counts['card_occurrences']} 条记录"], ["测试", "37 passed"], ["接收概率", "本报告不计算"], ["最新提交", "4efe771"],], [52 * mm, 118 * mm])]
     story += [Spacer(1, 15 * mm), p("适用范围", "h2"), p("只面向大模型相关研究 idea。应用型 idea 可以使用 code-only 执行合同，用脚本、固定输入和离线指标完成审计，不要求实机演示。", "body"), PageBreak()]
 
     story += [p("一、P-Idea 报告包含什么", "h1")]
