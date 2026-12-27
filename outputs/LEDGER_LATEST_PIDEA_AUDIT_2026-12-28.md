@@ -283,3 +283,9 @@
 - Cross-platform filename identity is `STOP_OR_MERGE/zero-add`: raw case/Unicode/separator holdout success is 0, while NFC+casefold reaches 1.
 - Dual-view artifact consistency is `STOP_OR_MERGE/zero-add`: internal-only checking has false accept=1.0 for clipping/layout bugs, while dual-view checking has false accept=0.
 - Line-ending preservation remains `pending strict dedup` and is not scored.
+
+
+## Round85–86 delivery environment controls
+- Line-ending preservation is `STOP_OR_MERGE/zero-add`: fixed-LF/fixed-CRLF policies fail mixed holdout, while detected-EOL preservation reaches 1.0 with clean false alarm 0.
+- File permission mode preservation is `STOP_OR_MERGE/zero-add`: content-only handling fails execute-required holdout, while mode-aware handling reaches 1.0 without unnecessary execution.
+- Both remain environment/delivery regression controls. No Idea Quality or Evidence Completion upgrade is made.

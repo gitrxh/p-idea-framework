@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 129,
+    "zero_add_note_count": 131,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -77,7 +77,7 @@
       "OBSERVE": 4
     },
     "status_count_policy": "status_counts is novelty-ranking status. systems_watch_status_counts includes APP-EVAL-CACHE as a narrow systems watch.",
-    "protocol_pending_note_count": 1
+    "protocol_pending_note_count": 0
   },
   "rows": [
     {
@@ -1477,6 +1477,18 @@
       "id": "DUAL-VIEW-ARTIFACT-CONSISTENCY",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Internal-only view has false accept=1.0 for clipping/layout bugs, while dual-view checking has false accept=0. MKA, MatToolBench and OSWorld-Science directly cover multimodal artifact consistency. Keep as dual-view regression control."
+    },
+    {
+      "round": "Round85",
+      "id": "LINE-ENDING-PRESERVATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "On 60 seeds×1000 CPU replay, LF-only development makes all policies 1.0, while independent LF/CRLF/no-final-newline holdout gives fixed-LF overall≈.5336 and fixed-CRLF≈.4664. Detected-EOL preservation reaches 1.0 across variants with clean false alarm 0. OpenCode issue #37090, OpenAI Codex #25048/#9914 and Copilot CLI #694 directly cover the family. Keep only as environment/delivery regression control and do not upgrade Evidence Completion."
+    },
+    {
+      "round": "Round86",
+      "id": "FILE-PERMISSION-MODE-PRESERVATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Development replay uses read-only files and all policies score 1.0. Holdout execute-required share is 70.0633%; content-only overall=.299367 with execute success=0, preserve-mode=1.0 with no unnecessary execute, while all-rwx utility=1.0 but unnecessary execute=1.0. POSIX/GNU permission semantics and AuthBench directly cover the mechanism. Keep as environment/delivery regression control."
     }
   ],
   "latest_update": {
@@ -1989,6 +2001,13 @@
       "line_ending_preservation": "pending strict dedup, not scored",
       "scores_changed": false,
       "active_pending_strict_dedup": 1
+    },
+    "round85_86": {
+      "new_independent_cards": 0,
+      "line_ending_preservation": "STOP_OR_MERGE/zero-add",
+      "file_permission_mode_preservation": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false,
+      "active_pending_strict_dedup": 0
     }
   },
   "protocol_pending_notes": [
@@ -2019,9 +2038,10 @@
     {
       "round": "Round85",
       "id": "LINE-ENDING-PRESERVATION",
-      "status": "pending_strict_dedup",
-      "decision": "not_scored",
-      "reason": "Line-ending preservation has no complete strict-dedup report yet. Preserve missing and do not create a card or score."
+      "status": "resolved_zero_add",
+      "decision": "STOP_OR_MERGE/zero-add",
+      "reason": "Line-ending preservation has no complete strict-dedup report yet. Preserve missing and do not create a card or score.",
+      "resolved_round": "Round85-86"
     }
   ]
 }
