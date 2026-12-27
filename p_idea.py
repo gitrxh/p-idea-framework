@@ -519,7 +519,10 @@ def _classify_status(conservative: float, novelty: int, gates: dict[str, str], s
     elif idea_quality is not None and idea_quality >= 70 and evidence_completion is not None and evidence_completion >= 70 and (critical_fail or critical_unknown or not all_pass):
         status = "HIGH_SCORE_BLOCKED"
     elif conservative < 55:
-        status = "STOP_OR_MERGE"
+        # Continue the two-axis policy for the rest of the low legacy band.
+        # A moderate quality signal should remain observable even when the
+        # composite is depressed by missing evidence fields.
+        status = "OBSERVE" if idea_quality is not None and idea_quality >= 55 else "STOP_OR_MERGE"
     elif critical_fail or critical_unknown:
         status = "HIGH_SCORE_BLOCKED" if conservative >= 70 else "OBSERVE"
     elif conservative < 70:

@@ -234,6 +234,17 @@ class PIdeaTests(unittest.TestCase):
         self.assertLessEqual(result["conservative_score"], 40)
         self.assertEqual(result["status"], "OBSERVE")
 
+    def test_moderate_quality_is_observe_across_entire_low_composite_band(self):
+        value = card()
+        value["novelty"]["core"] = {"new_problem": 1, "new_paradigm": 0, "insight": 2, "new_scenario": 1, "new_algorithm": 0}
+        for key, score in {"mechanism": 4, "falsifiability": 4, "value": 3, "feasibility": 4}.items():
+            value["dimensions"][key] = {"status": "rated", "score": score, "evidence": ["idea-level rationale"]}
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertGreaterEqual(result["idea_quality_score"], 55)
+        self.assertGreater(result["conservative_score"], 40)
+        self.assertLess(result["conservative_score"], 55)
+        self.assertEqual(result["status"], "OBSERVE")
+
     def test_gate_audit_separates_unknown_partial_and_failed(self):
         value = card()
         value["gates"] = {gate: "pass" for gate in p_idea.GATES}
