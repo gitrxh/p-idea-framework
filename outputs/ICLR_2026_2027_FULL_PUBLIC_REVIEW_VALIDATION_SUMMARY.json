@@ -1,0 +1,72 @@
+{
+  "protocol": "P-Idea v0.3 abstract-only structural screen",
+  "score_role": "diagnostic_baseline_only",
+  "primary_ranking_eligible": false,
+  "calibration_status": "uncalibrated_structural_proxy",
+  "blind_input_fields": [
+    "title",
+    "abstract",
+    "keywords"
+  ],
+  "post_score_stratification_field": "primary_area",
+  "full_result_compressed_path": "F:\\pidea_iclr_outputs\\ICLR_2026_2027_FULL_PUBLIC_REVIEW_VALIDATION.json.gz",
+  "counts": {
+    "iclr2026_main": 19814,
+    "iclr2027_public_paperlist": 42762,
+    "total": 62576,
+    "iclr2027_decision_notes": 32951
+  },
+  "by_year": {
+    "2026": {
+      "n_reviewer_average": 19474,
+      "n0_vs_reviewer_average": {
+        "spearman": -0.009861,
+        "kendall": -0.006928,
+        "pearson": -0.012855,
+        "bootstrap_95ci": [
+          -0.024415,
+          0.005703
+        ]
+      },
+      "idea_quality_proxy_vs_reviewer_average": {
+        "spearman": -0.010229,
+        "kendall": -0.007134,
+        "pearson": -0.011031
+      },
+      "descriptive_decision_auc": 0.504365,
+      "decision_counts": {
+        "Withdraw": 5210,
+        "Reject": 8345,
+        "Accept": 5351,
+        "Desk Reject": 908
+      }
+    },
+    "2027": {
+      "n_reviewer_average": 40777,
+      "n0_vs_reviewer_average": {
+        "spearman": -0.019824,
+        "kendall": -0.014118,
+        "pearson": -0.0192,
+        "bootstrap_95ci": [
+          -0.028958,
+          -0.009028
+        ]
+      },
+      "idea_quality_proxy_vs_reviewer_average": {
+        "spearman": -0.009203,
+        "kendall": -0.006602,
+        "pearson": -0.011626
+      },
+      "descriptive_decision_auc": 0.49403,
+      "decision_counts": {
+        "Accept": 10876,
+        "Reject": 22056,
+        "missing_decision": 9811,
+        "Conditional Accept": 19
+      }
+    }
+  },
+  "construct_warning": "reviewer_average is overall review score, not direct human innovation label",
+  "evidence_completion": "missing during blind screen",
+  "p_accept": "never emitted"
+}

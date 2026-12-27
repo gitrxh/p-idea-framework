@@ -179,3 +179,11 @@ CLI 输出的 `status_layers` 会显式记录 `failed_gates`、`unknown_gates`�
 - [InnoEval paper notes and code pointer](https://github.com/zhaoyang97/Paper-Notes/blob/main/docs/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r.md)。吸收了 idea 六元组、论文/网页/代码的异构检索、证据接地、五维解耦评审、多人格委员会，以及点评、成对和分组比较三种输出。
 
 本版本是内部研究筛选工具，尚未通过跨项目的人类标注校准。后续需要用已知 pilot 结果和独立评审做权重敏感性与一致性检查。
+## External abstract-only validation
+
+The ICLR 2026/2027 full-corpus experiment is documented in
+`docs/abstract_screen_protocol.md`. It uses an explicit blind allow-list and
+keeps the abstract-only structural score diagnostic-only until an independent
+originality calibration is available. Reviewer averages are held-out overall
+ratings, not human innovation labels.
+
