@@ -154,7 +154,7 @@ review scores and decision notes only as held-out reference outcomes.
 
 1. Join `submissions.id` to `reviews.forum_id` and `notes.forum_id`.
 2. Define the final-label set from `notes.kind == "decision"` and parse `content["decision"]`. Do not derive the label from `submissions.status`.
-3. For the primary idea-stage benchmark, input only `title`, `abstract`, `keywords` and `primary_area`. Keep official review text, reviewer scores and decision notes out of the scorer.
+3. For the primary idea-stage benchmark, input only `title`, `abstract` and `keywords`. Keep `primary_area` as a post-score stratification field, and keep official review text, reviewer scores and decision notes out of the scorer.
 4. Stratify by `primary_area`, and include a temporal split that uses review creation timestamps before the final decision date. This avoids accidentally using post-rebuttal text as if it were available at idea time.
 5. Extract a large-model subset by first selecting `primary_area` containing `foundation`, `frontier`, `LLM`, `language`, `NLP` or `agent`, then auditing title/abstract matches for terms such as `large language model`, `LLM`, `language model`, `instruction tuning`, `reasoning`, `tool use`, `RAG`, `RLHF`, `DPO` and `agent`. Report the matching rule and manual exclusions.
 6. Keep `Conditional Accept` separate from `Accept` in the primary analysis. It is a real public decision value in the snapshot and should not be silently collapsed.
