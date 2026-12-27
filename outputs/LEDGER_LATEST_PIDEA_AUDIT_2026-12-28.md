@@ -392,3 +392,7 @@
 ## Round95 tool-output truncation and recovery
 - Tool-output truncation/recovery is `STOP_OR_MERGE/zero-add`: head-only shifted/overall=.249/.472, tail=.502/.650, head-tail=.751/.825 with middle failure, while spill-to-file pointers reach 1.0.
 - Public tool-chain issues directly cover the failure mode. No Idea Quality or Evidence Completion upgrade is made.
+
+
+## NEW-R7-03 context-keyed verifier memo
+- NEW-R7-03 is an existing verifier memoization/context-card refinement and remains `STOP_OR_MERGE/zero-add`. Text-only cache holdout false accept=.231 and correct=.554, while context-keyed/no-cache holdout false accept=0 and correct=1.
