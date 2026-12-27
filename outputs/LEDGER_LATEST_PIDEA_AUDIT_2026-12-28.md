@@ -413,3 +413,9 @@
 - Tool-call ID pairing is `STOP_OR_MERGE/zero-add`: strict unique pairing=1 while permissive pairing has silent misbinding=.35175.
 - CSV quoted-field parsing is `STOP_OR_MERGE/zero-add`: naive parser fails special/unseen malformed holdouts, while RFC4180-style handling=1.
 - Progress/finalization is an existing TCC-family evidence refinement. Terminal-only or monotone terminal logic preserves final-before-late-progress.
+
+
+## Round96 negative-space, dependency frontier and scope leakage
+- Multimodal negative-space audit found no new independent card across the listed families.
+- APP-SD08 dependency frontier and VS4-08 scope leakage are existing-card refinements. Dynamic-import remains a strong frontier counterexample, and exact scope-fixture evidence is limited.
+- No Idea Quality, Evidence Completion, status or award field changed.

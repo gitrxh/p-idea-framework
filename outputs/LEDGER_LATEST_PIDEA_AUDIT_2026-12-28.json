@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 163,
+    "zero_add_note_count": 166,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1682,6 +1682,24 @@
       "id": "PROGRESS-FINALIZATION-LATE-EVENT",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Existing progress/finalization TCC-family evidence refinement. Last-event policy mixes progress-only abort, final-only, late progress and error-progress, while terminal-only/monotone-terminal preserves final-before-late-progress. No independent IQ upgrade."
+    },
+    {
+      "round": "Round96",
+      "id": "MULTIMODAL-NEGATIVE-SPACE",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Touch/force fusion, occlusion/visibility, audio-visual source binding, subtitle alignment, prompt injection, hierarchical labels and structured outputs all have direct papers or existing ledger cards. New independent cards=0; no experiment launched."
+    },
+    {
+      "round": "Round96",
+      "id": "APP-SD08-MINIMAL-DEPENDENCY-FRONTIER",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing notebook dependency-frontier card refinement. Current-kernel stale-B/C/dynamic-import are all 0; frontier replay stale-B/C=1.0 at cost 3 but dynamic-import=0; full rerun=1.0 at cost 5. Dynamic-import is a strong counterexample, so no IQ upgrade."
+    },
+    {
+      "round": "VS4-08",
+      "id": "VS4-08-SCOPE-LEAKAGE-PROOF-AGGREGATION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing scope/provenance-card refinement. Across 50×1000 symbolic episodes, naive mixed-scope concatenation accepts 100% invalid claims on dev and unseen scopes; scope gate yields 0% invalid and 100% decision accuracy, while same-scope control ties at 100%. Exact scope fixture evidence remains limited, so no IQ or Major upgrade."
     }
   ],
   "latest_update": {
@@ -2392,6 +2410,13 @@
       "tool_call_id_pairing": "STOP_OR_MERGE/zero-add",
       "csv_quoted_field_parser": "STOP_OR_MERGE/zero-add",
       "progress_finalization": "existing-card evidence refinement",
+      "scores_changed": false
+    },
+    "round96_negative_space_sd08_vs408": {
+      "new_independent_cards": 0,
+      "multimodal_negative_space": "STOP_OR_MERGE/zero-add",
+      "app_sd08_dependency_frontier": "existing-card refinement",
+      "vs4_08_scope_leakage": "existing-card refinement",
       "scores_changed": false
     }
   },
