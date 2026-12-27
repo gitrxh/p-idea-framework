@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "08d6e7ec9fadd61d308b0d8714511b72bdfb5dda7cca43f90c6f0ee9f4120447",
     "source_last_write_utc": "2026-12-27T17:25:03.408658+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:26:39.689071+00:00",
-    "scope": "30 independent ledger cards plus two non-independent protocol merge notes",
+    "snapshot_generated_utc": "2026-12-27T17:28:01.963374+00:00",
+    "scope": "30 independent cards plus protocol merge and Round23 zero-add notes",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -67,7 +67,8 @@
       "CHRONO-KEY"
     ],
     "strict_merge_override_count": 1,
-    "protocol_merge_note_count": 2
+    "protocol_merge_note_count": 2,
+    "zero_add_note_count": 2
   },
   "rows": [
     {
@@ -570,6 +571,29 @@
         "nearest_prior_map"
       ],
       "reason": "Directly covered by Proactive Service Agents, Runtime Control, NOMOS and CAST. Keep only as a narrow do(reversibility) measurement protocol if static gates fail under topic-pivot and consent-paraphrase controls."
+    }
+  ],
+  "zero_add_notes": [
+    {
+      "id": "ROUND23-NEGATIVE-SPACE",
+      "decision": "ZERO_ADD",
+      "cards": [
+        "NEG-03",
+        "NEG-11",
+        "RSP-07",
+        "TFA-10",
+        "DeltaLedger",
+        "adaptive-test-independence"
+      ],
+      "reason": "Strict public-neighbor/dedup audit found direct coverage, partial coverage or no independent mechanism. Do not assign new Idea Quality or Evidence Completion."
+    },
+    {
+      "id": "SSS-01",
+      "decision": "ZERO_ADD",
+      "cards": [
+        "SSS-01"
+      ],
+      "reason": "Rank-2 concentrated edit is directly covered by DiKE, S2RKE, SEED, ROME and MEMIT. Keep only as a replication/control protocol."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `08d6e7ec9fadd61d308b0d8714511b72bdfb5dda7cca43f90c6f0ee9f4120447`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T17:26:39.689071+00:00`
+- Generated UTC: `2026-12-27T17:28:01.963374+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -93,3 +93,7 @@
 ## Protocol merge notes (not independent cards)
 - **PCFC-HORIZON-MISMATCH** — merge into PCFC as a `do(horizon mismatch)` variable. No new Idea Quality or independent status. Real HCRC/MapTask session-level leaveout remains required.
 - **REVERSIBILITY-INITIATIVE** — `STOP_OR_MERGE` because Proactive Service Agents, Runtime Control, NOMOS and CAST cover the framework. Keep only a narrow reversibility intervention protocol.
+
+## Round23 zero-add notes (not independent cards)
+- **NEG-03, NEG-11, RSP-07, TFA-10, DeltaLedger, adaptive-test-independence** — direct/partial coverage or zero-add. No new Idea Quality or Evidence Completion.
+- **SSS-01** — rank-2 concentrated edit is directly covered by DiKE/S2RKE/SEED/ROME/MEMIT. Replication/control only, no independent score.
