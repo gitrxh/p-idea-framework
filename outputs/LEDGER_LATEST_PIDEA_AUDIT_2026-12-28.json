@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:52:41.136919+00:00",
-    "scope": "Round65-68 strict protocol refresh",
+    "snapshot_generated_utc": "2026-12-27T19:57:32.190979+00:00",
+    "scope": "Round69 reliability estimator and correlated consensus strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 90,
+    "zero_add_note_count": 92,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1242,6 +1242,18 @@
       "id": "JOIN-CARDINALITY",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Entity-aware join has exact accuracy 1.0; skewed naive MAE=.0939 and unseen skew MAE=.0704 with threshold accuracy 0. Data Agent Benchmark, Agents Propose Code Verifies Humans Decide, LongDA, ScienceAgentBench, ST-Bench and EarthDataBench directly cover joins and reconciliation. Keep as relational-cardinality regression control."
+    },
+    {
+      "round": "Round69",
+      "id": "PASSK-RELIABILITY-ESTIMATOR",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Independent-mode wrong pass@4=.9568 versus proper reliability=.2249; holdout wrong=.8380 versus proper=.0314. Beyond Pass@k (arXiv:2608.14711) directly covers the estimator validity issue. Keep as metric-validity regression."
+    },
+    {
+      "round": "Round69",
+      "id": "MULTIAGENT-CORRELATED-CONSENSUS",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Shared-bias majority=.2815, unanimity coverage=.7983 and unanimous risk=.8783. Co-Scientist/Nature 2026, Demystifying Multi-Agent Debate (arXiv:2601.19921) and INDIBATOR directly cover correlated consensus errors. Keep as correlated-error regression."
     }
   ],
   "latest_update": {
@@ -1603,6 +1615,12 @@
       "prng_portability": "STOP_OR_MERGE/zero-add",
       "semantic_query_avalanche": "STOP_OR_MERGE/zero-add",
       "join_cardinality": "STOP_OR_MERGE/zero-add",
+      "scores_changed": false
+    },
+    "round69": {
+      "new_independent_cards": 0,
+      "passk_reliability": "STOP_OR_MERGE/zero-add",
+      "correlated_consensus": "STOP_OR_MERGE/zero-add",
       "scores_changed": false
     }
   },
