@@ -251,6 +251,14 @@
         }
       }
     },
+    "gate_evidence": {
+      "type": "object",
+      "description": "Optional gate-to-evidence references. v0.3 reports missing references diagnostically.",
+      "additionalProperties": {
+        "type": "array",
+        "items": {"type": "string", "minLength": 1}
+      }
+    },
     "scope": {
       "type": "object",
       "properties": {

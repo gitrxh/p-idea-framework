@@ -42,6 +42,11 @@ EVIDENCE_COMPLETION_WEIGHTS: dict[str, float] = {
     "artifact_controls": 10.0,
     "reproducibility": 5.0,
 }
+# A quality score is eligible for the primary ranking only when it is based on
+# more than a novelty-only signal and covers at least four of the five quality
+# dimensions.  The raw axis remains available for diagnostics, but it is not a
+# ranking score below this threshold.
+MIN_PRIMARY_QUALITY_COVERAGE = 0.85
 # Keep causal_intervention as a compatibility alias for v0.1 cards.
 GATES = [
     "duplicate_check", "nearest_prior_map", "mechanism_causality",
@@ -98,6 +103,8 @@ def validate_card(card: Any) -> list[str]:
                     errors.append(f"dimensions.{name}.score must be numeric in [0, 5] when rated")
                 if "evidence" in cell and not isinstance(cell.get("evidence"), list):
                     errors.append(f"dimensions.{name}.evidence must be an array")
+                elif isinstance(value, (int, float)) and not isinstance(value, bool) and float(value) > 0 and not cell.get("evidence"):
+                    errors.append(f"dimensions.{name}.evidence must contain at least one reference when score is nonzero")
             elif status not in {"missing", "rated"}:
                 errors.append(f"dimensions.{name}.status must be missing or rated")
     gates = card.get("gates")
@@ -107,6 +114,14 @@ def validate_card(card: Any) -> list[str]:
         for gate, value in gates.items():
             if gate in GATES and value not in GATE_VALUES:
                 errors.append(f"gates.{gate} must be one of {sorted(GATE_VALUES)}")
+    gate_evidence = card.get("gate_evidence")
+    if gate_evidence is not None:
+        if not isinstance(gate_evidence, dict):
+            errors.append("gate_evidence must be an object")
+        else:
+            for gate, refs in gate_evidence.items():
+                if gate in GATES and (not isinstance(refs, list) or not refs or not all(isinstance(ref, str) and ref.strip() for ref in refs)):
+                    errors.append(f"gate_evidence.{gate} must be a non-empty string array")
     scope = card.get("scope")
     if "scope" in card and not isinstance(scope, dict):
         errors.append("scope must be an object")
@@ -210,6 +225,35 @@ def _gate_summary(card: dict[str, Any]) -> dict[str, str]:
             value = given.get("mechanism_causality")
         result[gate] = value if value in GATE_VALUES else "unknown"
     return result
+
+
+def _gate_evidence_audit(card: dict[str, Any], gates: dict[str, str]) -> dict[str, Any]:
+    """Report whether non-unknown gate states have traceable evidence refs.
+
+    This is diagnostic in v0.3. It does not silently rewrite a gate or score,
+    which preserves compatibility with older cards while making unsupported
+    ``pass`` claims visible for the next strict-input revision.
+    """
+    manifest = card.get("gate_evidence", {})
+    if not isinstance(manifest, dict):
+        manifest = {}
+    missing = []
+    provided = []
+    for gate, state in gates.items():
+        refs = manifest.get(gate)
+        if state == "unknown":
+            continue
+        if isinstance(refs, list) and refs and all(isinstance(ref, str) and ref.strip() for ref in refs):
+            provided.append(gate)
+        else:
+            missing.append(gate)
+    if not provided and not missing:
+        status = "not_applicable"
+    elif missing:
+        status = "partial" if provided else "missing"
+    else:
+        status = "complete"
+    return {"status": status, "provided_gates": provided, "missing_gates": missing}
 
 
 def _scope_flags(scope: dict[str, Any]) -> dict[str, bool]:
@@ -488,17 +532,32 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
         status = "STOP_OR_MERGE"
         layers["input_validation_blocked"] = True
         layers["input_validation_errors"] = input_errors
-    non_novelty = [name for name in details if name != "novelty"]
-    novelty_only = bool(details.get("novelty", {}).get("status") == "rated") and all(
-        details[name].get("status") in {"missing", "invalid"} for name in non_novelty
+    non_novelty = [name for name in dual_axis["idea_quality_details"] if name != "novelty"]
+    novelty_only = bool(dual_axis["idea_quality_details"].get("novelty", {}).get("status") == "rated") and all(
+        dual_axis["idea_quality_details"][name].get("status") in {"missing", "invalid"} for name in non_novelty
     )
     layers["score_quality"] = "novelty_only_unvalidated" if novelty_only else "mixed_or_evidence_rated"
+    quality_coverage = float(dual_axis["idea_quality_coverage"])
+    if novelty_only:
+        quality_ranking_eligible = False
+        quality_exclusion_reason = "novelty_only"
+    elif quality_coverage < MIN_PRIMARY_QUALITY_COVERAGE:
+        quality_ranking_eligible = False
+        quality_exclusion_reason = "quality_coverage_below_0.85"
+    else:
+        quality_ranking_eligible = True
+        quality_exclusion_reason = None
+    layers["quality_ranking_eligible"] = quality_ranking_eligible
+    layers["quality_exclusion_reason"] = quality_exclusion_reason
+    layers["quality_ranking_policy"] = "exclude novelty-only and quality coverage below 0.85"
     layers["primary_axes"] = {
         "idea_quality_score": dual_axis["idea_quality_score"],
         "idea_quality_score_status": dual_axis["idea_quality_score_status"],
         "evidence_completion_score": dual_axis["evidence_completion_score"],
         "evidence_completion_score_status": dual_axis["evidence_completion_score_status"],
         "evidence_gate_status": dual_axis["evidence_gate_status"],
+        "quality_ranking_eligible": quality_ranking_eligible,
+        "quality_exclusion_reason": quality_exclusion_reason,
         "interpretation": "Use the two axes for primary triage. Legacy composite fields remain for compatibility.",
     }
     result: dict[str, Any] = {
@@ -519,6 +578,8 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
         "idea_quality_coverage": dual_axis["idea_quality_coverage"],
         "idea_quality_score_status": dual_axis["idea_quality_score_status"],
         "idea_quality_details": dual_axis["idea_quality_details"],
+        "quality_ranking_eligible": quality_ranking_eligible,
+        "quality_exclusion_reason": quality_exclusion_reason,
         "evidence_completion_score": dual_axis["evidence_completion_score"],
         "evidence_completion_raw_score": dual_axis["evidence_completion_raw_score"],
         "evidence_completion_coverage": dual_axis["evidence_completion_coverage"],
@@ -527,6 +588,7 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
         "evidence_completion_details": dual_axis["evidence_completion_details"],
         "status": status, "status_layers": layers, "dimensions": details,
         "gates": gates, "scope": card.get("scope", {}) or {},
+        "gate_evidence_audit": _gate_evidence_audit(card, gates),
         "reviewer_disagreement": _reviewer_disagreement(card),
         "input_validation": {"valid": not input_errors, "errors": input_errors},
         "execution_mode": card.get("execution_mode"),

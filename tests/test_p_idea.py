@@ -35,6 +35,13 @@ class PIdeaTests(unittest.TestCase):
         self.assertFalse(result["input_validation"]["valid"])
         self.assertTrue(any("score must be numeric" in error for error in result["input_validation"]["errors"]))
 
+    def test_nonzero_dimension_requires_evidence_reference(self):
+        value = card()
+        value["dimensions"]["mechanism"] = {"status": "rated", "score": 2, "evidence": []}
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertFalse(result["input_validation"]["valid"])
+        self.assertTrue(any("evidence must contain at least one reference" in error for error in result["input_validation"]["errors"]))
+
     def test_input_validation_reports_missing_fields_without_changing_score(self):
         value = card()
         value.pop("claim")
@@ -92,6 +99,14 @@ class PIdeaTests(unittest.TestCase):
         self.assertEqual(result["evidence_gate_status"], "partial")
         self.assertEqual(result["evidence_completion_score_status"], "partial")
         self.assertEqual(result["evidence_completion_details"]["independent_holdout"]["source_gate_status"], "partial")
+
+    def test_gate_evidence_audit_exposes_unreferenced_pass(self):
+        value = card(gate_evidence={"mechanism_causality": ["results/table-1"]})
+        value["gates"]["mechanism_causality"] = "pass"
+        value["gates"]["negative_control"] = "pass"
+        result = p_idea.score_card(value, include_sensitivity=False)
+        self.assertEqual(result["gate_evidence_audit"]["status"], "partial")
+        self.assertIn("negative_control", result["gate_evidence_audit"]["missing_gates"])
 
     def test_high_signal_missing_prior_map_is_a_novelty_grounding_blocker(self):
         value = card()

@@ -69,6 +69,12 @@
         "penalties"
       ],
       "properties": {
+        "status": {
+          "enum": [
+            "missing",
+            "rated"
+          ]
+        },
         "routing_mode": {
           "enum": [
             "strict_novelty_ruler",
@@ -207,6 +213,14 @@
         "reproducibility": {
           "$ref": "#/$defs/gate"
         }
+      }
+    },
+    "gate_evidence": {
+      "type": "object",
+      "description": "Optional gate-to-evidence references. v0.3 reports missing references diagnostically.",
+      "additionalProperties": {
+        "type": "array",
+        "items": {"type": "string", "minLength": 1}
       }
     },
     "scope": {
