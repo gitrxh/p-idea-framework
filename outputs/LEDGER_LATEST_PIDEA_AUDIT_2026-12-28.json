@@ -78,7 +78,7 @@
     },
     "status_count_policy": "status_counts is novelty-ranking status. systems_watch_status_counts includes APP-EVAL-CACHE as a narrow systems watch.",
     "protocol_pending_note_count": 2,
-    "provisional_cpu_only_count": 1
+    "provisional_cpu_only_count": 2
   },
   "rows": [
     {
@@ -2542,6 +2542,20 @@
       "tie_aware_topk_ranking": "STOP_OR_MERGE/zero-add",
       "vs3_07_semantic_tool_dedup": "existing-card refinement, contract-dependent claim",
       "scores_changed": false
+    },
+    "batch001_gns_adaptive_batch": {
+      "provisional_idea_quality": 68,
+      "provisional_evidence_completion": 22,
+      "status": "PROVISIONAL_CPU_ONLY",
+      "main_score_table_changed": false,
+      "major_or_best_paper": false,
+      "narrow_claim": "token-budget matched adaptive batch under nonstationary noise",
+      "strong_counterexample": "fixed large batch in stationary regime",
+      "next_minimal_validation": [
+        "token-budget matched control",
+        "reverse-GNS control",
+        "learned optimizer or transformer"
+      ]
     }
   },
   "protocol_pending_notes": [
@@ -2633,6 +2647,21 @@
       "major_or_best_paper": false,
       "follow_up_evidence": "Input-conditioned position model at L4 with L8+unseen 50% holdout is unstable: none copy8=.1283/mean8=.000392/mix8=.0671; role copy8=.1255/mean8=.000873/mix8=.0619; permutation=.1270/.001071/.0627. Role-conditioned mean worsens and no clean permutation reversal appears.",
       "decision_note": "Keep IQ=74 provisional, update EC=36. If continued, move to a real tiny transformer or stop symbolic toy accumulation."
+    },
+    {
+      "round": "BATCH-001",
+      "id": "BATCH-001-GNS-ADAPTIVE-BATCH",
+      "idea_quality_score": 68,
+      "evidence_completion_score": 22,
+      "status": "PROVISIONAL_CPU_ONLY",
+      "reason": "Adaptive batch helps only under nonstationary low→high→medium noise. Stationary small/large/adaptive losses are 1.57e-4/2.45e-5/1.57e-4 and reverse=4.24e-5; nonstationary adaptive=.000169 versus small=.000627, large=.000621 and reverse=.000901. McCandlish GNS and adaptive-batch literature cover the broad family.",
+      "blocking_gates": [
+        "token_budget_matched_control",
+        "reverse_gns_control",
+        "learned_optimizer_or_transformer",
+        "cross_task_external_validity"
+      ],
+      "major_or_best_paper": false
     }
   ]
 }

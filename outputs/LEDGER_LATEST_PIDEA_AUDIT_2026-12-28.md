@@ -460,3 +460,8 @@
 ## Round98 tie-aware ranking and semantic dedup
 - Tie-aware top-k ranking is `STOP_OR_MERGE/zero-add`: favorable/adversarial tie precision@3 is 1/.333 and tie-aware expected=.667, with unseen expected=.556.
 - VS3-07 is an existing-card refinement. The broad dedup-harm claim is narrowed to contract-dependent dedup, with typed contract errors 0/0.
+
+
+## BATCH-001 GNS adaptive batch
+- BATCH-001 is recorded separately as `PROVISIONAL_CPU_ONLY` with IQ=68 and EC=22. Adaptive batching helps under nonstationary noise but fixed large batch is a strong stationary counterexample.
+- The claim is narrowed to token-budget-matched adaptive batching under nonstationary noise. Main scores remain unchanged and no BP/Oral upgrade is allowed.
