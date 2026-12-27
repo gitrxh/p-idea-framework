@@ -2215,6 +2215,23 @@
       "serialized_token_debt": "existing-card evidence refinement / STOP_OR_MERGE",
       "scores_changed": false,
       "active_pending_strict_dedup": 1
+    },
+    "batch005_head_specific_attention_entropy_followup": {
+      "provisional_idea_quality": 74,
+      "provisional_evidence_completion": 34,
+      "status": "PROVISIONAL_CPU_ONLY",
+      "main_score_table_changed": false,
+      "major_or_best_paper": false,
+      "role_permutation_negative_control": {
+        "copy_mse": 0.001618,
+        "mean_mse": 0.005709,
+        "mix_mse": 0.000417
+      },
+      "next_minimal_validation": [
+        "input-conditioned attention",
+        "long-context holdout",
+        "behavioral role probe"
+      ]
     }
   },
   "protocol_pending_notes": [
@@ -2270,17 +2287,18 @@
     {
       "round": "BATCH005",
       "id": "BATCH005-HEAD-SPECIFIC-ATTENTION-ENTROPY",
-      "idea_quality_score": 70,
-      "evidence_completion_score": 24,
+      "idea_quality_score": 74,
+      "evidence_completion_score": 34,
       "status": "PROVISIONAL_CPU_ONLY",
       "reason": "Role-conditioned attention targets reduce no-target MSE (.003270) to .000167, about 19.6x, but head roles are oracle/symbolic and there is no learned transformer or natural-language holdout. Global entropy collapse/regularization is a direct neighbor.",
       "blocking_gates": [
-        "learned_head_role_probe",
-        "role_permutation_negative_control",
-        "unseen_composition",
+        "input_conditioned_attention",
+        "long_context_holdout",
+        "behavioral_role_probe",
         "cross_model_external_validity"
       ],
-      "major_or_best_paper": false
+      "major_or_best_paper": false,
+      "follow_up_evidence": "Tiny 2-head symbolic decoder learns role probes: copy .000875→.000175, mean .002481→.000186, unseen 50%-mix .000176→.0000113; role permutation reverses gains to copy .001618, mean .005709, mix .000417."
     }
   ]
 }

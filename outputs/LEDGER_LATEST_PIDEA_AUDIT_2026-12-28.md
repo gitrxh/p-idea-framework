@@ -359,3 +359,8 @@
 ## Round92 hierarchy and NEW-R7-04 token debt
 - Hierarchical label consistency is now `STOP_OR_MERGE/zero-add`: raw pair exact=.2016 and invalid-pair=.4977 despite parent-shift accuracy=.6993.
 - NEW-R7-04 serialized-token debt is an existing token-budget/context-packing evidence refinement. Naive body-only accounting retains critical value 0% on the development case and 0% on the stated holdout, while serialized-debt accounting with compaction reaches 100%.
+
+
+### BATCH005 follow-up symbolic decoder
+- Provisional scores update to IQ=74 and EC=34. A tiny two-head symbolic decoder learns role probes and retains gains on an unseen 50%-mix, while role permutation reverses them.
+- This is still static symbolic attention evidence, not transformer or natural-language evidence. The main score table remains unchanged, with input-conditioned attention, long-context holdout and behavioral role probes required next.
