@@ -1,12 +1,12 @@
 # ICLR 2026/2027 public review data audit
 
-Generated UTC 2026-12-27T07:55:16.317933+00:00
+Generated UTC 2026-12-27T07:59:00.294783+00:00
 
 This step only normalizes public records. It does not run P-Idea scoring and does not compute P(Accept).
 
 ## Blind input contract
 
-The scorer receives title, abstract, keywords and primary_area. Reviewer ratings, review text and decisions are written to separate held-out target files.
+The scorer receives title, abstract and keywords. Primary area is retained only for post-score stratification. Reviewer ratings, review text and decisions are written to separate held-out target files.
 
 ## Source and output summary
 

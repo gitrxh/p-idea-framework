@@ -29,7 +29,8 @@ class PublicLoaderTests(unittest.TestCase):
     def test_score_input_is_an_allow_list(self):
         record = {"id": "p", "year": 2027, "title": "t", "abstract": "a", "keywords": ["k"], "primary_area": "area", "review_average": 7, "decision": "Accept", "review_text": "secret"}
         out = loader._score_input(record)
-        self.assertEqual(set(out), {"id", "year", "title", "abstract", "keywords", "primary_area", "stage", "input_fields"})
+        self.assertEqual(set(out), {"id", "year", "title", "abstract", "keywords", "stage", "input_fields"})
+        self.assertNotIn("primary_area", out)
         self.assertNotIn("review_average", out)
         self.assertNotIn("review_text", out)
 

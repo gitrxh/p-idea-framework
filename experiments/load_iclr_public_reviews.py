@@ -178,16 +178,17 @@ def _record_id(row: dict[str, Any], fallback: str) -> str:
 
 def _score_input(record: dict[str, Any]) -> dict[str, Any]:
     # This function is intentionally an allow-list. Review text, ratings,
-    # decisions and URLs cannot accidentally enter the blind scoring input.
+    # decisions, area labels and URLs cannot accidentally enter the blind
+    # scoring input. Primary area remains in normalized metadata for later
+    # stratification only.
     return {
         "id": record["id"],
         "year": record["year"],
         "title": record.get("title"),
         "abstract": record.get("abstract"),
         "keywords": record.get("keywords", []),
-        "primary_area": record.get("primary_area"),
         "stage": "idea",
-        "input_fields": ["title", "abstract", "keywords", "primary_area"],
+        "input_fields": ["title", "abstract", "keywords"],
     }
 
 
@@ -404,7 +405,7 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
         "protocol": "P-Idea public-review loader v1",
         "generated_at_utc": generated_at,
         "score_is_not_p_accept": True,
-        "scoring_input_allowlist": ["title", "abstract", "keywords", "primary_area"],
+        "scoring_input_allowlist": ["title", "abstract", "keywords"],
         "targets_are_held_out": True,
         "sources": {},
         "editions": {},
@@ -465,7 +466,7 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
         "",
         "## Blind input contract",
         "",
-        "The scorer receives title, abstract, keywords and primary_area. Reviewer ratings, review text and decisions are written to separate held-out target files.",
+        "The scorer receives title, abstract and keywords. Primary area is retained only for post-score stratification. Reviewer ratings, review text and decisions are written to separate held-out target files.",
         "",
         "## Source and output summary",
         "",

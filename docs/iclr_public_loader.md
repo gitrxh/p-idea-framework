@@ -36,7 +36,8 @@ For each available edition, three JSONL files are written.
 - `*_normalized.jsonl` contains paper metadata, held-out aggregates, decisions
   and provenance.
 - `*_score_inputs.jsonl` contains only `id`, `year`, `title`, `abstract`,
-  `keywords`, `primary_area`, `stage` and the allow-list declaration.
+  `keywords`, `stage` and the allow-list declaration. Primary area remains in
+  normalized metadata for post-score stratification.
 - `*_targets.jsonl` contains reviewer mean, spread, count and final decision.
 
 The scorer must read only `*_score_inputs.jsonl`. Targets are joined after the
