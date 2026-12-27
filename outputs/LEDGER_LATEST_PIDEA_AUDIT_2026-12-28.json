@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
     "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
-    "snapshot_generated_utc": "2026-12-27T19:24:30.309012+00:00",
-    "scope": "Round57 step-level model routing strict dedup",
+    "snapshot_generated_utc": "2026-12-27T19:26:12.840615+00:00",
+    "scope": "Round55/57 strict report refresh and resource scheduling dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 67,
+    "zero_add_note_count": 70,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1104,6 +1104,24 @@
       "id": "STEP-LEVEL-MODEL-ROUTING",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Router quality=.963 versus expensive-model quality=.973 at cost 2.05. TOFFEE and AgentRouter directly cover step-level model routing. Keep as a routing regression protocol with no score or award upgrade."
+    },
+    {
+      "round": "Round55",
+      "id": "PARALLEL-SEMANTIC-COORDINATION-REFRESH",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Coupled-only blind merge=.0290, message=.8216 and informed=1. Passes Alone, Fails Together directly covers the pattern."
+    },
+    {
+      "round": "Round57",
+      "id": "STEP-LEVEL-MODEL-ROUTING-REFRESH",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Router quality=.9631 at cost 2.05, holdout=.9572 at cost 2.95. TOFFEE, AgentRouter and Whose turn is it? directly cover step-level routing."
+    },
+    {
+      "round": "Round53",
+      "id": "RESOURCE-SCHEDULING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Heavy-burst serial=.449, fixed2=.698 and adaptive=.725. AOS-Bench, PeakBench and ToolSched directly cover resource scheduling. Keep as a scheduling regression protocol."
     }
   ],
   "latest_update": {
@@ -1392,6 +1410,13 @@
     "round57": {
       "new_independent_cards": 0,
       "step_level_model_routing": "STOP_OR_MERGE/zero-add",
+      "score_changes": 0
+    },
+    "round55_57_refresh": {
+      "new_independent_cards": 0,
+      "parallel_semantic": "STOP_OR_MERGE/zero-add",
+      "step_routing": "STOP_OR_MERGE/zero-add",
+      "resource_scheduling": "STOP_OR_MERGE/zero-add",
       "score_changes": 0
     }
   },
