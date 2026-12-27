@@ -419,3 +419,8 @@
 - Multimodal negative-space audit found no new independent card across the listed families.
 - APP-SD08 dependency frontier and VS4-08 scope leakage are existing-card refinements. Dynamic-import remains a strong frontier counterexample, and exact scope-fixture evidence is limited.
 - No Idea Quality, Evidence Completion, status or award field changed.
+
+
+## APP-SD09 alternate-key cardinality
+- APP-SD09 is an existing identifier-semantics evidence refinement. Normalized shadow census detects drift/duplicates=1.0 but raises false alarm=1.0 on legitimate case-sensitive control.
+- Identifier-semantics gating is required. No new IQ/EC score or independent card is created.

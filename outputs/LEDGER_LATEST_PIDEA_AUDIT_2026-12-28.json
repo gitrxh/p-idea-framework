@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 166,
+    "zero_add_note_count": 167,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1700,6 +1700,12 @@
       "id": "VS4-08-SCOPE-LEAKAGE-PROOF-AGGREGATION",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Existing scope/provenance-card refinement. Across 50×1000 symbolic episodes, naive mixed-scope concatenation accepts 100% invalid claims on dev and unseen scopes; scope gate yields 0% invalid and 100% decision accuracy, while same-scope control ties at 100%. Exact scope fixture evidence remains limited, so no IQ or Major upgrade."
+    },
+    {
+      "round": "APP-SD09",
+      "id": "APP-SD09-ALTERNATE-KEY-CARDINALITY",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Existing identifier-semantics evidence refinement. Normalized shadow census detects format drift/normalization duplicates=1.0, while a legitimate case-sensitive control also has false alarm=1.0; declared-only and blind over-normalization detection are 0. Identifier-semantics gating is required, but no independent IQ upgrade is justified."
     }
   ],
   "latest_update": {
@@ -2417,6 +2423,12 @@
       "multimodal_negative_space": "STOP_OR_MERGE/zero-add",
       "app_sd08_dependency_frontier": "existing-card refinement",
       "vs4_08_scope_leakage": "existing-card refinement",
+      "scores_changed": false
+    },
+    "app_sd09": {
+      "new_independent_cards": 0,
+      "decision": "STOP_OR_MERGE/zero-add",
+      "evidence_update": "identifier-semantics gating required",
       "scores_changed": false
     }
   },
