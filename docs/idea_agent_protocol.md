@@ -81,7 +81,9 @@ audit trail.
 - `EVIDENCE_READY` means evidence is relatively complete while idea quality is
   ordinary. This can be a reliable engineering direction without being novel.
 - `HIGH_SCORE_BLOCKED` means a high signal is blocked by a hard gate or missing
-  novelty grounding.
+  novelty grounding. `score_result.status_layers.blocking_gates` now includes
+  partial gates as an actionable completion list when no gate is explicitly
+  failed or unknown.
 - `STOP_OR_MERGE` means the card is invalid, duplicated, or too weak to continue.
 
 The agent output includes `analysis`, `score_input`, and `score_result` so a
