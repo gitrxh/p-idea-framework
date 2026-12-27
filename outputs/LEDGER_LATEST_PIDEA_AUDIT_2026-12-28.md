@@ -2,7 +2,7 @@
 
 - Snapshot SHA256: `913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T18:36:07.786966+00:00`
+- Generated UTC: `2026-12-27T18:37:40.550001+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1. Novelty ranking status is 27 STOP_OR_MERGE / 3 OBSERVE. Systems watch status is 26 STOP_OR_MERGE / 4 OBSERVE because APP-EVAL-CACHE remains a narrow watch item.
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -175,3 +175,7 @@
 ## Round40 section evidence and selection-aware verification
 - Section-scoped evidence is `STOP_OR_MERGE/zero-add` and merges into BP-00 surface-validity audit. Claim-support rises from .6909 to .9705 and cross-section leakage falls from 30.91% to 2.95%, with direct public coverage.
 - Selection-aware verification is `STOP_OR_MERGE/zero-add`. Discovery-data reuse false-positive is .4833 versus .0833 under participant-disjoint/precommitted replay. Bonferroni control is zero, while CogEEGAgent and adaptive data analysis directly cover the family.
+
+
+## Round41 visible-hidden test overfitting
+- Visible-hidden test overfitting is `STOP_OR_MERGE/zero-add`. Visible-only patch hidden correctness is .4994, while mutation-augmented tests select hidden correctness 1.0 with visible pass 1.0. Merge this as a BP-00 surface-validity and APP7B03 semantic-diff regression protocol.

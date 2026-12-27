@@ -5,8 +5,8 @@
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
     "source_sha256": "913e1cce4ac0fc81a41b5e716673a256b37fa75679ba06233d1a08743ebf4b8e",
     "source_last_write_utc": "2026-12-27T18:20:44.452394+00:00",
-    "snapshot_generated_utc": "2026-12-27T18:36:07.786966+00:00",
-    "scope": "Round40 section evidence and selection-aware verification strict dedup",
+    "snapshot_generated_utc": "2026-12-27T18:37:40.550001+00:00",
+    "scope": "Round41 visible-hidden test overfitting strict dedup",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 31,
+    "zero_add_note_count": 32,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -886,6 +886,12 @@
       "id": "SELECTION-AWARE-VERIFICATION",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Discovery-data reuse false-positive is .4833 versus .0833 under participant-disjoint/precommitted replay, with Bonferroni zero. CogEEGAgent and adaptive data analysis directly cover selection-aware verification. Merge into existing audit."
+    },
+    {
+      "round": "Round41",
+      "id": "VISIBLE-HIDDEN-TEST-OVERFITTING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Visible-only patch gives hidden correctness .4994, while mutation-augmented tests select hidden correctness 1.0 with visible pass 1.0. Are Benchmark Tests Strong Enough?, Patch correctness in APR and Unified SWE agent directly cover the test-overfitting family. Merge into BP-00 surface-validity and APP7B03 semantic-diff regression protocols."
     }
   ],
   "latest_update": {
@@ -996,6 +1002,15 @@
       "selection_aware_verification": "merged into selection-aware audit",
       "score_changes": 0,
       "award_upgrade": false
+    },
+    "round41": {
+      "new_independent_cards": 0,
+      "visible_hidden_overfitting": "STOP_OR_MERGE/zero-add",
+      "merge_targets": [
+        "BP-00 surface-validity",
+        "APP7B03 semantic-diff"
+      ],
+      "score_changes": 0
     }
   }
 }
