@@ -301,3 +301,9 @@
 - Special floating-value guard is `STOP_OR_MERGE/zero-add`: naive unsafe acceptance is .333755/.342596 across holdouts, while finite guarding reaches valid accuracy 1.0.
 - F6A-22 angular-variance clipping is a `STOP_OR_MERGE` protocol refinement. Its provisional IQ=72 and EC=24 are excluded from the scored idea table and cannot support Major or Best Paper claims.
 - No scored idea, status count or award field changed.
+
+
+## NEW-R6-E08 cross-domain score-scale routing
+- `NEW-R6-E08` is `STOP_OR_MERGE/zero-add` after strict near-neighbor review against calibration, routing and verifier-budget cards.
+- Domain-quantile routing improves over absolute by +0.226/+0.855/+1.704pp under offset shifts and +0.391/+1.134pp on holdout, but these are CPU sanity results below the 3pp promotion gate.
+- No Idea Quality or Evidence Completion score is added, and no model/LLM evidence is claimed.

@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 135,
+    "zero_add_note_count": 136,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1513,6 +1513,12 @@
       "id": "F6A-22-ANGULAR-VARIANCE-CLIPPING",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "100-seed 2D quadratic CPU audit shows angular clipping is a refinement only. Harmful branch MSE is 7.01e-4 with clipping versus 8.24e-4 without early, but final 1.05e-5 is worse; legitimate branch final is 1.19e-6 versus 1.31e-6. Gradient-clipping theory and Adaptive Gradient Regularization directly cover the mechanism. Provisional IQ=72 and EC=24 are protocol-only and excluded from the scored idea table."
+    },
+    {
+      "round": "NEW-R6-E08",
+      "id": "NEW-R6-E08-CROSS-DOMAIN-SCORE-SCALE-ROUTING-INVERSION",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "CPU sanity only. With verifier offset shifts -0.15/-0.30/-0.45, domain-quantile routing improves over absolute by +0.226/+0.855/+1.704pp, with holdout +0.391/+1.134pp at -0.20/-0.35; absolute routing misallocates 80.4%/74.7% of calls to domain B. Existing calibration, model-routing and verifier-budget cards cover the mechanism family, gains are below the 3pp promotion gate and no LLM/model evidence is present. Merge as calibration/routing protocol refinement with no IQ/EC upgrade."
     }
   ],
   "latest_update": {
@@ -2047,6 +2053,18 @@
       "f6a_22_provisional_evidence_completion": 24,
       "scores_changed": false,
       "major_or_best_paper": false
+    },
+    "new_r6_e08": {
+      "new_independent_cards": 0,
+      "decision": "STOP_OR_MERGE/zero-add",
+      "provisional_evidence": "CPU sanity only",
+      "promotion_gate_pp": 3.0,
+      "scores_changed": false,
+      "merge_targets": [
+        "calibration",
+        "routing",
+        "verifier-budget"
+      ]
     }
   },
   "protocol_pending_notes": [
