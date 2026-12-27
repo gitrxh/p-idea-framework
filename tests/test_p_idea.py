@@ -45,6 +45,23 @@ class PIdeaTests(unittest.TestCase):
         self.assertTrue(any("gates.negative_control" in error for error in result["input_validation"]["errors"]))
         self.assertEqual(result["status"], "STOP_OR_MERGE")
 
+    def test_invalid_high_novelty_card_is_blocked_and_labeled(self):
+        value = card()
+        value.pop("claim")
+        value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 2}
+        for key in p_idea.WEIGHTS:
+            if key != "novelty":
+                value["dimensions"][key] = {"status": "rated", "score": 5, "evidence": ["e"]}
+        result = p_idea.score_card(value)
+        self.assertEqual(result["status"], "STOP_OR_MERGE")
+        self.assertTrue(result["status_layers"]["input_validation_blocked"])
+
+    def test_novelty_only_score_is_explicitly_labeled(self):
+        value = p_idea.template()
+        value["novelty"]["core"] = {"new_problem": 2, "new_paradigm": 2, "insight": 2, "new_scenario": 2, "new_algorithm": 2}
+        result = p_idea.score_card(value)
+        self.assertEqual(result["status_layers"]["score_quality"], "novelty_only_unvalidated")
+
     def test_alias_causal_intervention_keeps_old_cards_usable(self):
         value = card(gates={"causal_intervention": "pass"})
         result = p_idea.score_card(value)

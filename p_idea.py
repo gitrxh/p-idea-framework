@@ -287,6 +287,18 @@ def score_card(card: dict[str, Any], include_sensitivity: bool = True) -> dict[s
     coverage = rated_weight / 100.0
     gates = _gate_summary(card)
     status, layers = _classify_status(conservative_score, novelty, gates, card.get("scope", {}) or {})
+    # A malformed card is not eligible for research triage. Keep its numeric
+    # diagnostics visible for repair, but force a blocked state so a high
+    # novelty component cannot mask missing required fields.
+    if input_errors:
+        status = "STOP_OR_MERGE"
+        layers["input_validation_blocked"] = True
+        layers["input_validation_errors"] = input_errors
+    non_novelty = [name for name in details if name != "novelty"]
+    novelty_only = bool(details.get("novelty", {}).get("status") == "rated") and all(
+        details[name].get("status") in {"missing", "invalid"} for name in non_novelty
+    )
+    layers["score_quality"] = "novelty_only_unvalidated" if novelty_only else "mixed_or_evidence_rated"
     result: dict[str, Any] = {
         "protocol": VERSION, "id": card.get("id"), "title": card.get("title"),
         "stage": card.get("stage", "idea"),

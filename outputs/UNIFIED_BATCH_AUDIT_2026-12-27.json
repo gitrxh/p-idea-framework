@@ -1,0 +1,2060 @@
+{
+  "protocol": "P-Idea v0.2 unified batch audit",
+  "snapshot_policy": "point-in-time freeze; future ledger additions are not included",
+  "score_is_not_p_accept": true,
+  "missing_policy": "missing remains missing and is never promoted to validation",
+  "sources": {
+    "card_files": [
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\ag3_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\ag3x_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\agent_longhorizon_pidea_cards_batch3.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\ap6_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\ap7_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\ap8_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\b9_ag_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\b9_mt_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\b9_rs_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\mem3_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\mem4_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\mem5_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\memory_tool_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\memory_tool_pidea_cards_batch2.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\memory_tool_pidea_cards_batch2_v2.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\next6_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\r7_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\r8_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\tcc_batch_01_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\verifier_search_batch_02.cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\verifier_search_batch_20261226.cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\vs3_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\vs4_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\vs5_batch_pidea_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\iteration_r6_selected_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_01_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_02_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_03_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_04_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_05_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_06_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_B8_cards.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-26\\c-users-zrx-documents-codex-2026-12-24-new-chat-2-2\\outputs\\p-idea-framework\\outputs\\current_ledger.cards.json"
+    ],
+    "score_files": [
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\ag3_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\ag3x_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\agent_longhorizon_pidea_scores_batch3.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\ap6_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\ap7_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\ap8_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\b9_ag_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\b9_mt_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\b9_rs_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\mem3_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\mem4_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\mem5_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\memory_tool_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\memory_tool_pidea_scores_batch2.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\memory_tool_pidea_scores_batch2_v2.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\next6_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\r7_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\r8_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\tcc_batch_01_pidea_framework_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\tcc_batch_01_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\verifier_search_batch_02.scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\verifier_search_batch_20261226.scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\vs3_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\vs4_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-agent-idea-factory\\outputs\\vs5_batch_pidea_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-pretrain-idea-factory\\outputs\\next_data_scaling_idea_score.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_01_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_02_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_03_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_04_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_05_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_06_scores.json",
+      "C:\\Users\\zrx\\Documents\\Codex\\2026-12-27\\fast-alignment-eval-idea-factory\\outputs\\overnight_batch_2026-12-27_B8_scores.json"
+    ]
+  },
+  "counts": {
+    "card_files": 33,
+    "score_files": 33,
+    "card_occurrences": 1196,
+    "unique_ids": 951,
+    "exact_duplicate_ids": 242,
+    "exact_duplicate_extra_occurrences": 245,
+    "near_duplicate_candidates": 682,
+    "near_duplicate_merge_candidates": 0
+  },
+  "overall": {
+    "score_distribution": {
+      "n": 951,
+      "min": 0.0,
+      "median": 17.5,
+      "max": 51.0,
+      "mean": 13.4038
+    },
+    "coverage_distribution": {
+      "n": 951,
+      "min": 0.0,
+      "median": 0.25,
+      "max": 0.65,
+      "mean": 0.1891
+    },
+    "evidence_levels": {
+      "missing": 697,
+      "mock_only": 15,
+      "single_model": 0,
+      "cross_model": 0,
+      "real_task": 0,
+      "unclassified": 239
+    },
+    "score_quality": {
+      "novelty_only_unvalidated": 263,
+      "mixed_or_evidence_rated": 688
+    },
+    "status_counts": {
+      "STOP_OR_MERGE": 951
+    },
+    "invalid_cards": 27,
+    "score_records_available": 515
+  },
+  "per_batch": {
+    "outputs/ag3_batch_pidea_cards.json": {
+      "occurrences": 10,
+      "unique_ids_in_file": 10,
+      "score_distribution": {
+        "n": 10,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.25
+      },
+      "evidence_levels": {
+        "missing": 10
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 10
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 10
+      }
+    },
+    "outputs/ag3x_batch_pidea_cards.json": {
+      "occurrences": 10,
+      "unique_ids_in_file": 10,
+      "score_distribution": {
+        "n": 10,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.25
+      },
+      "evidence_levels": {
+        "missing": 10
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 10
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 10
+      }
+    },
+    "outputs/agent_longhorizon_pidea_cards_batch3.json": {
+      "occurrences": 12,
+      "unique_ids_in_file": 12,
+      "score_distribution": {
+        "n": 12,
+        "min": 47.0,
+        "median": 47.0,
+        "max": 47.0,
+        "mean": 47.0
+      },
+      "evidence_levels": {
+        "missing": 12
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 12
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 12
+      }
+    },
+    "outputs/ap6_pidea_cards.json": {
+      "occurrences": 9,
+      "unique_ids_in_file": 9,
+      "score_distribution": {
+        "n": 9,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.3333
+      },
+      "evidence_levels": {
+        "missing": 9
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 9
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 9
+      }
+    },
+    "outputs/ap7_pidea_cards.json": {
+      "occurrences": 9,
+      "unique_ids_in_file": 9,
+      "score_distribution": {
+        "n": 9,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.3333
+      },
+      "evidence_levels": {
+        "missing": 9
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 9
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 9
+      }
+    },
+    "outputs/ap8_batch_pidea_cards.json": {
+      "occurrences": 9,
+      "unique_ids_in_file": 9,
+      "score_distribution": {
+        "n": 9,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.0556
+      },
+      "evidence_levels": {
+        "missing": 9
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 9
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 9
+      }
+    },
+    "outputs/b9_ag_pidea_cards.json": {
+      "occurrences": 30,
+      "unique_ids_in_file": 30,
+      "score_distribution": {
+        "n": 30,
+        "min": 12.5,
+        "median": 12.5,
+        "max": 12.5,
+        "mean": 12.5
+      },
+      "evidence_levels": {
+        "missing": 30
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 30
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 30
+      }
+    },
+    "outputs/b9_mt_pidea_cards.json": {
+      "occurrences": 30,
+      "unique_ids_in_file": 30,
+      "score_distribution": {
+        "n": 30,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.0
+      },
+      "evidence_levels": {
+        "missing": 30
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 30
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 30
+      }
+    },
+    "outputs/b9_rs_batch_pidea_cards.json": {
+      "occurrences": 30,
+      "unique_ids_in_file": 30,
+      "score_distribution": {
+        "n": 30,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 17.5,
+        "mean": 17.5
+      },
+      "evidence_levels": {
+        "missing": 30
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 30
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 30
+      }
+    },
+    "outputs/mem3_batch_pidea_cards.json": {
+      "occurrences": 12,
+      "unique_ids_in_file": 12,
+      "score_distribution": {
+        "n": 12,
+        "min": 20.0,
+        "median": 20.0,
+        "max": 20.0,
+        "mean": 20.0
+      },
+      "evidence_levels": {
+        "missing": 12
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 12
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 12
+      }
+    },
+    "outputs/mem4_batch_pidea_cards.json": {
+      "occurrences": 12,
+      "unique_ids_in_file": 12,
+      "score_distribution": {
+        "n": 12,
+        "min": 20.0,
+        "median": 20.0,
+        "max": 20.0,
+        "mean": 20.0
+      },
+      "evidence_levels": {
+        "missing": 12
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 12
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 12
+      }
+    },
+    "outputs/mem5_batch_pidea_cards.json": {
+      "occurrences": 12,
+      "unique_ids_in_file": 12,
+      "score_distribution": {
+        "n": 12,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.3333
+      },
+      "evidence_levels": {
+        "missing": 12
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 12
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 12
+      }
+    },
+    "outputs/memory_tool_pidea_cards.json": {
+      "occurrences": 14,
+      "unique_ids_in_file": 14,
+      "score_distribution": {
+        "n": 14,
+        "min": 47.0,
+        "median": 47.0,
+        "max": 47.0,
+        "mean": 47.0
+      },
+      "evidence_levels": {
+        "missing": 14
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 14
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 14
+      }
+    },
+    "outputs/memory_tool_pidea_cards_batch2.json": {
+      "occurrences": 13,
+      "unique_ids_in_file": 13,
+      "score_distribution": {
+        "n": 13,
+        "min": 47.0,
+        "median": 47.0,
+        "max": 47.0,
+        "mean": 47.0
+      },
+      "evidence_levels": {
+        "unclassified": 13
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 13
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 13
+      }
+    },
+    "outputs/memory_tool_pidea_cards_batch2_v2.json": {
+      "occurrences": 13,
+      "unique_ids_in_file": 13,
+      "score_distribution": {
+        "n": 13,
+        "min": 47.0,
+        "median": 47.0,
+        "max": 47.0,
+        "mean": 47.0
+      },
+      "evidence_levels": {
+        "missing": 13
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 13
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 13
+      }
+    },
+    "outputs/next6_batch_pidea_cards.json": {
+      "occurrences": 10,
+      "unique_ids_in_file": 10,
+      "score_distribution": {
+        "n": 10,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.25
+      },
+      "evidence_levels": {
+        "missing": 10
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 10
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 10
+      }
+    },
+    "outputs/r7_batch_pidea_cards.json": {
+      "occurrences": 10,
+      "unique_ids_in_file": 10,
+      "score_distribution": {
+        "n": 10,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.0
+      },
+      "evidence_levels": {
+        "missing": 10
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 10
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 10
+      }
+    },
+    "outputs/r8_batch_pidea_cards.json": {
+      "occurrences": 8,
+      "unique_ids_in_file": 8,
+      "score_distribution": {
+        "n": 8,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.125
+      },
+      "evidence_levels": {
+        "missing": 8
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 8
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 8
+      }
+    },
+    "outputs/tcc_batch_01_pidea_cards.json": {
+      "occurrences": 14,
+      "unique_ids_in_file": 14,
+      "score_distribution": {
+        "n": 14,
+        "min": 20.0,
+        "median": 20.0,
+        "max": 22.5,
+        "mean": 20.8929
+      },
+      "evidence_levels": {
+        "missing": 14
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 14
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 14
+      }
+    },
+    "outputs/verifier_search_batch_02.cards.json": {
+      "occurrences": 12,
+      "unique_ids_in_file": 12,
+      "score_distribution": {
+        "n": 12,
+        "min": 17.5,
+        "median": 20.0,
+        "max": 22.5,
+        "mean": 20.0
+      },
+      "evidence_levels": {
+        "missing": 12
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 12
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 12
+      }
+    },
+    "outputs/verifier_search_batch_20261226.cards.json": {
+      "occurrences": 12,
+      "unique_ids_in_file": 12,
+      "score_distribution": {
+        "n": 12,
+        "min": 21.5,
+        "median": 21.5,
+        "max": 21.5,
+        "mean": 21.5
+      },
+      "evidence_levels": {
+        "missing": 12
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 12
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 12
+      }
+    },
+    "outputs/vs3_batch_pidea_cards.json": {
+      "occurrences": 12,
+      "unique_ids_in_file": 12,
+      "score_distribution": {
+        "n": 12,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.3333
+      },
+      "evidence_levels": {
+        "missing": 12
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 12
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 12
+      }
+    },
+    "outputs/vs4_batch_pidea_cards.json": {
+      "occurrences": 12,
+      "unique_ids_in_file": 12,
+      "score_distribution": {
+        "n": 12,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 18.5417
+      },
+      "evidence_levels": {
+        "missing": 12
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 12
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 12
+      }
+    },
+    "outputs/vs5_batch_pidea_cards.json": {
+      "occurrences": 12,
+      "unique_ids_in_file": 12,
+      "score_distribution": {
+        "n": 12,
+        "min": 17.5,
+        "median": 17.5,
+        "max": 20.0,
+        "mean": 17.7083
+      },
+      "evidence_levels": {
+        "missing": 12
+      },
+      "score_quality": {
+        "novelty_only_unvalidated": 12
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 12
+      }
+    },
+    "outputs/iteration_r6_selected_cards.json": {
+      "occurrences": 3,
+      "unique_ids_in_file": 3,
+      "score_distribution": {
+        "n": 3,
+        "min": 28.0,
+        "median": 28.0,
+        "max": 28.0,
+        "mean": 28.0
+      },
+      "evidence_levels": {
+        "missing": 3
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 3
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 3
+      }
+    },
+    "outputs/overnight_batch_2026-12-27_01_cards.json": {
+      "occurrences": 19,
+      "unique_ids_in_file": 19,
+      "score_distribution": {
+        "n": 19,
+        "min": 27.0,
+        "median": 27.0,
+        "max": 27.0,
+        "mean": 27.0
+      },
+      "evidence_levels": {
+        "missing": 19
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 19
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 19
+      }
+    },
+    "outputs/overnight_batch_2026-12-27_02_cards.json": {
+      "occurrences": 18,
+      "unique_ids_in_file": 18,
+      "score_distribution": {
+        "n": 18,
+        "min": 27.0,
+        "median": 28.0,
+        "max": 28.0,
+        "mean": 27.8333
+      },
+      "evidence_levels": {
+        "missing": 18
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 18
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 18
+      }
+    },
+    "outputs/overnight_batch_2026-12-27_03_cards.json": {
+      "occurrences": 20,
+      "unique_ids_in_file": 20,
+      "score_distribution": {
+        "n": 20,
+        "min": 27.0,
+        "median": 28.0,
+        "max": 28.0,
+        "mean": 27.85
+      },
+      "evidence_levels": {
+        "missing": 20
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 20
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 20
+      }
+    },
+    "outputs/overnight_batch_2026-12-27_04_cards.json": {
+      "occurrences": 14,
+      "unique_ids_in_file": 14,
+      "score_distribution": {
+        "n": 14,
+        "min": 27.0,
+        "median": 28.0,
+        "max": 28.0,
+        "mean": 27.9286
+      },
+      "evidence_levels": {
+        "missing": 14
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 14
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 14
+      }
+    },
+    "outputs/overnight_batch_2026-12-27_05_cards.json": {
+      "occurrences": 12,
+      "unique_ids_in_file": 12,
+      "score_distribution": {
+        "n": 12,
+        "min": 27.0,
+        "median": 28.0,
+        "max": 28.0,
+        "mean": 27.8333
+      },
+      "evidence_levels": {
+        "missing": 12
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 12
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 12
+      }
+    },
+    "outputs/overnight_batch_2026-12-27_06_cards.json": {
+      "occurrences": 13,
+      "unique_ids_in_file": 13,
+      "score_distribution": {
+        "n": 13,
+        "min": 27.0,
+        "median": 28.0,
+        "max": 28.0,
+        "mean": 27.8462
+      },
+      "evidence_levels": {
+        "missing": 13
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 13
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 13
+      }
+    },
+    "outputs/overnight_batch_2026-12-27_B8_cards.json": {
+      "occurrences": 86,
+      "unique_ids_in_file": 86,
+      "score_distribution": {
+        "n": 86,
+        "min": 27.0,
+        "median": 28.0,
+        "max": 28.0,
+        "mean": 27.8605
+      },
+      "evidence_levels": {
+        "unclassified": 86
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 86
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 86
+      }
+    },
+    "outputs/current_ledger.cards.json": {
+      "occurrences": 684,
+      "unique_ids_in_file": 684,
+      "score_distribution": {
+        "n": 684,
+        "min": 0.0,
+        "median": 0.0,
+        "max": 51.0,
+        "mean": 9.9525
+      },
+      "evidence_levels": {
+        "missing": 529,
+        "unclassified": 140,
+        "mock_only": 15
+      },
+      "score_quality": {
+        "mixed_or_evidence_rated": 589,
+        "novelty_only_unvalidated": 95
+      },
+      "status_counts": {
+        "STOP_OR_MERGE": 684
+      }
+    }
+  },
+  "exact_duplicate_examples": {
+    "AG3-01": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AG3-02": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AG3-03": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AG3-04": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AG3-05": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AG3-06": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AG3-07": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AG3-08": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AG3-09": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AG3-10": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AG3-11": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AG3-12": [
+      "outputs/agent_longhorizon_pidea_cards_batch3.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AP8-01": [
+      "outputs/ap8_batch_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AP8-02": [
+      "outputs/ap8_batch_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AP8-03": [
+      "outputs/ap8_batch_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AP8-04": [
+      "outputs/ap8_batch_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AP8-05": [
+      "outputs/ap8_batch_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AP8-06": [
+      "outputs/ap8_batch_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AP8-07": [
+      "outputs/ap8_batch_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AP8-08": [
+      "outputs/ap8_batch_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "AP8-09": [
+      "outputs/ap8_batch_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "B9-MT-01": [
+      "outputs/b9_mt_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "B9-MT-02": [
+      "outputs/b9_mt_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "B9-MT-03": [
+      "outputs/b9_mt_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "B9-MT-04": [
+      "outputs/b9_mt_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "B9-MT-05": [
+      "outputs/b9_mt_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "B9-MT-06": [
+      "outputs/b9_mt_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "B9-MT-07": [
+      "outputs/b9_mt_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "B9-MT-08": [
+      "outputs/b9_mt_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ],
+    "B9-MT-09": [
+      "outputs/b9_mt_pidea_cards.json",
+      "outputs/current_ledger.cards.json"
+    ]
+  },
+  "near_duplicate_examples": [
+    {
+      "left_id": "AG3-01-proof-witness-erasure",
+      "right_id": "AG3X-01-proof-witness-erasure",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": true,
+        "exact_normalized_claim": true,
+        "title_jaccard": 1.0,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "normalized_title_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-02-stop-threshold-transport",
+      "right_id": "AG3X-02-stop-threshold-transport",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": true,
+        "exact_normalized_claim": true,
+        "title_jaccard": 1.0,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "normalized_title_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-03-cache-key-precondition-collision",
+      "right_id": "AG3X-03-cache-key-precondition-collision",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": true,
+        "exact_normalized_claim": true,
+        "title_jaccard": 1.0,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "normalized_title_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-04-rationale-state-budget",
+      "right_id": "AG3X-04-rationale-state-budget",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": true,
+        "exact_normalized_claim": true,
+        "title_jaccard": 1.0,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "normalized_title_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-05-barrier-starvation",
+      "right_id": "AG3X-05-barrier-starvation",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": true,
+        "exact_normalized_claim": true,
+        "title_jaccard": 1.0,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "normalized_title_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-06-validator-coadaptation",
+      "right_id": "AG3X-06-validator-coadaptation",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": true,
+        "exact_normalized_claim": true,
+        "title_jaccard": 1.0,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "normalized_title_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-07-source-diversity-collapse",
+      "right_id": "AG3X-07-source-diversity-collapse",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": true,
+        "exact_normalized_claim": true,
+        "title_jaccard": 1.0,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "normalized_title_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-08-late-readback-cliff",
+      "right_id": "AG3X-08-late-readback-cliff",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": true,
+        "exact_normalized_claim": true,
+        "title_jaccard": 1.0,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "normalized_title_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-09-judge-probe-disclosure",
+      "right_id": "AG3X-09-judge-probe-disclosure",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": true,
+        "exact_normalized_claim": true,
+        "title_jaccard": 1.0,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "normalized_title_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-10-failure-taxonomy-mismatch",
+      "right_id": "AG3X-10-failure-taxonomy-mismatch",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": true,
+        "exact_normalized_claim": true,
+        "title_jaccard": 1.0,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "normalized_title_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-01",
+      "right_id": "AG3-02",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0435,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-01",
+      "right_id": "AG3-03",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0455,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-01",
+      "right_id": "AG3-04",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0833,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-01",
+      "right_id": "AG3-05",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0196,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-01",
+      "right_id": "AG3-06",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.04,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-01",
+      "right_id": "AG3-07",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0385,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-01",
+      "right_id": "AG3-08",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0426,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-01",
+      "right_id": "AG3-09",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.1087,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-01",
+      "right_id": "AG3-10",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0625,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-01",
+      "right_id": "AG3-11",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.093,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-01",
+      "right_id": "AG3-12",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0417,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-02",
+      "right_id": "AG3-03",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.1,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-02",
+      "right_id": "AG3-04",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0638,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-02",
+      "right_id": "AG3-05",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0417,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-02",
+      "right_id": "AG3-06",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.087,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-02",
+      "right_id": "AG3-07",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0612,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-02",
+      "right_id": "AG3-08",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0682,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-02",
+      "right_id": "AG3-09",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0208,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-02",
+      "right_id": "AG3-10",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0889,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-02",
+      "right_id": "AG3-11",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0465,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-02",
+      "right_id": "AG3-12",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0667,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-03",
+      "right_id": "AG3-04",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0909,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-03",
+      "right_id": "AG3-05",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.1163,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-03",
+      "right_id": "AG3-06",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.1707,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-03",
+      "right_id": "AG3-07",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0638,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-03",
+      "right_id": "AG3-08",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0465,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-03",
+      "right_id": "AG3-09",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0444,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-03",
+      "right_id": "AG3-10",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.093,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-03",
+      "right_id": "AG3-11",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0488,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-03",
+      "right_id": "AG3-12",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0952,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-04",
+      "right_id": "AG3-05",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.102,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-04",
+      "right_id": "AG3-06",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0588,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-04",
+      "right_id": "AG3-07",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.098,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-04",
+      "right_id": "AG3-08",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0625,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-04",
+      "right_id": "AG3-09",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0816,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-04",
+      "right_id": "AG3-10",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0816,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-04",
+      "right_id": "AG3-11",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0652,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-04",
+      "right_id": "AG3-12",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.1304,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-05",
+      "right_id": "AG3-06",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0588,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    },
+    {
+      "left_id": "AG3-05",
+      "right_id": "AG3-07",
+      "suggestion": "merge",
+      "confidence": "high",
+      "signals": {
+        "exact_normalized_title": false,
+        "exact_normalized_claim": true,
+        "title_jaccard": 0.0566,
+        "claim_jaccard": 1.0,
+        "alias_overlap": 0.0,
+        "shared_mechanism_aliases": []
+      },
+      "evidence": [
+        "normalized_claim_match",
+        "title_token_similarity",
+        "claim_token_similarity"
+      ],
+      "review_note": "Inspect the mechanism delta before merging; this report does not alter scores or status."
+    }
+  ],
+  "field_consistency": {
+    "invalid_cards": 27,
+    "examples": [
+      {
+        "id": "MEM-15",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-16",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-17",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-18",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-19",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-20",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-21",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-22",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-23",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-24",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-25",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-26",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "MEM-27",
+        "errors": [
+          "missing required field: claim",
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "TCC-01-falsifier-portfolio",
+        "errors": [
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "TCC-02-branch-resurrection",
+        "errors": [
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "TCC-03-depth-aliasing",
+        "errors": [
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "TCC-04-plan-entropy-deceptive-stop",
+        "errors": [
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "TCC-05-self-test-overfit",
+        "errors": [
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "TCC-06-retry-hazard-reserve",
+        "errors": [
+          "missing required field: closest_prior"
+        ]
+      },
+      {
+        "id": "TCC-07-idempotence-probe",
+        "errors": [
+          "missing required field: closest_prior"
+        ]
+      }
+    ],
+    "machine_score_field": "idea_score",
+    "legacy_label_warning": "legacy 'P-Idea score' labels must not be compared with machine idea_score unless explicitly mapped"
+  }
+}
