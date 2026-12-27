@@ -58,6 +58,7 @@ def _number(row,names):
 
 def _decision_label(v):
     t=str(v or '').strip().lower()
+    if t in {'poster','oral'}: return 1
     if t.startswith('accept') and 'conditional' not in t:return 1
     if t.startswith('reject'):return 0
     return None
@@ -78,7 +79,7 @@ def _metrics(rows, score_name, score_keys, reps, seed):
         out['rank_disagreement']={'mean_absolute_percentile_gap':statistics.mean(abs(v) for v in gaps),'largest_positive_gap_ids':[usable[i][0].get('id') for i in sorted(range(len(usable)),key=lambda i:gaps[i],reverse=True)[:5]],'largest_negative_gap_ids':[usable[i][0].get('id') for i in sorted(range(len(usable)),key=lambda i:gaps[i])[:5]]}
     labels=[]; label_scores=[]
     for row in rows:
-        label=_decision_label(row.get('decision')); score=_number(row,score_keys)
+        label=_decision_label(row.get('decision_label') or row.get('decision')); score=_number(row,score_keys)
         if label is not None and score is not None: labels.append(label); label_scores.append(score)
     out['decision_diagnostic']={'n_labeled':len(labels),'accept_n':sum(labels),'reject_n':len(labels)-sum(labels),'auc':auc(label_scores,labels),'warning':'descriptive held-out decision diagnostic; not P(Accept)'}
     if reps and len(usable)>=3:
