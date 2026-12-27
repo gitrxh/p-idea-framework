@@ -1,8 +1,8 @@
 # 评测Idea latest central-ledger audit / 最新中央 ledger 审计
 
-- Snapshot SHA256: `6bfad88b0706e823f115e38281b2e693b6f4fad3a2cdef361e6ce7826c993ace`
+- Snapshot SHA256: `9056088e5cc4eaf55031228bd5f1c41955ae20144a75ab19936a079369739d85`
 - Source: `C:\Users\zrx\Documents\Codex\2026-12-24\new-chat-2\OVERNIGHT_IDEA_LEDGER_2026-12-27.md`
-- Generated UTC: `2026-12-27T17:28:56.837241+00:00`
+- Generated UTC: `2026-12-27T17:29:59.150366+00:00`
 - Rows audited: 30; scored by Codex: 11; strict-merged/refinement: 19; score-overridden by strict dedup: 1
 - CPU/synthetic results remain `mock_only`. Missing remains missing. This report contains no acceptance-probability output.
 
@@ -91,7 +91,7 @@
 
 
 ## Protocol merge notes (not independent cards)
-- **PCFC-HORIZON-MISMATCH** — merge into PCFC as a `do(horizon mismatch)` variable. No new Idea Quality or independent status. 10-seed synthetic holdout shows PCFC success=1.0 and unnecessary clarification=0, but this only updates Evidence Completion. Real HCRC/MapTask session-level leaveout remains required.
+- **PCFC-HORIZON-MISMATCH** — merge into PCFC as a `do(horizon mismatch)` variable. No new Idea Quality or independent status. 10-seed synthetic holdout shows PCFC success=1.0 and unnecessary clarification=0, but this only updates Evidence Completion. Real-data/neighbor audit directly covers participant horizon and silent divergence, so PCFC remains protocol-only. Real HCRC/MapTask session-level leaveout remains required.
 - **REVERSIBILITY-INITIATIVE** — `STOP_OR_MERGE` because Proactive Service Agents, Runtime Control, NOMOS and CAST cover the framework. Keep only a narrow reversibility intervention protocol.
 
 ## Round23 zero-add notes (not independent cards)

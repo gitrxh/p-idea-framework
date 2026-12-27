@@ -3,10 +3,10 @@
   "product_name": "评测Idea",
   "snapshot": {
     "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
-    "source_sha256": "6bfad88b0706e823f115e38281b2e693b6f4fad3a2cdef361e6ce7826c993ace",
-    "source_last_write_utc": "2026-12-27T17:28:10.740782+00:00",
-    "snapshot_generated_utc": "2026-12-27T17:28:56.837241+00:00",
-    "scope": "30 independent cards plus protocol merge, zero-add and PCFC evidence refinement notes",
+    "source_sha256": "9056088e5cc4eaf55031228bd5f1c41955ae20144a75ab19936a079369739d85",
+    "source_last_write_utc": "2026-12-27T17:29:18.842706+00:00",
+    "snapshot_generated_utc": "2026-12-27T17:29:59.150366+00:00",
+    "scope": "30 independent cards plus protocol merge, zero-add and PCFC real-data dedup notes",
     "n_rows": 30,
     "n_scored": 11,
     "n_strict_merged": 19
@@ -559,7 +559,8 @@
         "independent_holdout"
       ],
       "reason": "Participant information-horizon mismatch is a narrow do(horizon mismatch) variable inside PCFC. It is not an independent mechanism or new quality score. Require real HCRC/MapTask session-level leaveout.",
-      "evidence_refinement": "10 seeds × 1000 seen/holdout: continue-silent divergence=.407/success=.922; generic clarify success=1.0/clarification=.605/unnecessary=.198; PCFC success=1.0/clarification=.407/unnecessary=0. Synthetic only; no new Idea Quality."
+      "evidence_refinement": "10 seeds × 1000 seen/holdout: continue-silent divergence=.407/success=.922; generic clarify success=1.0/clarification=.605/unnecessary=.198; PCFC success=1.0/clarification=.407/unnecessary=0. Synthetic only; no new Idea Quality.",
+      "dedup_update": "Real-data/neighbor audit found direct coverage in MapTask perspectivist expressions (~13k), Seeing Is Not Sharing, and From Propositional to Perceptual Asymmetry. Keep PCFC only as protocol refinement; do not upgrade independent Idea Quality."
     },
     {
       "id": "REVERSIBILITY-INITIATIVE",
