@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 139,
+    "zero_add_note_count": 140,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1537,6 +1537,12 @@
       "id": "CROSS-SENSOR-SPATIAL-REGISTRATION",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Symbolic optical/SAR grid replay: registered affine map reaches unseen translation=1.0, rotation/scale=.820759 and local non-affine=.524788, while shuffled anchors=.470036. REGISTRAR (arXiv:2612.40364), RAGDE-Net, OSR-Net, GeoMMBench and traditional registration literature directly cover cross-sensor registration. Keep as spatial-registration regression control."
+    },
+    {
+      "round": "BATCH002",
+      "id": "BATCH002-LAZY-EMBEDDING-LAG",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Protocol refinement only. Stationary rare-row MSE changes from .00859 to .00247 with lazy updates while common rows remain .000599; after an abrupt shift at t=10000, t=11000 rare-row MSE is .494 for standard versus 5.749 for lazy. SparseAdam/lazy row updates, mechanistic grokking work (arXiv:2505.15624) and continual-pretraining rare-token scheduling directly cover the family. Provisional IQ=61 and EC=28 are not added to the main scored table, and Major/Best Paper criteria are not met."
     }
   ],
   "latest_update": {
@@ -2110,6 +2116,15 @@
         "adapter-mapping",
         "contract-evolution"
       ]
+    },
+    "batch002_lazy_embedding_lag": {
+      "new_independent_cards": 0,
+      "decision": "STOP_OR_MERGE/zero-add",
+      "provisional_idea_quality": 61,
+      "provisional_evidence_completion": 28,
+      "main_table_upgrade": false,
+      "major_or_best_paper": false,
+      "scores_changed": false
     }
   },
   "protocol_pending_notes": [

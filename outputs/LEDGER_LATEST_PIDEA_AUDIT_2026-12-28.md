@@ -328,3 +328,8 @@
 ## Round90 tool-schema alias mapping
 - Tool-schema alias mapping remains `pending strict dedup` and is not scored. CPU symbolic replay shows forward wire-name success=.30096667 and shifted success=0, while alias-aware mapping=1.0.
 - Initial review places it near schema-drift, adapter-mapping and contract-evolution audits. No new card or score is created before strict dedup.
+
+
+## BATCH002 lazy embedding lag
+- BATCH002 is a `STOP_OR_MERGE/zero-add` protocol refinement. Lazy updates improve stationary rare-row MSE (.00859→.00247) but fail abruptly shifted rare rows (.494 standard versus 5.749 lazy).
+- Provisional IQ=61 and EC=28 are recorded for traceability only and excluded from the main scored table. No Major or Best Paper upgrade is allowed.
