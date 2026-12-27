@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 144,
+    "zero_add_note_count": 145,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -77,7 +77,7 @@
       "OBSERVE": 4
     },
     "status_count_policy": "status_counts is novelty-ranking status. systems_watch_status_counts includes APP-EVAL-CACHE as a narrow systems watch.",
-    "protocol_pending_note_count": 1,
+    "protocol_pending_note_count": 2,
     "provisional_cpu_only_count": 1
   },
   "rows": [
@@ -1568,6 +1568,12 @@
       "id": "NEW-R6-E04-HANDOFF-CANONICALIZATION",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "CPU sanity and existing-card evidence refinement. With disjoint/random parameter orders, naive handoff is wrong=100%; explicit canonical mapping has dev/hold wrong=0 and success=1. Duplicate-alias conflict holdout remains canonical wrong=20%, success=.80, while oracle slot mapping=1.0. The canonical map is provided rather than inferred, and shared naming/schema work directly covers the family. No IQ upgrade or independent card."
+    },
+    {
+      "round": "Round92",
+      "id": "STRUCTUREDCONTENT-ROUTING",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Structured-content-only holdout shifted success=.33167 and duplicate-both=.46198, while structured-preferred/fallback reaches 1.0. MCP specification, Kimi Code #2554, Microsoft Agent Framework #7866 and Goose #13182 directly cover structured result routing. Keep as structured-output regression control and do not upgrade IQ."
     }
   ],
   "latest_update": {
@@ -2183,6 +2189,13 @@
         "role permutation negative control",
         "unseen composition holdout"
       ]
+    },
+    "round92": {
+      "new_independent_cards": 0,
+      "structured_content_routing": "STOP_OR_MERGE/zero-add",
+      "hierarchical_label_consistency": "pending strict dedup, not scored",
+      "scores_changed": false,
+      "active_pending_strict_dedup": 2
     }
   },
   "protocol_pending_notes": [
@@ -2224,6 +2237,13 @@
       "status": "pending_strict_dedup",
       "decision": "not_scored",
       "reason": "CPU symbolic replay only. Forward wire-name mapping success=.30096667 and shifted success=0 on aliased/nested/multiple alias holdout, while alias-aware mapping=1.0. This appears adjacent to existing schema-drift, adapter-mapping and contract-evolution audits. Await strict literature dedup before scoring."
+    },
+    {
+      "round": "Round92",
+      "id": "HIERARCHICAL-LABEL-CONSISTENCY",
+      "status": "pending_strict_dedup",
+      "decision": "not_scored",
+      "reason": "Flat leaf-only hidden parent error=.4977; hierarchy projection reaches .6993 on parent-shift pairs but .4987 on unseen branch. Projection depends on oracle taxonomy and strict literature dedup is pending. Preserve missing and do not create a card or score."
     }
   ],
   "provisional_cpu_only": [

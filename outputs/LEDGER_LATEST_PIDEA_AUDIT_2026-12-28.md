@@ -349,3 +349,8 @@
 ## BATCH005 head-specific attention entropy
 - BATCH005 is recorded separately as `PROVISIONAL_CPU_ONLY` with IQ=70 and EC=24. Role-conditioned targets reduce no-target MSE from .003270 to .000167, but head roles are oracle/symbolic and there is no learned-transformer or natural-language holdout.
 - The main score table and status counts are unchanged. Required next checks are learned head-role probes, role permutation controls and unseen composition holdout. No Major or Best Paper upgrade is allowed.
+
+
+## Round92 structured content and hierarchy controls
+- StructuredContent routing is `STOP_OR_MERGE/zero-add`: structured-only shifted success=.33167 and duplicate-both=.46198, while structured-preferred/fallback=1.0.
+- Hierarchical label consistency remains `pending strict dedup`: flat leaf-only hidden parent error=.4977, projection=.6993 on parent-shift pairs and .4987 on unseen branch, with oracle taxonomy dependence.
