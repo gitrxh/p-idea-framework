@@ -470,3 +470,7 @@
 ## VS3-08 and BATCH-003 curvature control
 - VS3-08 is an existing calibration refinement: cluster-aware shrink improves a diagnostic error but worsens Brier and leaves accuracy unchanged, so the remedy is not promoted.
 - BATCH-003 is `PROVISIONAL_CPU_ONLY` with IQ=66 and EC=20. Layerwise curvature helps only under heterogeneous curvature, while equal-curvature is a strong counterexample. Main scores remain unchanged.
+
+
+## Round99 conformal coverage under shift
+- Conformal coverage under covariate/posterior shift remains `pending strict dedup` and is not scored. Weighted coverage reaches .8965 under prevalence shift but falls to .8445 under unseen posterior drift.
