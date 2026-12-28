@@ -1,0 +1,259 @@
+{
+  "report": "P-Idea final closure",
+  "snapshot_source": {
+    "source": "C:\\Users\\zrx\\Documents\\Codex\\2026-12-24\\new-chat-2\\OVERNIGHT_IDEA_LEDGER_2026-12-27.md",
+    "source_sha256": "f9dfdf959eccf8d10d0862c8845d0f01fc11240dc2cb6c154fd883faef2682b7",
+    "source_last_write_utc": "2026-12-27T18:52:28.699962+00:00",
+    "snapshot_generated_utc": "2026-12-27T20:24:17.486434+00:00",
+    "scope": "Round79 SQL optimizer and figure semantics strict dedup",
+    "n_rows": 30,
+    "n_scored": 11,
+    "n_strict_merged": 19
+  },
+  "formal_main_table": {
+    "n_rows": 30,
+    "n_scored": 11,
+    "n_strict_merged": 19,
+    "score_ranges": {
+      "idea_quality_score": {
+        "min": 45.0,
+        "median": 58.0,
+        "max": 68.0
+      },
+      "evidence_completion_score": {
+        "min": 20.0,
+        "median": 30.0,
+        "max": 71.0
+      }
+    },
+    "status_counts": {
+      "STOP_OR_MERGE": 27,
+      "OBSERVE": 3
+    },
+    "systems_watch_status_counts": {
+      "STOP_OR_MERGE": 26,
+      "OBSERVE": 4
+    },
+    "rows": [
+      {
+        "id": "IF04-NARROW",
+        "title": "Preference-elicitation construction inversion",
+        "idea_quality": 68.0,
+        "evidence_completion": 40.0,
+        "status": "STOP_OR_MERGE",
+        "blocking_gates": [
+          "cross_task_external_validity",
+          "duplicate_check",
+          "nearest_prior_map"
+        ],
+        "next_minimal_validation": "Do not promote as a mechanism. Keep only a protocol comparing targeted, sham, oracle and frozen-exogenous no-query evaluation."
+      },
+      {
+        "id": "RWD-JITTER",
+        "title": "Reward-resolution jitter amplification in group-normalized RLVR",
+        "idea_quality": 64.25,
+        "evidence_completion": 28.5,
+        "status": "STOP_OR_MERGE",
+        "blocking_gates": [
+          "cross_task_external_validity",
+          "duplicate_check",
+          "independent_holdout",
+          "strong_baseline"
+        ],
+        "next_minimal_validation": "Do not promote. If retained as a control, run policy-level near-tie, stabilization, variance-matched and open-weight holdouts."
+      },
+      {
+        "id": "PARAM-PRESENCE-NEW",
+        "title": "Adapter-boundary parameter presence loss",
+        "idea_quality": 61.0,
+        "evidence_completion": 71.0,
+        "status": "OBSERVE",
+        "blocking_gates": [
+          "cross_task_external_validity"
+        ],
+        "next_minimal_validation": "Replay real/API traces with typed presence, zero/false/empty controls and a second independent adapter. Stop if the effect is ordinary serialization loss or disappears outside the mock."
+      },
+      {
+        "id": "CHRONO-KEY",
+        "title": "Temporal key-collinearity overwrite in sequential knowledge editing",
+        "idea_quality": 60.0,
+        "evidence_completion": 41.5,
+        "status": "STOP_OR_MERGE",
+        "blocking_gates": [
+          "cross_task_external_validity",
+          "duplicate_check",
+          "nearest_prior_map"
+        ],
+        "next_minimal_validation": "No independent follow-up. Treat the learned-decoder result as a negative control unless a new asymmetric temporal-order intervention is specified."
+      },
+      {
+        "id": "EPG-NEW",
+        "title": "Execution-precondition gate",
+        "idea_quality": 58.0,
+        "evidence_completion": 35.0,
+        "status": "OBSERVE",
+        "blocking_gates": [
+          "cross_task_external_validity"
+        ],
+        "next_minimal_validation": "Evaluate on real tool traces with cost-sensitive unsafe-action and task-success metrics, two model families and unseen tools. Stop if post-hoc recovery ties at equal cost."
+      },
+      {
+        "id": "QUEUE-CENSOR-NEW",
+        "title": "Informative verifier-queue censoring",
+        "idea_quality": 58.0,
+        "evidence_completion": 20.0,
+        "status": "STOP_OR_MERGE",
+        "blocking_gates": [
+          "artifact_controls",
+          "cross_task_external_validity",
+          "duplicate_check",
+          "nearest_prior_map",
+          "strong_baseline"
+        ],
+        "next_minimal_validation": "Do not rank independently. If retained, compare timeout/renewal-bias estimators under explicit positivity and delay-model controls."
+      },
+      {
+        "id": "IF02-NARROW",
+        "title": "Cost-conditioned MNAR accept/edit/abandon identification",
+        "idea_quality": 57.0,
+        "evidence_completion": 36.5,
+        "status": "OBSERVE",
+        "blocking_gates": [
+          "cross_task_external_validity",
+          "artifact_controls"
+        ],
+        "next_minimal_validation": "Resolve calibration instability using a preregistered cost grid, matched action quality, real/API traces and a frozen hidden-preference holdout. Stop if gains remain below the prespecified threshold."
+      },
+      {
+        "id": "RARE-SPLIT-NEW",
+        "title": "Rare-event milestone splitting",
+        "idea_quality": 56.5,
+        "evidence_completion": 25.0,
+        "status": "STOP_OR_MERGE",
+        "blocking_gates": [
+          "cross_task_external_validity",
+          "duplicate_check",
+          "nearest_prior_map"
+        ],
+        "next_minimal_validation": "Do not rank independently. Use only as a negative control for total-coverage loss under fixed budget."
+      },
+      {
+        "id": "FRTR-NEW",
+        "title": "Failure-risk triggered recovery",
+        "idea_quality": 54.0,
+        "evidence_completion": 30.0,
+        "status": "STOP_OR_MERGE",
+        "blocking_gates": [
+          "cross_task_external_validity",
+          "artifact_controls"
+        ],
+        "next_minimal_validation": "Obtain real failure forecasts and compare early versus post-hoc recovery at matched turns and false-positive cost. Stop if no gain survives forecasting calibration."
+      },
+      {
+        "id": "UAIC-NEW",
+        "title": "User-agency interruption controller",
+        "idea_quality": 52.0,
+        "evidence_completion": 30.0,
+        "status": "STOP_OR_MERGE",
+        "blocking_gates": [
+          "artifact_controls"
+        ],
+        "next_minimal_validation": "Use real turn-level or audio traces with user-agency labels, equal-harm baselines and unseen domains. Stop if gains disappear against uncertainty-only or if interruption cost dominates."
+      },
+      {
+        "id": "CAOS-NEW",
+        "title": "Decision-sufficient action-order state",
+        "idea_quality": 45.0,
+        "evidence_completion": 23.5,
+        "status": "STOP_OR_MERGE",
+        "blocking_gates": [
+          "independent_holdout",
+          "cross_task_external_validity",
+          "artifact_controls"
+        ],
+        "next_minimal_validation": "Implement a tiny decoder/state estimator with paraphrase, topic-intervention and paired real-session holdouts. Stop if action ordering is not invariant to paraphrase or changes without a true intervention."
+      }
+    ]
+  },
+  "provisional_cpu_only": [
+    {
+      "id": "BATCH005-HEAD-SPECIFIC-ATTENTION-ENTROPY",
+      "idea_quality": 72,
+      "evidence_completion": 38,
+      "status": "PROVISIONAL_CPU_ONLY_NEGATIVE_GATE",
+      "blocking_gates": [
+        "input_conditioned_attention",
+        "long_context_holdout",
+        "behavioral_role_probe",
+        "cross_model_external_validity"
+      ],
+      "next": "Lower IQ to 72 and update EC to 38. Do not stack more symbolic toys. Continue only with a real tiny transformer gate, otherwise stop."
+    },
+    {
+      "id": "BATCH-001-GNS-ADAPTIVE-BATCH",
+      "idea_quality": 68,
+      "evidence_completion": 22,
+      "status": "PROVISIONAL_CPU_ONLY",
+      "blocking_gates": [
+        "token_budget_matched_control",
+        "reverse_gns_control",
+        "learned_optimizer_or_transformer",
+        "cross_task_external_validity"
+      ],
+      "next": null
+    },
+    {
+      "id": "BATCH-003-HESSIAN-TRACE-LAYERWISE-LR",
+      "idea_quality": 66,
+      "evidence_completion": 20,
+      "status": "PROVISIONAL_CPU_ONLY",
+      "blocking_gates": [
+        "learned_optimizer",
+        "heterogeneous_task_holdout",
+        "equal_curvature_negative_control",
+        "cross_model_external_validity"
+      ],
+      "next": null
+    }
+  ],
+  "strict_merge": {
+    "zero_add_notes": 180,
+    "active_pending": 3,
+    "pending_ids": [
+      "TOOL-SCHEMA-ALIAS-MAPPING",
+      "MACRO-MICRO-RARE-LABEL-SHIFT",
+      "CONDITION-DEPENDENT-MEASUREMENT-SWITCH"
+    ]
+  },
+  "continue_items": [
+    {
+      "id": "PARAM-PRESENCE-NEW",
+      "reason": "OBSERVE track retained after strict dedup. Requires external validity, independent holdout and hard-gate completion."
+    },
+    {
+      "id": "EPG-NEW",
+      "reason": "OBSERVE track retained after strict dedup. Requires external validity, independent holdout and hard-gate completion."
+    },
+    {
+      "id": "IF02-NARROW",
+      "reason": "OBSERVE track retained after strict dedup. Requires external validity, independent holdout and hard-gate completion."
+    }
+  ],
+  "not_ready": {
+    "research_ready": 0,
+    "major_best_paper_oral": 0,
+    "reason": "No candidate has all external-validity, causal-intervention, independent-holdout, strong-baseline and artifact/reproducibility gates."
+  },
+  "rules": [
+    "Idea Quality and Evidence Completion remain separate 0-100 axes.",
+    "CPU/synthetic evidence does not become LLM evidence.",
+    "Missing remains missing and is not converted to zero.",
+    "No acceptance probability is produced."
+  ],
+  "known_limits": [
+    "Main formal table is a 30-row audit snapshot, not the entire dynamic ledger.",
+    "Most new rounds are regression controls or direct literature coverage.",
+    "The three provisional CPU-only records are excluded from formal score ranges.",
+    "Pending items still require strict literature dedup."
+  ]
+}

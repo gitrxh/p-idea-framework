@@ -68,7 +68,7 @@
     ],
     "strict_merge_override_count": 3,
     "protocol_merge_note_count": 2,
-    "zero_add_note_count": 179,
+    "zero_add_note_count": 180,
     "narrow_protocol_observe_ids": [
       "APP-EVAL-CACHE"
     ],
@@ -1778,6 +1778,12 @@
       "id": "VS3-08-DELEGATED-CONFIDENCE-LAUNDERING",
       "decision": "STOP_OR_MERGE_ZERO_ADD",
       "reason": "Existing correlated-evaluator/calibration refinement. Shared error is .3/.8 on development/holdout; naive high-confidence wrong is 5.66%/15.48% with mean wrong confidence .792/.816. Cluster-aware shrink reduces calibration error to .03/0% but worsens Brier .1135→.1249 and .1492→.1720 with unchanged accuracy. The proposed remedy is not supported."
+    },
+    {
+      "round": "Round99",
+      "id": "CONFORMAL-COVERAGE-COVARIATE-SHIFT",
+      "decision": "STOP_OR_MERGE_ZERO_ADD",
+      "reason": "Weighted conformal improves fixed coverage from .591 to .896 under prevalence shift but remains .844 under posterior drift. Conformal Prediction Under Covariate Shift (2019), Conformal Predictive Systems (2024) and Generalized Covariate Shift with Posterior Drift (2025) directly cover the family. Keep as coverage regression protocol."
     }
   ],
   "latest_update": {
@@ -2582,6 +2588,25 @@
       "conformal_coverage_covariate_shift": "pending strict dedup, not scored",
       "scores_changed": false,
       "active_pending_strict_dedup": 3
+    },
+    "round99_closure": {
+      "new_independent_cards": 0,
+      "conformal_coverage_covariate_shift": "STOP_OR_MERGE/zero-add",
+      "batch005_provisional_iq": 72,
+      "batch005_provisional_ec": 38,
+      "batch005_status": "PROVISIONAL_CPU_ONLY_NEGATIVE_GATE",
+      "condition_dependent_measurement_switch": "pending strict dedup, not scored",
+      "scores_changed_in_formal_table": false,
+      "award_upgrade": false
+    },
+    "final_closure": {
+      "formal_rows": 30,
+      "formal_scored_rows": 11,
+      "provisional_cpu_only": 3,
+      "active_pending": 3,
+      "zero_add_notes": 180,
+      "research_ready_count": 0,
+      "major_or_best_paper_oral_count": 0
     }
   },
   "protocol_pending_notes": [
@@ -2658,18 +2683,26 @@
     {
       "round": "Round99",
       "id": "CONFORMAL-COVERAGE-COVARIATE-SHIFT",
+      "status": "resolved_zero_add",
+      "decision": "STOP_OR_MERGE/zero-add",
+      "reason": "Synthetic conformal coverage only. Target=.9; iid fixed/weighted=.8986/.8975; prevalence shift fixed=.5910 and weighted=.8965; unseen posterior drift fixed=.3855 and weighted=.8445. Weighted coverage still fails under posterior drift. Await strict weighted-conformal/covariate-shift literature dedup and real prediction-set evidence.",
+      "resolved_round": "Round99"
+    },
+    {
+      "round": "Round99",
+      "id": "CONDITION-DEPENDENT-MEASUREMENT-SWITCH",
       "status": "pending_strict_dedup",
       "decision": "not_scored",
-      "reason": "Synthetic conformal coverage only. Target=.9; iid fixed/weighted=.8986/.8975; prevalence shift fixed=.5910 and weighted=.8965; unseen posterior drift fixed=.3855 and weighted=.8445. Weighted coverage still fails under posterior drift. Await strict weighted-conformal/covariate-shift literature dedup and real prediction-set evidence."
+      "reason": "Condition-dependent measurement-procedure switch has no completed strict literature-dedup audit. Preserve missing and do not score."
     }
   ],
   "provisional_cpu_only": [
     {
       "round": "BATCH005",
       "id": "BATCH005-HEAD-SPECIFIC-ATTENTION-ENTROPY",
-      "idea_quality_score": 74,
-      "evidence_completion_score": 36,
-      "status": "PROVISIONAL_CPU_ONLY",
+      "idea_quality_score": 72,
+      "evidence_completion_score": 38,
+      "status": "PROVISIONAL_CPU_ONLY_NEGATIVE_GATE",
       "reason": "Role-conditioned attention targets reduce no-target MSE (.003270) to .000167, about 19.6x, but head roles are oracle/symbolic and there is no learned transformer or natural-language holdout. Global entropy collapse/regularization is a direct neighbor.",
       "blocking_gates": [
         "input_conditioned_attention",
@@ -2678,8 +2711,8 @@
         "cross_model_external_validity"
       ],
       "major_or_best_paper": false,
-      "follow_up_evidence": "Input-conditioned position model at L4 with L8+unseen 50% holdout is unstable: none copy8=.1283/mean8=.000392/mix8=.0671; role copy8=.1255/mean8=.000873/mix8=.0619; permutation=.1270/.001071/.0627. Role-conditioned mean worsens and no clean permutation reversal appears.",
-      "decision_note": "Keep IQ=74 provisional, update EC=36. If continued, move to a real tiny transformer or stop symbolic toy accumulation."
+      "follow_up_evidence": "Behavior-probed role gate fails to improve no-target: copy4 .0355 vs .0329, mean4 .001145 vs .000990, copy8 .1326 vs .1293, mean8 .000448 vs .000388, mix8 .06657 vs .06653.",
+      "decision_note": "Lower IQ to 72 and update EC to 38. Do not stack more symbolic toys. Continue only with a real tiny transformer gate, otherwise stop."
     },
     {
       "round": "BATCH-001",
