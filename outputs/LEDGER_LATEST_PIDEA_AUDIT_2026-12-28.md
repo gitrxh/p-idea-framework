@@ -474,3 +474,11 @@
 
 ## Round99 conformal coverage under shift
 - Conformal coverage under covariate/posterior shift remains `pending strict dedup` and is not scored. Weighted coverage reaches .8965 under prevalence shift but falls to .8445 under unseen posterior drift.
+
+
+## Final closure snapshot
+- Formal main table has 30 audit rows and 11 rows with formal dual-axis scores. IQ range is 45–68 with median 58. EC range is 20–71 with median 30.
+- BATCH005 is kept separately as `PROVISIONAL_CPU_ONLY_NEGATIVE_GATE` with IQ=72 and EC=38. Its behavior-probed role gate failed to improve the no-target baseline.
+- Round99 conformal coverage is `STOP_OR_MERGE/zero-add` after strict literature dedup. The remaining pending items are tool-schema alias mapping, macro/micro rare-label shift and condition-dependent measurement switch.
+- Formal status counts remain novelty ranking 27 `STOP_OR_MERGE` and 3 `OBSERVE`. No `RESEARCH_READY`, Major, Best Paper or Oral promotion is recorded.
+- The final closure report is `outputs/PIDEA_FINAL_CLOSURE_REPORT_2026-12-28.md` and its machine-readable companion is `outputs/PIDEA_FINAL_CLOSURE_REPORT_2026-12-28.json`.
