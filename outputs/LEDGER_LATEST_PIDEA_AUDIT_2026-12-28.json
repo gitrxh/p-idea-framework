@@ -2606,7 +2606,18 @@
       "active_pending": 3,
       "zero_add_notes": 180,
       "research_ready_count": 0,
-      "major_or_best_paper_oral_count": 0
+      "major_or_best_paper_oral_count": 0,
+      "major_best_paper_oral_count": 0
+    },
+    "final_closure_refresh": {
+      "new_independent_cards": 0,
+      "round99_conformal": "STOP_OR_MERGE/zero-add",
+      "batch005_iq": 72,
+      "batch005_ec": 38,
+      "condition_dependent_measurement_switch": "pending strict dedup, not scored",
+      "scores_changed_in_formal_table": false,
+      "active_pending": 3,
+      "award_upgrade": false
     }
   },
   "protocol_pending_notes": [

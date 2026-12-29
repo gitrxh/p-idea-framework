@@ -65,3 +65,7 @@ BATCH005 的最新行为探针没有改善 no-target。其 provisional IQ 从 74
 - 目前多数新结果用于发现评测伪影和重复方向，不能把数量当作质量。
 - 下一轮只接受真正新的因果对象，或能通过真实模型/任务留出的外部有效性结果。
 - 不再继续堆叠同一 symbolic toy。
+
+
+## 收束刷新
+Round99 conformal coverage 已归入 `STOP_OR_MERGE/zero-add`。BATCH005 保持 provisional IQ=72、EC=38。唯一新增 pending 为 `CONDITION-DEPENDENT-MEASUREMENT-SWITCH`。

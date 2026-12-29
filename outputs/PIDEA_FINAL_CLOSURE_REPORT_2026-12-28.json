@@ -187,7 +187,7 @@
         "behavioral_role_probe",
         "cross_model_external_validity"
       ],
-      "next": "Lower IQ to 72 and update EC to 38. Do not stack more symbolic toys. Continue only with a real tiny transformer gate, otherwise stop."
+      "next": "Behavior probe failed. Continue only with a real tiny transformer or stop symbolic toy accumulation."
     },
     {
       "id": "BATCH-001-GNS-ADAPTIVE-BATCH",
@@ -254,6 +254,6 @@
     "Main formal table is a 30-row audit snapshot, not the entire dynamic ledger.",
     "Most new rounds are regression controls or direct literature coverage.",
     "The three provisional CPU-only records are excluded from formal score ranges.",
-    "Pending items still require strict literature dedup."
+    "Pending strict-dedup items remain: TOOL-SCHEMA-ALIAS-MAPPING, MACRO-MICRO-RARE-LABEL-SHIFT, CONDITION-DEPENDENT-MEASUREMENT-SWITCH."
   ]
 }

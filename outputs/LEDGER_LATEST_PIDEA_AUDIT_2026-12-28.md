@@ -482,3 +482,9 @@
 - Round99 conformal coverage is `STOP_OR_MERGE/zero-add` after strict literature dedup. The remaining pending items are tool-schema alias mapping, macro/micro rare-label shift and condition-dependent measurement switch.
 - Formal status counts remain novelty ranking 27 `STOP_OR_MERGE` and 3 `OBSERVE`. No `RESEARCH_READY`, Major, Best Paper or Oral promotion is recorded.
 - The final closure report is `outputs/PIDEA_FINAL_CLOSURE_REPORT_2026-12-28.md` and its machine-readable companion is `outputs/PIDEA_FINAL_CLOSURE_REPORT_2026-12-28.json`.
+
+
+## Final closure Round99 refresh
+- Round99 conformal coverage is `STOP_OR_MERGE/zero-add` after direct literature coverage.
+- BATCH005 remains provisional IQ=72 and EC=38 after the failed behavior-probed role gate.
+- The only new pending item is `CONDITION-DEPENDENT-MEASUREMENT-SWITCH`. No formal score or status changed.
